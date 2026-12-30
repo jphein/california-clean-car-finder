@@ -46,6 +46,7 @@ function validate(d, baseline){
     if(old.recall==='open'&&cur.recall==='none-shown')assert(cur.recallProof&&cur.recallProof!==old.recallProof,'open recall cannot clear without changed proof '+old.vin);
    }
  }
+ const rosterPath=path.join(ROOT,'dist','roster-crosswalk.json');if(fs.existsSync(rosterPath)){const entries=read(rosterPath).entries;assert.equal(entries.length,d.coverage.total,'roster crosswalk count must match official denominator');assert.equal(new Set(entries.map(x=>x.rosterId)).size,entries.length,'roster IDs must be unique');}
  const c=d.coverage;assert.equal(c.full+c.partial+c.service+c.unresolved+c.duplicates,c.total,'dealer coverage buckets must reconcile');assert.equal(c.logged,c.total);
  const f={stage:'all',route:'all',kind:'all',drive:'all',recall:'all',q:'',price:0,savedOnly:false,saved:new Set()};
  assert.equal(d.inventory.filter(x=>matches(x,f)).length,d.inventory.length,'default filter must retain all');
