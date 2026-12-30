@@ -27,4 +27,12 @@ const resolved=coverage(d,[resolution]); assert.equal(resolved.coverage.unresolv
 const {incentiveMatch}=require('../dist/app.js');
 const base={name:'2023 Ford Mustang Mach-E',modelYear:2023,powertrain:'EV',price:24000,miles:40000,certification:{state:'advertised'}};
 assert(incentiveMatch(base,'first',2026));assert(!incentiveMatch({...base,certification:undefined},'first',2026));assert(!incentiveMatch({...base,name:'2023 Nissan Ariya'},'first',2026));assert(!incentiveMatch({...base,powertrain:'PHEV'},'ride',2026));assert(!incentiveMatch({...base,miles:76000},'dcap',2026));assert(!incentiveMatch({...base,availability:'sold'},'pge',2026));assert(incentiveMatch(base,'ride',2026));assert(incentiveMatch(base,'pge',2026));
+const {eligibility}=require('../dist/eligibility.js');
+const rideAnswers={ca:'yes',timing:'before',vehicle:'bev',condition:'used',ridetrips:'yes',rideindividual:'yes',rideincome:'yes',ridecurrent:'no',ridedeal:'yes'};
+const rideResult=answers=>eligibility({...rideAnswers,...answers}).find(x=>x.id==='ride');
+assert.equal(rideResult({}).status,'maybe');
+assert.equal(rideResult({rideindividual:'no'}).status,'no');
+assert.equal(rideResult({rideindividual:''}).status,'confirm');
+assert.equal(rideResult({ridetrips:'no'}).status,'no');
+assert.match(rideResult({rideindividual:'no'}).reasons.join(' '),/individual driver/);
 console.log('Catalog workflow regression checks passed.');
