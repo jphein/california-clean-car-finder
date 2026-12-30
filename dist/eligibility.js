@@ -77,7 +77,8 @@ function eligibility(x){
  }
  const rideHard=[];
  if(no('ca'))rideHard.push('RIDE requires qualifying California residency and registration. Check the military exception if it applies.');
- if(no('ridetrips'))rideHard.push('At least 4,500 passenger trips on Uber, Lyft or HopSkipDrive in the preceding 12 months are required.');
+ if(no('ridetrips'))rideHard.push('At least 4,500 qualifying California-origin passenger trips on Uber, Lyft or HopSkipDrive in the preceding 12 full months are required.');
+ if(no('rideindividual'))rideHard.push('RIDE requires the qualifying individual driver, not a business or nonprofit, to be named on the purchase or lease and registration. Confirm any trust arrangement with RIDE.');
  if(no('rideincome'))rideHard.push('RIDE requires household income at or below 400% of the federal poverty level or participation in an accepted program.');
  if(yes('ridecurrent'))rideHard.push('Drivers who already own and use a zero-emission vehicle on a participating platform do not qualify for the upfront vehicle incentive.');
  if(x.vehicle&&!['bev','fcev'].includes(x.vehicle))rideHard.push('Only battery-electric or hydrogen fuel-cell vehicles qualify. Plug-in hybrids do not.');
@@ -87,7 +88,8 @@ function eligibility(x){
  else{
   const gaps=[];
   if(!yes('ca'))gaps.push('Confirm California residency and registration.');
-  if(!yes('ridetrips'))gaps.push('Check for at least 4,500 qualifying passenger trips in the prior 12 months.');
+  if(!yes('ridetrips'))gaps.push('Check for at least 4,500 qualifying passenger trips starting in California in the prior 12 full months.');
+  if(!yes('rideindividual'))gaps.push('Confirm the individual qualifying driver will apply and be named on the purchase or lease and California vehicle registration; verify any trust arrangement directly with RIDE.');
   if(!yes('rideincome'))gaps.push('Check the official income or benefit rules.');
   if(!no('ridecurrent'))gaps.push('Confirm whether you already own and use a zero-emission vehicle on a participating platform.');
   if(!['bev','fcev'].includes(x.vehicle)||!yes('ridedeal'))gaps.push('Confirm the vehicle, seller, platform rules and 36-month ownership or lease requirement.');
