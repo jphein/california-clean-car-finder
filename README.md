@@ -25,7 +25,7 @@ The portable database lives in [`dist/catalog.json`](dist/catalog.json). It is a
 | `coverage` | Statewide roster crosswalk totals and review date |
 | `sources` / `methodUrl` | Published source and methodology references |
 
-**Initial GitHub snapshot (December 30, 2026):** 428 distinct VINs; 156 of 570 printed DCAP roster entries fully reviewed (27.4%). 342 partial, 66 unresolved or out-of-scope, one service-only and five duplicate/alias records. Counts may change on future refreshes.
+**Initial GitHub snapshot (December 30, 2026):** 428 distinct VINs; 156 of 570 printed DCAP roster entries fully reviewed (27.4%). 342 partial, 66 unresolved or out-of-scope, one service-only and five duplicate/alias records. **Latest refresh (December 30, 2026):** 458 tracked VINs, 161 complete reviews (28.2%), 339 partial, 63 unresolved/out-of-scope, two service-only and five duplicate/alias records. Counts may change on future refreshes. The [570-entry official roster crosswalk](dist/roster-crosswalk.json) preserves printed order and preliminary name-match candidates; a suggested match is not a completed inventory review.
 
 ### Where the information comes from
 
@@ -60,6 +60,7 @@ dist/
   index.html                 Vehicle browser and dealer audit
   app.js / app.css           Filters, badges, presentation
   catalog.json               Public VIN and dealer dataset
+  roster-crosswalk.json      Official roster rows and preliminary mappings
   incentives.html            Program guide and eligibility screener
   eligibility.js             Preliminary screening logic
   buying-routes.html         Direct dealer and broker information

@@ -1,0 +1,6987 @@
+{
+  "date": "2026-11-24",
+  "source": "https://drivingcleanca.org/wp-content/uploads/2026/12/Dealer-List-11-24-26-.pdf",
+  "note": "All 570 official printed entries recovered. Stable IDs refer to printed order. Suggested exact-name links are triage only, not confirmation of an alias or completed review. Unmatched rows need exact branch reconciliation; do not increase historical coverage solely for mapping.",
+  "entries": [
+    {
+      "line": 5,
+      "name": "Tesla Inc.",
+      "type": "New Vehicle Franchise",
+      "city": "All CA Locations",
+      "phone": "(877) 798-3752",
+      "rosterId": "2026-11-24:001",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 6,
+      "name": "Albany Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "Albany",
+      "phone": "(510) 646-0219",
+      "rosterId": "2026-11-24:002",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 7,
+      "name": "Bravo CDJR of Alhambra",
+      "type": "New Vehicle Franchise",
+      "city": "Alhambra",
+      "phone": "(626) 537-2400",
+      "rosterId": "2026-11-24:003",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 8,
+      "name": "New Century Mazda",
+      "type": "New Vehicle Franchise",
+      "city": "Alhambra",
+      "phone": "(626) 654-2465",
+      "rosterId": "2026-11-24:004",
+      "matchedAuditCandidates": [
+        {
+          "name": "New Century Mazda Alhambra",
+          "href": "https://www.newcenturymazda.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 9,
+      "name": "New Century Motorcycles",
+      "type": "Motorcycle Dealership",
+      "city": "Alhambra",
+      "phone": "(626) 943-4648",
+      "rosterId": "2026-11-24:005",
+      "matchedAuditCandidates": [
+        {
+          "name": "New Century Motorcycles Alhambra",
+          "href": "https://www.newcenturymoto.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 10,
+      "name": "H.Y Auto Group",
+      "type": "Used Vehicle Dealer",
+      "city": "Alhambra",
+      "phone": "(626)530-6778",
+      "rosterId": "2026-11-24:006",
+      "matchedAuditCandidates": [
+        {
+          "name": "H.Y. Auto Group Alhambra",
+          "href": "https://www.hyautola.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 11,
+      "name": "Nissan of Alhambra",
+      "type": "New Vehicle Franchise",
+      "city": "Alhambra",
+      "phone": "(626) 750-4185",
+      "rosterId": "2026-11-24:007",
+      "matchedAuditCandidates": [
+        {
+          "name": "Nissan of Alhambra",
+          "href": "https://nissanofalhambra.com/cars/used-inventory"
+        }
+      ]
+    },
+    {
+      "line": 12,
+      "name": "Anaheim Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Anaheim",
+      "phone": "(714) 582-3374",
+      "rosterId": "2026-11-24:008",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 13,
+      "name": "JStar CDJR of Anaheim Hills",
+      "type": "New Vehicle Franchise",
+      "city": "Anaheim",
+      "phone": "(888) 202-2956",
+      "rosterId": "2026-11-24:009",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 14,
+      "name": "Antioch Chrysler Jeep Dodge",
+      "type": "New Vehicle Franchise",
+      "city": "Antioch",
+      "phone": "(925) 778-9700",
+      "rosterId": "2026-11-24:010",
+      "matchedAuditCandidates": [
+        {
+          "name": "Antioch Chrysler Jeep Dodge",
+          "href": "https://www.antiochchryslerjeepdodge.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 15,
+      "name": "Antioch Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Antioch",
+      "phone": "(925) 755-2600",
+      "rosterId": "2026-11-24:011",
+      "matchedAuditCandidates": [
+        {
+          "name": "Antioch Nissan",
+          "href": "https://www.antiochautocenter.com/new-vehicles/nissan/"
+        }
+      ]
+    },
+    {
+      "line": 16,
+      "name": "Antioch Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Antioch",
+      "phone": "(855) 824-1276",
+      "rosterId": "2026-11-24:012",
+      "matchedAuditCandidates": [
+        {
+          "name": "Antioch Toyota",
+          "href": "https://www.antiochtoyota.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 17,
+      "name": "Icar Lifestyle",
+      "type": "Used Vehicle Dealer",
+      "city": "Arcadia",
+      "phone": "(626) 999-9669",
+      "rosterId": "2026-11-24:013",
+      "matchedAuditCandidates": [
+        {
+          "name": "Icar Lifestyle Arcadia",
+          "href": "https://www.cars.com/dealers/6070431/icar-lifestyle/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 18,
+      "name": "Dealers Choice Atascadero",
+      "type": "Used Vehicle Dealer",
+      "city": "Atascadero",
+      "phone": "(805) 400-4428",
+      "rosterId": "2026-11-24:014",
+      "matchedAuditCandidates": [
+        {
+          "name": "Dealers Choice Atascadero",
+          "href": "https://www.805deal.com/atascadero-inventory?clearall=1"
+        }
+      ]
+    },
+    {
+      "line": 19,
+      "name": "Auburn Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Auburn",
+      "phone": "(530) 885-8484",
+      "rosterId": "2026-11-24:015",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 20,
+      "name": "Dupratt Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Auburn",
+      "phone": "(530) 823-6591",
+      "rosterId": "2026-11-24:016",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 21,
+      "name": "Super Sport Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "Azusa",
+      "phone": "(949) 562-9325",
+      "rosterId": "2026-11-24:017",
+      "matchedAuditCandidates": [
+        {
+          "name": "Super Sport Auto Azusa",
+          "href": "https://www.luxurycardeals.com/dealers/super-sport-auto-azusa-ca"
+        }
+      ]
+    },
+    {
+      "line": 22,
+      "name": "Audi Bakersfield",
+      "type": "New Vehicle Franchise",
+      "city": "Bakersfield",
+      "phone": "(661) 459-1410",
+      "rosterId": "2026-11-24:018",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 23,
+      "name": "Motor City Lexus of Bakersfield",
+      "type": "New Vehicle Franchise",
+      "city": "Bakersfield",
+      "phone": "(661) 453-8657",
+      "rosterId": "2026-11-24:019",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 24,
+      "name": "Nissan of Bakersfield",
+      "type": "New Vehicle Franchise",
+      "city": "Bakersfield",
+      "phone": "(661) 835-8600",
+      "rosterId": "2026-11-24:020",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 25,
+      "name": "Three-Way Chevrolet Co",
+      "type": "New Vehicle Franchise",
+      "city": "Bakersfield",
+      "phone": "(661) 847-6410",
+      "rosterId": "2026-11-24:021",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 26,
+      "name": "Jim Burke Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Bakersfield",
+      "phone": "(661) 328-3600",
+      "rosterId": "2026-11-24:022",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 27,
+      "name": "Banning Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Banning",
+      "phone": "(951) 849-2622",
+      "rosterId": "2026-11-24:023",
+      "matchedAuditCandidates": [
+        {
+          "name": "Banning Auto Sales",
+          "href": "https://banningautosales.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 28,
+      "name": "AutoMax Pro",
+      "type": "Used Vehicle Dealer",
+      "city": "Bell Gardens",
+      "phone": "(562) 396-0099",
+      "rosterId": "2026-11-24:024",
+      "matchedAuditCandidates": [
+        {
+          "name": "AutoMax Pro Bell Gardens",
+          "href": "https://www.automaxpro.com/used-cars-for-sale-in-bell-gardens-ca-automax-pro/"
+        }
+      ]
+    },
+    {
+      "line": 29,
+      "name": "Autobahn Motors Mercedes-Benz",
+      "type": "New Vehicle Franchise",
+      "city": "Belmont",
+      "phone": "(844) 896-1944",
+      "rosterId": "2026-11-24:025",
+      "matchedAuditCandidates": [
+        {
+          "name": "Autobahn Motors Mercedes-Benz Belmont",
+          "href": "https://www.autobahnmotors.com/used-cars/belmont/electric.htm"
+        }
+      ]
+    },
+    {
+      "line": 30,
+      "name": "eMotion Autos",
+      "type": "Used Vehicle Dealer",
+      "city": "Benicia",
+      "phone": "(650) 699-2193",
+      "rosterId": "2026-11-24:026",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 31,
+      "name": "Rio Vista Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Buellton",
+      "phone": "(805) 727-4626",
+      "rosterId": "2026-11-24:027",
+      "matchedAuditCandidates": [
+        {
+          "name": "Rio Vista Chevrolet, Buellton",
+          "href": "https://www.riovista.com/searchall.aspx"
+        }
+      ]
+    },
+    {
+      "line": 32,
+      "name": "Nissan of Buena Park",
+      "type": "New Vehicle Franchise",
+      "city": "Buena Park",
+      "phone": "(714) 739-0800",
+      "rosterId": "2026-11-24:028",
+      "matchedAuditCandidates": [
+        {
+          "name": "Nissan of Buena Park",
+          "href": "https://www.buenaparknissan.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 33,
+      "name": "Premier Chevrolet of Buena Park",
+      "type": "New Vehicle Franchise",
+      "city": "Buena Park",
+      "phone": "(714) 793-0936",
+      "rosterId": "2026-11-24:029",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 34,
+      "name": "Community Chevrolet Company",
+      "type": "New Vehicle Franchise",
+      "city": "Burbank",
+      "phone": "(818) 641-5713",
+      "rosterId": "2026-11-24:030",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 35,
+      "name": "Putnam Chrysler Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Burlingame",
+      "phone": "(650) 558-5612",
+      "rosterId": "2026-11-24:031",
+      "matchedAuditCandidates": [
+        {
+          "name": "Putnam Chrysler Dodge Jeep Ram Burlingame",
+          "href": "https://www.putnam-dodge-chrysler-jeep.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 36,
+      "name": "Audi Calabasas",
+      "type": "New Vehicle Franchise",
+      "city": "Calabasas",
+      "phone": "(818) 574-3211",
+      "rosterId": "2026-11-24:032",
+      "matchedAuditCandidates": [
+        {
+          "name": "Audi Calabasas",
+          "href": "https://www.audicalabasas.com/en/inventory/used/electric-vehicles-calabasas-ca/"
+        }
+      ]
+    },
+    {
+      "line": 37,
+      "name": "BMW of Camarillo",
+      "type": "New Vehicle Franchise",
+      "city": "Camarillo",
+      "phone": "(805) 322-6060",
+      "rosterId": "2026-11-24:033",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 38,
+      "name": "Wii Auto Sales (Wholesale Investments)",
+      "type": "Used Vehicle Dealer",
+      "city": "Canoga Park",
+      "phone": "(818) 997-3058",
+      "rosterId": "2026-11-24:034",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 39,
+      "name": "AutoNation Mazda Carlsbad",
+      "type": "New Vehicle Franchise",
+      "city": "Carlsbad",
+      "phone": "(442) 977-6300",
+      "rosterId": "2026-11-24:035",
+      "matchedAuditCandidates": [
+        {
+          "name": "AutoNation Mazda Carlsbad",
+          "href": "https://www.autonationmazdacarlsbad.com/used-inventory/electric.htm"
+        }
+      ]
+    },
+    {
+      "line": 40,
+      "name": "AutoNation Subaru Carlsbad",
+      "type": "New Vehicle Franchise",
+      "city": "Carlsbad",
+      "phone": "(760) 678-6834",
+      "rosterId": "2026-11-24:036",
+      "matchedAuditCandidates": [
+        {
+          "name": "AutoNation Subaru Carlsbad",
+          "href": "https://www.autonationsubarucarlsbad.com/inventory/used/subaru.htm"
+        }
+      ]
+    },
+    {
+      "line": 41,
+      "name": "BMW of Carlsbad",
+      "type": "New Vehicle Franchise",
+      "city": "Carlsbad",
+      "phone": "(760) 335-6124",
+      "rosterId": "2026-11-24:037",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 42,
+      "name": "Premier Cadillac Buick GMC of Carlsbad",
+      "type": "New Vehicle Franchise",
+      "city": "Carlsbad",
+      "phone": "(760) 571-5110",
+      "rosterId": "2026-11-24:038",
+      "matchedAuditCandidates": [
+        {
+          "name": "Premier Cadillac Buick GMC of Carlsbad",
+          "href": "https://www.carlsbadbuickgmc.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 43,
+      "name": "Premier Chevrolet of Carlsbad",
+      "type": "New Vehicle Franchise",
+      "city": "Carlsbad",
+      "phone": "(760) 438-1001",
+      "rosterId": "2026-11-24:039",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 44,
+      "name": "Premier Kia of Carlsbad",
+      "type": "New Vehicle Franchise",
+      "city": "Carlsbad",
+      "phone": "(760) 496-3131",
+      "rosterId": "2026-11-24:040",
+      "matchedAuditCandidates": [
+        {
+          "name": "Premier Kia of Carlsbad",
+          "href": "https://www.premiercarlsbad.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 45,
+      "name": "Toyota Carlsbad",
+      "type": "New Vehicle Franchise",
+      "city": "Carlsbad",
+      "phone": "(760) 683-0910",
+      "rosterId": "2026-11-24:041",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota Carlsbad",
+          "href": "https://www.toyotacarlsbad.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 46,
+      "name": "Carson Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Carson",
+      "phone": "(800) 539-3601",
+      "rosterId": "2026-11-24:042",
+      "matchedAuditCandidates": [
+        {
+          "name": "Carson Honda",
+          "href": "https://www.carsonhonda.net/used-cars/carson/electric.htm"
+        }
+      ]
+    },
+    {
+      "line": 47,
+      "name": "Kia of Carson",
+      "type": "New Vehicle Franchise",
+      "city": "Carson",
+      "phone": "(424) 347-6521",
+      "rosterId": "2026-11-24:043",
+      "matchedAuditCandidates": [
+        {
+          "name": "Kia of Carson",
+          "href": "https://www.kiacarson.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 48,
+      "name": "Hyundai Carson",
+      "type": "New Vehicle Franchise",
+      "city": "Carson",
+      "phone": "(562) 784-7273",
+      "rosterId": "2026-11-24:044",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hyundai Carson",
+          "href": "https://www.hyundaicarson.com/search/used-cars/?tp=used"
+        }
+      ]
+    },
+    {
+      "line": 49,
+      "name": "Rose Motorcars - statewide free delivery",
+      "type": "Used Vehicle Dealer",
+      "city": "Castro Valley",
+      "phone": "(510)400-6042",
+      "rosterId": "2026-11-24:045",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 50,
+      "name": "Jessup Auto Plaza",
+      "type": "Used Vehicle Dealer",
+      "city": "Cathedral City",
+      "phone": "(760) 328-9999",
+      "rosterId": "2026-11-24:046",
+      "matchedAuditCandidates": [
+        {
+          "name": "Jessup Auto Plaza Cathedral City",
+          "href": "https://www.jessupchevrolet.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 51,
+      "name": "palm springs kia",
+      "type": "New Vehicle Franchise",
+      "city": "Cathedral City",
+      "phone": "(877) 258-2316",
+      "rosterId": "2026-11-24:047",
+      "matchedAuditCandidates": [
+        {
+          "name": "Palm Springs Kia Cathedral City",
+          "href": "https://palmspringskia.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 52,
+      "name": "Crystal Chrysler Jeep Dodge Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Cathedral City",
+      "phone": "(760) 507-2975",
+      "rosterId": "2026-11-24:048",
+      "matchedAuditCandidates": [
+        {
+          "name": "Crystal Chrysler Jeep Dodge Ram Cathedral City",
+          "href": "https://www.cars.com/dealers/24874/crystal-chrysler-jeep-dodge-ram/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 53,
+      "name": "McKenna Cerritos VW",
+      "type": "New Vehicle Franchise",
+      "city": "Cerritos",
+      "phone": "(562) 653-9000",
+      "rosterId": "2026-11-24:049",
+      "matchedAuditCandidates": [
+        {
+          "name": "McKenna Cerritos VW",
+          "href": "https://www.mckennavwcerritos.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 54,
+      "name": "Norm Reeves Hyundai Superstore",
+      "type": "New Vehicle Franchise",
+      "city": "Cerritos",
+      "phone": "(562) 353-4062",
+      "rosterId": "2026-11-24:050",
+      "matchedAuditCandidates": [
+        {
+          "name": "Norm Reeves Hyundai Superstore, Cerritos",
+          "href": "https://www.normreeveshyundai.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 55,
+      "name": "Norm Reeves Hyundai Superstore",
+      "type": "New Vehicle Franchise",
+      "city": "Cerritos",
+      "phone": "(562) 353-4062",
+      "rosterId": "2026-11-24:051",
+      "matchedAuditCandidates": [
+        {
+          "name": "Norm Reeves Hyundai Superstore, Cerritos",
+          "href": "https://www.normreeveshyundai.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 56,
+      "name": "Chico Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Chico",
+      "phone": "(530) 287-6081",
+      "rosterId": "2026-11-24:052",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 57,
+      "name": "Chico Mazda",
+      "type": "New Vehicle Franchise",
+      "city": "Chico",
+      "phone": "(530) 571-9109",
+      "rosterId": "2026-11-24:053",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 58,
+      "name": "Chico Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Chico",
+      "phone": "(530) 422-1695",
+      "rosterId": "2026-11-24:054",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 59,
+      "name": "Chico Volkswagen",
+      "type": "New Franchise Dealership",
+      "city": "Chico",
+      "phone": "(530) 571-9107",
+      "rosterId": "2026-11-24:055",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 60,
+      "name": "Pajouh Automotive Center",
+      "type": "Used Vehicle Dealer",
+      "city": "Chico",
+      "phone": "(530) 345-9444",
+      "rosterId": "2026-11-24:056",
+      "matchedAuditCandidates": [
+        {
+          "name": "Pajouh Automotive Center, Chico",
+          "href": "https://www.pajouhauto.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 61,
+      "name": "Chuck Patterson Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Chico",
+      "phone": "(530) 895-1771",
+      "rosterId": "2026-11-24:057",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 62,
+      "name": "Chino Hills Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Chino",
+      "phone": "(626) 684-5426",
+      "rosterId": "2026-11-24:058",
+      "matchedAuditCandidates": [
+        {
+          "name": "Chino Hills Ford",
+          "href": "https://www.chinohillsford.com/used-electric-inventory-near-chino-hills-ca.htm"
+        }
+      ]
+    },
+    {
+      "line": 63,
+      "name": "Steves Chevrolet of Chowchilla",
+      "type": "New Vehicle Franchise",
+      "city": "Chowchilla",
+      "phone": "(559) 665-3701",
+      "rosterId": "2026-11-24:059",
+      "matchedAuditCandidates": [
+        {
+          "name": "Steves Chevrolet of Chowchilla",
+          "href": "https://www.steveschevroletchowchilla.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 64,
+      "name": "Chula Vista Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Chula Vista",
+      "phone": "(619) 656-3370",
+      "rosterId": "2026-11-24:060",
+      "matchedAuditCandidates": [
+        {
+          "name": "Chula Vista Ford",
+          "href": "https://www.chulavistaford.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 65,
+      "name": "Chula Vista Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Chula Vista",
+      "phone": "(619) 621-3294",
+      "rosterId": "2026-11-24:061",
+      "matchedAuditCandidates": [
+        {
+          "name": "Chula Vista Honda",
+          "href": "https://www.cvhonda.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 66,
+      "name": "Chula Vista Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Chula Vista",
+      "phone": "(619) 494-5566",
+      "rosterId": "2026-11-24:062",
+      "matchedAuditCandidates": [
+        {
+          "name": "Chula Vista Kia",
+          "href": "https://www.chulavistakia.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 67,
+      "name": "Chevrolet Of Puente Hills",
+      "type": "New Vehicle Franchise",
+      "city": "City of Industry",
+      "phone": "(833) 548-0031",
+      "rosterId": "2026-11-24:063",
+      "matchedAuditCandidates": [
+        {
+          "name": "Chevrolet of Puente Hills",
+          "href": "https://www.chevroletofpuentehills.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 68,
+      "name": "Puente Hills Chrysler Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "City of Industry",
+      "phone": "(626) 709-3217",
+      "rosterId": "2026-11-24:064",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 69,
+      "name": "Puente Hills Ford",
+      "type": "New Vehicle Franchise",
+      "city": "City of Industry",
+      "phone": "(626) 346-5903",
+      "rosterId": "2026-11-24:065",
+      "matchedAuditCandidates": [
+        {
+          "name": "Puente Hills Ford",
+          "href": "https://www.puentehillsford.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 70,
+      "name": "Puente Hills Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "City of Industry",
+      "phone": "(626) 465-7755",
+      "rosterId": "2026-11-24:066",
+      "matchedAuditCandidates": [
+        {
+          "name": "Puente Hills Hyundai",
+          "href": "https://www.phhyundai.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 71,
+      "name": "Puente Hills Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "City of Industry",
+      "phone": "(626) 610-4508",
+      "rosterId": "2026-11-24:067",
+      "matchedAuditCandidates": [
+        {
+          "name": "Puente Hills Toyota",
+          "href": "https://www.puentehillstoyota.com/search/used/?tp=used"
+        }
+      ]
+    },
+    {
+      "line": 72,
+      "name": "Puente Hills Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "City of Industry",
+      "phone": "(626) 600-4235",
+      "rosterId": "2026-11-24:068",
+      "matchedAuditCandidates": [
+        {
+          "name": "Puente Hills Nissan, City of Industry",
+          "href": "https://www.puentehillsnissan.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 73,
+      "name": "Claremont Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Claremont",
+      "phone": "(909) 853-0397",
+      "rosterId": "2026-11-24:069",
+      "matchedAuditCandidates": [
+        {
+          "name": "Claremont Toyota",
+          "href": "https://www.claremonttoyota.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 74,
+      "name": "Mazda of Claremont",
+      "type": "New Vehicle Franchise",
+      "city": "Claremont",
+      "phone": "(909) 451-5400",
+      "rosterId": "2026-11-24:070",
+      "matchedAuditCandidates": [
+        {
+          "name": "Mazda of Claremont",
+          "href": "https://www.mazdaofclaremont.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 75,
+      "name": "Future KIA of clovis",
+      "type": "New Franchise Dealership",
+      "city": "Clovis",
+      "phone": "(559) 826-1881",
+      "rosterId": "2026-11-24:071",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 76,
+      "name": "Toyota of Clovis",
+      "type": "New Vehicle Franchise",
+      "city": "Clovis",
+      "phone": "(559) 205-9728",
+      "rosterId": "2026-11-24:072",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 77,
+      "name": "Volkswagen of Clovis",
+      "type": "New Vehicle Franchise",
+      "city": "Clovis",
+      "phone": "(559)314-1400",
+      "rosterId": "2026-11-24:073",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 78,
+      "name": "Cadillac of South San Francisco",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(341) 344-4045",
+      "rosterId": "2026-11-24:074",
+      "matchedAuditCandidates": [
+        {
+          "name": "Cadillac of South San Francisco Colma",
+          "href": "https://www.cadillacsouthsanfrancisco.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 79,
+      "name": "Golden State Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(650) 488-2850",
+      "rosterId": "2026-11-24:075",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 80,
+      "name": "Honda of Serramonte",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(855) 983-9852",
+      "rosterId": "2026-11-24:076",
+      "matchedAuditCandidates": [
+        {
+          "name": "Honda of Serramonte Colma",
+          "href": "https://www.hondaofserramonte.com/used-cars/colma/honda-prologue.htm"
+        }
+      ]
+    },
+    {
+      "line": 81,
+      "name": "Nissan of Serramonte",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(650) 488-2850",
+      "rosterId": "2026-11-24:077",
+      "matchedAuditCandidates": [
+        {
+          "name": "Nissan of Serramonte Colma",
+          "href": "https://www.nissanofserramonte.com/inventory/Used-Nissan-LEAF/"
+        }
+      ]
+    },
+    {
+      "line": 82,
+      "name": "Serramonte Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(650) 755-7007",
+      "rosterId": "2026-11-24:078",
+      "matchedAuditCandidates": [
+        {
+          "name": "Serramonte Ford, Colma",
+          "href": "https://www.serramonteford.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 83,
+      "name": "Serramonte Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(650) 992-8200",
+      "rosterId": "2026-11-24:079",
+      "matchedAuditCandidates": [
+        {
+          "name": "Serramonte Kia Colma",
+          "href": "https://www.serramontekia.com/used-inventory/index.htm?normalFuelType=Electric"
+        }
+      ]
+    },
+    {
+      "line": 84,
+      "name": "Serramonte Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(800) 737-2207",
+      "rosterId": "2026-11-24:080",
+      "matchedAuditCandidates": [
+        {
+          "name": "Serramonte Subaru Colma",
+          "href": "https://www.serramontesubaru.com/all-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 85,
+      "name": "Serramonte Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(650) 880-3939",
+      "rosterId": "2026-11-24:081",
+      "matchedAuditCandidates": [
+        {
+          "name": "Serramonte Volkswagen Colma",
+          "href": "https://www.serramontevw.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 86,
+      "name": "Stewart Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(415) 570-7351",
+      "rosterId": "2026-11-24:082",
+      "matchedAuditCandidates": [
+        {
+          "name": "Stewart Chevrolet, Colma",
+          "href": "https://www.stewartcars.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 87,
+      "name": "Stewart Chrysler Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Colma",
+      "phone": "(650) 994-9800",
+      "rosterId": "2026-11-24:083",
+      "matchedAuditCandidates": [
+        {
+          "name": "Stewart Chrysler Dodge Jeep Ram, Colma",
+          "href": "https://www.stewartcdjr.app/cars"
+        }
+      ]
+    },
+    {
+      "line": 88,
+      "name": "Nissan of Serramonte",
+      "type": "Used Vehicle Dealer",
+      "city": "Colma",
+      "phone": "(650) 488-2850",
+      "rosterId": "2026-11-24:084",
+      "matchedAuditCandidates": [
+        {
+          "name": "Nissan of Serramonte Colma",
+          "href": "https://www.nissanofserramonte.com/inventory/Used-Nissan-LEAF/"
+        }
+      ]
+    },
+    {
+      "line": 89,
+      "name": "Hoblit Chevrolet GMC",
+      "type": "New Vehicle Franchise",
+      "city": "Colusa",
+      "phone": "(530) 458-2125",
+      "rosterId": "2026-11-24:085",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hoblit Chevrolet GMC, Colusa",
+          "href": "https://www.hoblitchevy.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 90,
+      "name": "Hoblit Motors Ford",
+      "type": "Used Vehicle Dealer",
+      "city": "Colusa",
+      "phone": "(530) 458-2151",
+      "rosterId": "2026-11-24:086",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hoblit Motors Ford, Colusa",
+          "href": "https://www.hoblitford.com/inventory/used"
+        }
+      ]
+    },
+    {
+      "line": 91,
+      "name": "Concord Mazda",
+      "type": "New Vehicle Franchise",
+      "city": "Concord",
+      "phone": "(925) 326-3000",
+      "rosterId": "2026-11-24:087",
+      "matchedAuditCandidates": [
+        {
+          "name": "Concord Mazda",
+          "href": "https://www.concordmazda.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 92,
+      "name": "Concord Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Concord",
+      "phone": "(925) 676-4400",
+      "rosterId": "2026-11-24:088",
+      "matchedAuditCandidates": [
+        {
+          "name": "Concord Nissan",
+          "href": "https://www.concord-nissan.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 93,
+      "name": "Enterprise Car Sales – Concord",
+      "type": "Used Vehicle Dealer",
+      "city": "Concord",
+      "phone": "(925) 218-1005",
+      "rosterId": "2026-11-24:089",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales – Concord",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-concord-23r3"
+        }
+      ]
+    },
+    {
+      "line": 94,
+      "name": "Lexus of Concord",
+      "type": "New Vehicle Franchise",
+      "city": "Concord",
+      "phone": "(925) 520-3134",
+      "rosterId": "2026-11-24:090",
+      "matchedAuditCandidates": [
+        {
+          "name": "Lexus of Concord",
+          "href": "https://www.lexusofconcord.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 95,
+      "name": "Octane Auto Vault",
+      "type": "Used Vehicle Dealer",
+      "city": "Concord",
+      "phone": "(925) 271-9181",
+      "rosterId": "2026-11-24:091",
+      "matchedAuditCandidates": [
+        {
+          "name": "Octane Auto Vault, Concord",
+          "href": "https://www.octaneautovault.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 96,
+      "name": "Sigma Auto Group Inc.",
+      "type": "Used Vehicle Dealer",
+      "city": "Concord",
+      "phone": "(925) 222-3869",
+      "rosterId": "2026-11-24:092",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sigma Auto Group Inc., Concord",
+          "href": "https://www.sigmaautogroup.co/Inventory.aspx?wsid=261"
+        }
+      ]
+    },
+    {
+      "line": 97,
+      "name": "High Adrenaline Enterprises/Contra Costa Powersports",
+      "type": "Motorcycle Dealership",
+      "city": "Contra Costa",
+      "phone": "(925) 687-7742",
+      "rosterId": "2026-11-24:093",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 98,
+      "name": "Corning Ford",
+      "type": "Used Vehicle Dealer",
+      "city": "Corning",
+      "phone": "(530) 670-3761",
+      "rosterId": "2026-11-24:094",
+      "matchedAuditCandidates": [
+        {
+          "name": "Corning Ford",
+          "href": "https://www.corningford.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 99,
+      "name": "Cardinale Way Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Corona",
+      "phone": "(951) 550-0810",
+      "rosterId": "2026-11-24:095",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 100,
+      "name": "Fans Automotive LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Corona",
+      "phone": "(951) 666-0952",
+      "rosterId": "2026-11-24:096",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 101,
+      "name": "SAG California",
+      "type": "Used Vehicle Franchise",
+      "city": "Corona",
+      "phone": "(909) 906-0611",
+      "rosterId": "2026-11-24:097",
+      "matchedAuditCandidates": [
+        {
+          "name": "SAG California Corona",
+          "href": "https://www.sagcalifornia.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 102,
+      "name": "Rao Corporation",
+      "type": "Used Vehicle Dealer",
+      "city": "Corona",
+      "phone": "(951) 215-6776",
+      "rosterId": "2026-11-24:098",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 103,
+      "name": "CA Beemer’s Tesler’s",
+      "type": "Used Vehicle Dealer",
+      "city": "Costa Mesa",
+      "phone": "(714) 444-2300",
+      "rosterId": "2026-11-24:099",
+      "matchedAuditCandidates": [
+        {
+          "name": "CA Beemer's Tesler's Costa Mesa",
+          "href": "https://www.cars.com/dealers/87927/california-beemers-teslers/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 104,
+      "name": "Carbeeco",
+      "type": "Used Vehicle Dealer",
+      "city": "Costa Mesa",
+      "phone": "(510)984-8336",
+      "rosterId": "2026-11-24:100",
+      "matchedAuditCandidates": [
+        {
+          "name": "Carbeeco Costa Mesa",
+          "href": "https://www.carbeeco.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 105,
+      "name": "Connell Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Costa Mesa",
+      "phone": "(714) 546-1200",
+      "rosterId": "2026-11-24:101",
+      "matchedAuditCandidates": [
+        {
+          "name": "Connell Chevrolet Costa Mesa",
+          "href": "https://www.connellchevrolet.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 106,
+      "name": "Deboss Machinery DBA Deboss Motors",
+      "type": "Used Vehicle Franchise",
+      "city": "Costa Mesa",
+      "phone": "(949) 506-0000",
+      "rosterId": "2026-11-24:102",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 107,
+      "name": "Newport Fisker",
+      "type": "New Vehicle Franchise",
+      "city": "Costa Mesa",
+      "phone": "(949) 234-6360",
+      "rosterId": "2026-11-24:103",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 108,
+      "name": "Culver City Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Culver City",
+      "phone": "(424) 298-6800",
+      "rosterId": "2026-11-24:104",
+      "matchedAuditCandidates": [
+        {
+          "name": "Culver City Toyota",
+          "href": "https://www.culvercitytoyota.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 109,
+      "name": "Enterprise Car Sales – Culver City",
+      "type": "Used Vehicle Dealer",
+      "city": "Culver City",
+      "phone": "(310) 398-2300",
+      "rosterId": "2026-11-24:105",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 110,
+      "name": "Century Auto Credit, LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Daly City",
+      "phone": "(650) 992-7777",
+      "rosterId": "2026-11-24:106",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 111,
+      "name": "EZ Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Daly City",
+      "phone": "(650) 900-3990",
+      "rosterId": "2026-11-24:107",
+      "matchedAuditCandidates": [
+        {
+          "name": "EZ Auto Sales Daly City",
+          "href": "https://www.ezautosalesinc.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 112,
+      "name": "Green Light Auto Wholesale",
+      "type": "Used Vehicle Dealer",
+      "city": "Daly City",
+      "phone": "(650) 488-0900",
+      "rosterId": "2026-11-24:108",
+      "matchedAuditCandidates": [
+        {
+          "name": "Green Light Auto Wholesale Daly City",
+          "href": "https://www.greenlightevs.com/used-cars"
+        }
+      ]
+    },
+    {
+      "line": 113,
+      "name": "Harper Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Daly City",
+      "phone": "(650) 488-0900",
+      "rosterId": "2026-11-24:109",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 114,
+      "name": "Hanlees Chrysler Dodge Jeep Ram Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Davis",
+      "phone": "(530) 757-3770",
+      "rosterId": "2026-11-24:110",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 115,
+      "name": "Hanlees Davis Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Davis",
+      "phone": "(530) 231-3300",
+      "rosterId": "2026-11-24:111",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hanlees Davis Chevrolet",
+          "href": "https://www.hanleesdavischevy.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 116,
+      "name": "Hanlees Davis Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Davis",
+      "phone": "(530) 231-3000",
+      "rosterId": "2026-11-24:112",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hanlees Davis Nissan",
+          "href": "https://www.hanleesdavisnissan.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 117,
+      "name": "Hanlees Davis Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Davis",
+      "phone": "(530) 753-3352",
+      "rosterId": "2026-11-24:113",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hanlees Davis Toyota",
+          "href": "https://www.hanleesdavistoyota.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 118,
+      "name": "City Auto Center",
+      "type": "Used Vehicle Dealer",
+      "city": "Davis",
+      "phone": "(530) 746-2277",
+      "rosterId": "2026-11-24:114",
+      "matchedAuditCandidates": [
+        {
+          "name": "City Auto Center, Davis",
+          "href": "https://www.cityautocenter.net/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 119,
+      "name": "Downey Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Downey",
+      "phone": "(562) 526-6391",
+      "rosterId": "2026-11-24:115",
+      "matchedAuditCandidates": [
+        {
+          "name": "Downey Nissan",
+          "href": "https://www.downeynissan.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 120,
+      "name": "Bravo Nissan of Duarte",
+      "type": "New Vehicle Franchise",
+      "city": "Duarte",
+      "phone": "(626) 599-7500",
+      "rosterId": "2026-11-24:116",
+      "matchedAuditCandidates": [
+        {
+          "name": "Bravo Nissan of Duarte",
+          "href": "https://www.bravonissanofduarte.com/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 121,
+      "name": "Dublin Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Dublin",
+      "phone": "(925) 452-7906",
+      "rosterId": "2026-11-24:117",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 122,
+      "name": "Dublin Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Dublin",
+      "phone": "(925) 594-6290",
+      "rosterId": "2026-11-24:118",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 123,
+      "name": "Auto City Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "El Cajon",
+      "phone": "(619) 588-4349",
+      "rosterId": "2026-11-24:119",
+      "matchedAuditCandidates": [
+        {
+          "name": "Auto City Sales, El Cajon",
+          "href": "https://www.goautocity.com/current-inventory"
+        }
+      ]
+    },
+    {
+      "line": 124,
+      "name": "El Cajon Ford",
+      "type": "New Vehicle Franchise",
+      "city": "El Cajon",
+      "phone": "(619) 312-4107",
+      "rosterId": "2026-11-24:120",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 125,
+      "name": "Enterprise Car Sales – El Cajon",
+      "type": "Used Vehicle Dealer",
+      "city": "El Cajon",
+      "phone": "(619) 579-5566",
+      "rosterId": "2026-11-24:121",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales, El Cajon",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-el-cajon-32rf"
+        }
+      ]
+    },
+    {
+      "line": 126,
+      "name": "El Cajon Mitsubishi",
+      "type": "New Vehicle Franchise",
+      "city": "El Cajon",
+      "phone": "(619) 588-2922",
+      "rosterId": "2026-11-24:122",
+      "matchedAuditCandidates": [
+        {
+          "name": "El Cajon Mitsubishi",
+          "href": "https://elcajonmitsubishi.com/used-cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 127,
+      "name": "Hyundai of El cajon",
+      "type": "New Vehicle Franchise",
+      "city": "El Cajon",
+      "phone": "(619) 485-9238",
+      "rosterId": "2026-11-24:123",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 128,
+      "name": "Team Kia of El Cajon",
+      "type": "New Vehicle Franchise",
+      "city": "El Cajon",
+      "phone": "(619) 377-1161",
+      "rosterId": "2026-11-24:124",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 129,
+      "name": "Auto Import Sales*",
+      "type": "Used Vehicle Dealer",
+      "city": "El Cerrito",
+      "phone": "(510) 234-1100",
+      "rosterId": "2026-11-24:125",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 130,
+      "name": "Apollo Auto Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "El Monte",
+      "phone": "(626) 672-0450",
+      "rosterId": "2026-11-24:126",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 131,
+      "name": "Edition Motors, LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "El Monte",
+      "phone": "(626) 778-1439",
+      "rosterId": "2026-11-24:127",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 132,
+      "name": "Focus Auto Service",
+      "type": "Used Vehicle Dealer",
+      "city": "El Monte",
+      "phone": "(626) 565-9229",
+      "rosterId": "2026-11-24:128",
+      "matchedAuditCandidates": [
+        {
+          "name": "Focus Auto Service El Monte",
+          "href": "https://www.focusautola.com/inventory/tesla/model-y/e193/"
+        }
+      ]
+    },
+    {
+      "line": 133,
+      "name": "Longo Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "El Monte",
+      "phone": "(626) 539-2403",
+      "rosterId": "2026-11-24:129",
+      "matchedAuditCandidates": [
+        {
+          "name": "Longo Toyota, El Monte",
+          "href": "https://www.longotoyota.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 134,
+      "name": "Lucy Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "El Monte",
+      "phone": "(626) 658-3955",
+      "rosterId": "2026-11-24:130",
+      "matchedAuditCandidates": [
+        {
+          "name": "Lucy Auto Sales El Monte",
+          "href": "https://www.capitalone.com/cars/dealers/lucy-auto-sales-el-monte-ca-55812"
+        }
+      ]
+    },
+    {
+      "line": 135,
+      "name": "Elk Grove Audi",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(916) 473-1590",
+      "rosterId": "2026-11-24:131",
+      "matchedAuditCandidates": [
+        {
+          "name": "Elk Grove Audi",
+          "href": "https://www.audielkgrove.com/en/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 136,
+      "name": "ELK GROVE HYUNDAI",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(279) 348-2562",
+      "rosterId": "2026-11-24:132",
+      "matchedAuditCandidates": [
+        {
+          "name": "Elk Grove Hyundai",
+          "href": "https://www.elkgrovehyundai.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 137,
+      "name": "Elk Grove Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(916) 405-8834",
+      "rosterId": "2026-11-24:133",
+      "matchedAuditCandidates": [
+        {
+          "name": "Elk Grove Toyota",
+          "href": "https://www.elkgrovetoyota.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 138,
+      "name": "Elk Grove Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(877) 663-4513",
+      "rosterId": "2026-11-24:134",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 139,
+      "name": "Mazda Elk Grove",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(916) 287-7990",
+      "rosterId": "2026-11-24:135",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 140,
+      "name": "Nissan Ek Grove",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(916) 405-5000",
+      "rosterId": "2026-11-24:136",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 141,
+      "name": "Elk Grove Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(916) 931-2597",
+      "rosterId": "2026-11-24:137",
+      "matchedAuditCandidates": [
+        {
+          "name": "Elk Grove Chevrolet",
+          "href": "https://www.myelkgrovechevrolet.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 142,
+      "name": "Elk Grove Dodge Chrysler Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(833) 857-1488",
+      "rosterId": "2026-11-24:138",
+      "matchedAuditCandidates": [
+        {
+          "name": "Elk Grove Dodge Chrysler Jeep Ram",
+          "href": "https://www.elkgrovecdjr.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 143,
+      "name": "Elk Grove Acura",
+      "type": "New Vehicle Franchise",
+      "city": "Elk Grove",
+      "phone": "(833) 865-1438",
+      "rosterId": "2026-11-24:139",
+      "matchedAuditCandidates": [
+        {
+          "name": "Elk Grove Acura",
+          "href": "https://www.elkgroveacura.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 144,
+      "name": "Encinitas Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Encinitas",
+      "phone": "(760) 753-6286",
+      "rosterId": "2026-11-24:140",
+      "matchedAuditCandidates": [
+        {
+          "name": "Encinitas Ford",
+          "href": "https://www.encinitasford.com/inventory/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 145,
+      "name": "Herman Cook Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Encinitas",
+      "phone": "(760) 753-6256",
+      "rosterId": "2026-11-24:141",
+      "matchedAuditCandidates": [
+        {
+          "name": "Herman Cook Volkswagen, Encinitas",
+          "href": "https://www.cookvw.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 146,
+      "name": "Hyundai Escondido",
+      "type": "New Vehicle Franchise",
+      "city": "Escondido",
+      "phone": "(760) 294-2300",
+      "rosterId": "2026-11-24:142",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 147,
+      "name": "Mossy Volkswagen & Mitsubishi Escondido",
+      "type": "New Vehicle Franchise",
+      "city": "Escondido",
+      "phone": "(760) 745-7551",
+      "rosterId": "2026-11-24:143",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 148,
+      "name": "Quality Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Escondido",
+      "phone": "(760) 884-8127",
+      "rosterId": "2026-11-24:144",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 149,
+      "name": "Toyota of Escondido",
+      "type": "New Vehicle Franchise",
+      "city": "Escondido",
+      "phone": "(760) 746-0601",
+      "rosterId": "2026-11-24:145",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota of Escondido",
+          "href": "https://www.toyotaescondido.com/certified-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 150,
+      "name": "Genesis of Escondido",
+      "type": "Used Vehicle Dealer",
+      "city": "Escondido",
+      "phone": "(442) 999-6001",
+      "rosterId": "2026-11-24:146",
+      "matchedAuditCandidates": [
+        {
+          "name": "Genesis of Escondido",
+          "href": "https://www.genesisofescondido.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 151,
+      "name": "North County Cadillac GMC",
+      "type": "New Vehicle Franchise",
+      "city": "Escondido",
+      "phone": "(866) 238-0403",
+      "rosterId": "2026-11-24:147",
+      "matchedAuditCandidates": [
+        {
+          "name": "North County Cadillac GMC, Escondido",
+          "href": "https://www.ncbcg.com/shop-vehicles-under-30k.htm"
+        }
+      ]
+    },
+    {
+      "line": 152,
+      "name": "McCrea Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Eureka",
+      "phone": "(707) 512-4678",
+      "rosterId": "2026-11-24:148",
+      "matchedAuditCandidates": [
+        {
+          "name": "McCrea Motors, Eureka",
+          "href": "https://www.mccreanissan.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 153,
+      "name": "Mid-City Motor World",
+      "type": "Used Vehicle Dealer",
+      "city": "Eureka",
+      "phone": "(707) 443-4871",
+      "rosterId": "2026-11-24:149",
+      "matchedAuditCandidates": [
+        {
+          "name": "Mid-City Motor World, Eureka",
+          "href": "https://www.midcitymotorworld.com/sitemap.aspx"
+        }
+      ]
+    },
+    {
+      "line": 154,
+      "name": "Northwood Auto Plaza",
+      "type": "New Vehicle Franchise",
+      "city": "Eureka",
+      "phone": "(707) 832-4799",
+      "rosterId": "2026-11-24:150",
+      "matchedAuditCandidates": [
+        {
+          "name": "Northwood Auto Plaza, Eureka",
+          "href": "https://www.northwoodchevy.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 155,
+      "name": "Monarch Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Exeter",
+      "phone": "(559) 592-3800",
+      "rosterId": "2026-11-24:151",
+      "matchedAuditCandidates": [
+        {
+          "name": "Monarch Ford, Exeter",
+          "href": "https://www.monarchford.net/used-cars-for-sale-in-exeter-ca-dtw/"
+        }
+      ]
+    },
+    {
+      "line": 156,
+      "name": "Fairfield Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Fairfield",
+      "phone": "(707) 639-8956",
+      "rosterId": "2026-11-24:152",
+      "matchedAuditCandidates": [
+        {
+          "name": "Fairfield Chevrolet",
+          "href": "https://cardealsnet.com/fairfieldchevrolet/used/"
+        }
+      ]
+    },
+    {
+      "line": 157,
+      "name": "Hanlees Toyota Fairfield",
+      "type": "New Vehicle Franchise",
+      "city": "Fairfield",
+      "phone": "(707) 920-2700",
+      "rosterId": "2026-11-24:153",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hanlees Toyota Fairfield",
+          "href": "https://www.hanleesfairfieldtoyota.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 158,
+      "name": "Volkswagen of Fairfield",
+      "type": "New Vehicle Franchise",
+      "city": "Fairfield",
+      "phone": "(707) 402-6910",
+      "rosterId": "2026-11-24:154",
+      "matchedAuditCandidates": [
+        {
+          "name": "Volkswagen of Fairfield",
+          "href": "https://www.vwoffairfield.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 159,
+      "name": "Folsom Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Folsom",
+      "phone": "(916) 790-2967",
+      "rosterId": "2026-11-24:155",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 160,
+      "name": "Folsom Lake Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Folsom",
+      "phone": "(916) 353-2000",
+      "rosterId": "2026-11-24:156",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 161,
+      "name": "Folsom Lake Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Folsom",
+      "phone": "(279) 300-2118",
+      "rosterId": "2026-11-24:157",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 162,
+      "name": "Folsom Lake Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Folsom",
+      "phone": "(916) 846-9825",
+      "rosterId": "2026-11-24:158",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 163,
+      "name": "Lumin Fisker of Folsom*",
+      "type": "New Vehicle Franchise",
+      "city": "Folsom",
+      "phone": "(916) 848-6282",
+      "rosterId": "2026-11-24:159",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 164,
+      "name": "Fontana Motors Direct",
+      "type": "Used Vehicle Dealer",
+      "city": "Fontana",
+      "phone": "(909) 895-4370",
+      "rosterId": "2026-11-24:160",
+      "matchedAuditCandidates": [
+        {
+          "name": "Fontana Motors Direct",
+          "href": "https://www.fontanamotorsdirect.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 165,
+      "name": "Rotolo Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Fontana",
+      "phone": "(866) 506-9728",
+      "rosterId": "2026-11-24:161",
+      "matchedAuditCandidates": [
+        {
+          "name": "Rotolo Chevrolet Fontana",
+          "href": "https://www.rotolochevrolet.com/llm/inventory/?type=Used"
+        }
+      ]
+    },
+    {
+      "line": 166,
+      "name": "California Auto Finance Group",
+      "type": "Used Vehicle Dealer",
+      "city": "Fontana",
+      "phone": "(909) 359-6418",
+      "rosterId": "2026-11-24:162",
+      "matchedAuditCandidates": [
+        {
+          "name": "California Auto Finance Group Fontana",
+          "href": "https://www.californiaautofinancegroup.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 167,
+      "name": "Fontana Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Fontana",
+      "phone": "(909) 574-2288",
+      "rosterId": "2026-11-24:163",
+      "matchedAuditCandidates": [
+        {
+          "name": "Fontana Nissan",
+          "href": "https://www.fontananissan.com/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 168,
+      "name": "Ryvid Inc.",
+      "type": "Motorcycle Dealership",
+      "city": "Fountain Valley",
+      "phone": "(714) 883-2341",
+      "rosterId": "2026-11-24:164",
+      "matchedAuditCandidates": [
+        {
+          "name": "Ryvid Inc Fountain Valley",
+          "href": "https://ryvid.com/"
+        }
+      ]
+    },
+    {
+      "line": 169,
+      "name": "Sierra Auto Center - Fowler",
+      "type": "New Vehicle Franchise",
+      "city": "Fowler",
+      "phone": "(559) 316-7045",
+      "rosterId": "2026-11-24:165",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sierra Auto Center, Fowler",
+          "href": "https://www.sierrafowler.com/Inventory.aspx?wsid=305"
+        }
+      ]
+    },
+    {
+      "line": 170,
+      "name": "ApexCars.Net",
+      "type": "Used Vehicle Dealer",
+      "city": "Fremont",
+      "phone": "(510) 266-0801",
+      "rosterId": "2026-11-24:166",
+      "matchedAuditCandidates": [
+        {
+          "name": "ApexCars.Net Fremont",
+          "href": "https://www.capitalone.com/cars/dealers/apexcars-dot-net-fremont-ca-41482"
+        }
+      ]
+    },
+    {
+      "line": 171,
+      "name": "Enterprise Car Sales – Fremont",
+      "type": "Used Vehicle Dealer",
+      "city": "Fremont",
+      "phone": "(925) 412-3027",
+      "rosterId": "2026-11-24:167",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Fremont",
+          "href": "https://www.capitalone.com/cars/dealers/enterprise-car-sales-fremont-ca-49497"
+        }
+      ]
+    },
+    {
+      "line": 172,
+      "name": "Fremont Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Fremont",
+      "phone": "(510) 730-3917",
+      "rosterId": "2026-11-24:168",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 173,
+      "name": "Premier Nissan of Fremont",
+      "type": "New Vehicle Franchise",
+      "city": "Fremont",
+      "phone": "(510) 279-3617",
+      "rosterId": "2026-11-24:169",
+      "matchedAuditCandidates": [
+        {
+          "name": "Premier Nissan of Fremont",
+          "href": "https://www.premiernissanoffremont.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 174,
+      "name": "Premier Subaru of Fremont",
+      "type": "New Vehicle Franchise",
+      "city": "Fremont",
+      "phone": "(510) 319-5500",
+      "rosterId": "2026-11-24:170",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 175,
+      "name": "Yama Auto Brokers Inc.",
+      "type": "Used Vehicle Dealer",
+      "city": "Fremont",
+      "phone": "(510) 745-7116",
+      "rosterId": "2026-11-24:171",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 176,
+      "name": "EZ Auto Sales LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Fremont",
+      "phone": "(510) 945-5555",
+      "rosterId": "2026-11-24:172",
+      "matchedAuditCandidates": [
+        {
+          "name": "EZ Auto Sales LLC Fremont",
+          "href": "https://ezautosalesllc.mycarsonline.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 177,
+      "name": "Blue Eagle Motors",
+      "type": "New Vehicle Franchise",
+      "city": "Fremont",
+      "phone": "(510) 689-7584",
+      "rosterId": "2026-11-24:173",
+      "matchedAuditCandidates": [
+        {
+          "name": "Blue Eagle Motors Fremont",
+          "href": "https://www.blueeaglemotors.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 178,
+      "name": "Blackstone Cadillac",
+      "type": "New Vehicle Franchise",
+      "city": "Fresno",
+      "phone": "(559) 431-6008",
+      "rosterId": "2026-11-24:174",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 179,
+      "name": "Blackstone Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Fresno",
+      "phone": "(559) 431-6001",
+      "rosterId": "2026-11-24:175",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 180,
+      "name": "Lithia Ford of Fresno",
+      "type": "New Vehicle Franchise",
+      "city": "Fresno",
+      "phone": "(559) 777-6952",
+      "rosterId": "2026-11-24:176",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 181,
+      "name": "Sams Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Fresno",
+      "phone": "(559) 233-6666",
+      "rosterId": "2026-11-24:177",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sams Auto Sales, Fresno",
+          "href": "https://www.samsautosalesinc.com/Inventory.aspx?wsid=65"
+        }
+      ]
+    },
+    {
+      "line": 182,
+      "name": "Sierra Auto Center - Fresno",
+      "type": "New Vehicle Franchise",
+      "city": "Fresno",
+      "phone": "(559) 229-9200",
+      "rosterId": "2026-11-24:178",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sierra Auto Center, Fresno",
+          "href": "https://sierra-auto-center-1.autodealerswebsite.com/inventory?sort=make-asc&perPage=100"
+        }
+      ]
+    },
+    {
+      "line": 183,
+      "name": "Fresno Mitsubishi",
+      "type": "New Vehicle Franchise",
+      "city": "Fresno",
+      "phone": "(559) 530-8726",
+      "rosterId": "2026-11-24:179",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 184,
+      "name": "Auto Dealz of Fresno",
+      "type": "Used Vehicle Dealer",
+      "city": "Fresno",
+      "phone": "(855) 912-4646",
+      "rosterId": "2026-11-24:180",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 185,
+      "name": "Auto Sale of K & Z",
+      "type": "Used Vehicle Dealer",
+      "city": "Fullerton",
+      "phone": "(949) 339-2004",
+      "rosterId": "2026-11-24:181",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 186,
+      "name": "Ocean Subaru Of Fullerton",
+      "type": "New Vehicle Franchise",
+      "city": "Fullerton",
+      "phone": "(562) 267-9231",
+      "rosterId": "2026-11-24:182",
+      "matchedAuditCandidates": [
+        {
+          "name": "Ocean Subaru of Fullerton",
+          "href": "https://www.oceansubaruoc.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 187,
+      "name": "Simpson Chevrolet of Garden Grove",
+      "type": "New Vehicle Franchise",
+      "city": "Garden Grove",
+      "phone": "(714) 534-2700",
+      "rosterId": "2026-11-24:183",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 188,
+      "name": "Volks Wagen Of Garden Grove",
+      "type": "New Vehicle Franchise",
+      "city": "Garden Grove",
+      "phone": "(714) 590-4000",
+      "rosterId": "2026-11-24:184",
+      "matchedAuditCandidates": [
+        {
+          "name": "Volkswagen of Garden Grove",
+          "href": "https://www.vwofgg.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 189,
+      "name": "Enterprise Car Sales – Gardena",
+      "type": "Used Vehicle Dealer",
+      "city": "Gardena",
+      "phone": "(310) 323-2424",
+      "rosterId": "2026-11-24:185",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 190,
+      "name": "Hyundai of Gilroy",
+      "type": "New Vehicle Franchise",
+      "city": "Gilroy",
+      "phone": "(408) 842-0400",
+      "rosterId": "2026-11-24:186",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hyundai of Gilroy",
+          "href": "https://www.hyundaiofgilroy.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 191,
+      "name": "Nissan of Gilroy",
+      "type": "New Vehicle Franchise",
+      "city": "Gilroy",
+      "phone": "(877) 396-5201",
+      "rosterId": "2026-11-24:187",
+      "matchedAuditCandidates": [
+        {
+          "name": "Nissan of Gilroy",
+          "href": "https://www.nissanofgilroy.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 192,
+      "name": "Cardinale Way Hyundai of Glendora",
+      "type": "New Vehicle Franchise",
+      "city": "Glendora",
+      "phone": "(909) 600-0610",
+      "rosterId": "2026-11-24:188",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 193,
+      "name": "Sedona Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Glendora",
+      "phone": "626-385-9159",
+      "rosterId": "2026-11-24:189",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sedona Motors Glendora",
+          "href": "https://www.sedonamotorsca.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 194,
+      "name": "Toyota of Santa Barbara",
+      "type": "New Vehicle Franchise",
+      "city": "Goleta",
+      "phone": "(833) 651-3872",
+      "rosterId": "2026-11-24:190",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota of Santa Barbara, Goleta",
+          "href": "https://www.toyotaofsantabarbara.com/search/used/?tp=used"
+        }
+      ]
+    },
+    {
+      "line": 195,
+      "name": "Freeway Toyota of Hanford",
+      "type": "New Vehicle Franchise",
+      "city": "Hanford",
+      "phone": "(559) 587-3500",
+      "rosterId": "2026-11-24:191",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 196,
+      "name": "Hanford Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Hanford",
+      "phone": "(559) 582-2277",
+      "rosterId": "2026-11-24:192",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hanford Hyundai",
+          "href": "https://www.hanfordhyundai.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 197,
+      "name": "Jim's Auto Sales, INC.",
+      "type": "Used Vehicle Franchise",
+      "city": "Harbor City",
+      "phone": "(310) 830-0033",
+      "rosterId": "2026-11-24:193",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 198,
+      "name": "Feel Good Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Hawthorne",
+      "phone": "(424) 600-9339",
+      "rosterId": "2026-11-24:194",
+      "matchedAuditCandidates": [
+        {
+          "name": "Feel Good Motors Hawthorne",
+          "href": "https://www.feelgoodmotors.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 199,
+      "name": "1st Choice Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Hayward",
+      "phone": "(510) 691-4724",
+      "rosterId": "2026-11-24:195",
+      "matchedAuditCandidates": [
+        {
+          "name": "1st Choice Auto Sales Hayward",
+          "href": "https://www.1stchoiceautosale.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 200,
+      "name": "AutoNation Toyota Hayward",
+      "type": "New Vehicle Franchise",
+      "city": "Hayward",
+      "phone": "(510) 224-4854",
+      "rosterId": "2026-11-24:196",
+      "matchedAuditCandidates": [
+        {
+          "name": "AutoNation Toyota Hayward",
+          "href": "https://www.autonationtoyotahayward.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 201,
+      "name": "Hayward Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Hayward",
+      "phone": "(510) 999-8432",
+      "rosterId": "2026-11-24:197",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hayward Kia",
+          "href": "https://www.haywardkia.com/used-low-mileage-vehicles.html"
+        }
+      ]
+    },
+    {
+      "line": 202,
+      "name": "Hayward Mitsubishi",
+      "type": "New Vehicle Franchise",
+      "city": "Hayward",
+      "phone": "(510) 999-5999",
+      "rosterId": "2026-11-24:198",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hayward Mitsubishi",
+          "href": "https://www.sanleandromitsubishi.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 203,
+      "name": "Hayward Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Hayward",
+      "phone": "(510) 372-2800",
+      "rosterId": "2026-11-24:199",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hayward Nissan",
+          "href": "https://www.haywardnissan.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 204,
+      "name": "One Subaru of Hayward",
+      "type": "New Vehicle Franchise",
+      "city": "Hayward",
+      "phone": "(510) 826-0000",
+      "rosterId": "2026-11-24:200",
+      "matchedAuditCandidates": [
+        {
+          "name": "One Subaru of Hayward",
+          "href": "https://subaruofhayward.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 205,
+      "name": "S&R Motors*",
+      "type": "Used Vehicle Dealer",
+      "city": "Hayward",
+      "phone": "(408) 785-1252",
+      "rosterId": "2026-11-24:201",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 206,
+      "name": "hayward auto connection dba Auto Deals",
+      "type": "New Vehicle Franchise",
+      "city": "Hayward",
+      "phone": "(650) 994-4515",
+      "rosterId": "2026-11-24:202",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hayward Auto Connection DBA Auto Deals",
+          "href": "https://www.autodealshayward.com/"
+        }
+      ]
+    },
+    {
+      "line": 207,
+      "name": "Elite Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Hayward",
+      "phone": "(415) 999-8265",
+      "rosterId": "2026-11-24:203",
+      "matchedAuditCandidates": [
+        {
+          "name": "Elite Motors Hayward",
+          "href": "https://www.goelitemotors.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 208,
+      "name": "Hayward Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Hayward",
+      "phone": "(510) 906-8604",
+      "rosterId": "2026-11-24:204",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hayward Honda",
+          "href": "https://www.haywardhonda.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 209,
+      "name": "Tim Moran Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Hemet",
+      "phone": "(951) 658-4401",
+      "rosterId": "2026-11-24:205",
+      "matchedAuditCandidates": [
+        {
+          "name": "Tim Moran Chevrolet Hemet",
+          "href": "https://www.timmoranchevy.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 210,
+      "name": "Tim Moran Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Hemet",
+      "phone": "(951) 396-7250",
+      "rosterId": "2026-11-24:206",
+      "matchedAuditCandidates": [
+        {
+          "name": "Tim Moran Ford Hemet",
+          "href": "https://www.timmoranford.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 211,
+      "name": "Tim Moran Hyundai Hemet",
+      "type": "New Vehicle Franchise",
+      "city": "Hemet",
+      "phone": "(951) 658-3188",
+      "rosterId": "2026-11-24:207",
+      "matchedAuditCandidates": [
+        {
+          "name": "Tim Moran Hyundai Hemet",
+          "href": "https://www.timmoranhyundai.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 212,
+      "name": "Greenwood Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Hollister",
+      "phone": "(831) 271-1016",
+      "rosterId": "2026-11-24:208",
+      "matchedAuditCandidates": [
+        {
+          "name": "Greenwood Ford, Hollister",
+          "href": "https://www.teamgreenwoodford.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 213,
+      "name": "Hollywood Rides Inc",
+      "type": "New Vehicle Franchise",
+      "city": "Hollywood",
+      "phone": "(818)452-3311",
+      "rosterId": "2026-11-24:209",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 214,
+      "name": "Carster",
+      "type": "Used Vehicle Dealer",
+      "city": "Huntington Beach",
+      "phone": "(951) 818-5078",
+      "rosterId": "2026-11-24:210",
+      "matchedAuditCandidates": [
+        {
+          "name": "Carster Huntington Beach",
+          "href": "https://www.carstercars.com/pre-owned-cars"
+        }
+      ]
+    },
+    {
+      "line": 215,
+      "name": "DeLillo Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Huntington Beach",
+      "phone": "(714) 847-6087",
+      "rosterId": "2026-11-24:211",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 216,
+      "name": "Enterprise Car Sales – Huntington Beach",
+      "type": "Used Vehicle Dealer",
+      "city": "Huntington Beach",
+      "phone": "(714) 841-4141",
+      "rosterId": "2026-11-24:212",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Huntington Beach",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-huntington-beach-32r4"
+        }
+      ]
+    },
+    {
+      "line": 217,
+      "name": "Sutherlin Subaru Huntington Beach",
+      "type": "New Vehicle Franchise",
+      "city": "Huntington Beach",
+      "phone": "(657) 656-8708",
+      "rosterId": "2026-11-24:213",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 218,
+      "name": "United Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Imperial",
+      "phone": "(760) 457-0050",
+      "rosterId": "2026-11-24:214",
+      "matchedAuditCandidates": [
+        {
+          "name": "United Toyota Imperial",
+          "href": "https://www.unitedtoyotaimperial.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 219,
+      "name": "La City Cars",
+      "type": "Used Vehicle Dealer",
+      "city": "Inglewood",
+      "phone": "(213) 335-2323",
+      "rosterId": "2026-11-24:215",
+      "matchedAuditCandidates": [
+        {
+          "name": "La City Cars Inglewood",
+          "href": "https://www.lacitycars.com/inventory.php?fuel_type=Electric&location=Inglewood&make=Nissan&p=inventory&sort=price&status=Available&type=Used&view=list"
+        }
+      ]
+    },
+    {
+      "line": 220,
+      "name": "LAX Chrysler Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Inglewood",
+      "phone": "(424) 285-1343",
+      "rosterId": "2026-11-24:216",
+      "matchedAuditCandidates": [
+        {
+          "name": "LAX Chrysler Dodge Jeep Ram Inglewood",
+          "href": "https://www.laxcdjr.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 221,
+      "name": "Techiia Motorsports",
+      "type": "Used Vehicle Dealer",
+      "city": "Inglewood",
+      "phone": "(323) 229-4345",
+      "rosterId": "2026-11-24:217",
+      "matchedAuditCandidates": [
+        {
+          "name": "Techiia Motorsports Inglewood",
+          "href": "https://www.techiiacarsales.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 222,
+      "name": "Irvine Auto Hub",
+      "type": "Used Vehicle Dealer",
+      "city": "Irvine",
+      "phone": "(949) 228-9108",
+      "rosterId": "2026-11-24:218",
+      "matchedAuditCandidates": [
+        {
+          "name": "Irvine Auto Hub",
+          "href": "https://irvineautohub.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 223,
+      "name": "Kia of Irvine",
+      "type": "New Vehicle Franchise",
+      "city": "Irvine",
+      "phone": "(949) 777-2300",
+      "rosterId": "2026-11-24:219",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 224,
+      "name": "Mesa Luxury Imports",
+      "type": "Used Vehicle Dealer",
+      "city": "Irvine",
+      "phone": "(949) 209-4501",
+      "rosterId": "2026-11-24:220",
+      "matchedAuditCandidates": [
+        {
+          "name": "Mesa Luxury Imports Irvine",
+          "href": "https://www.mesaluxuryimports.com/pre-owned-cars"
+        }
+      ]
+    },
+    {
+      "line": 225,
+      "name": "Norm Reeves Genesis of Irvine",
+      "type": "New Vehicle Franchise",
+      "city": "Irvine",
+      "phone": "(949) 356-9232",
+      "rosterId": "2026-11-24:221",
+      "matchedAuditCandidates": [
+        {
+          "name": "Norm Reeves Genesis of Irvine",
+          "href": "https://www.genesisofirvine.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 226,
+      "name": "Simpson Chevrolet of Irvine",
+      "type": "New Vehicle Franchise",
+      "city": "Irvine",
+      "phone": "(949) 234-7499",
+      "rosterId": "2026-11-24:222",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 227,
+      "name": "Tuttle-Click Ford Lincoln",
+      "type": "New Vehicle Franchise",
+      "city": "Irvine",
+      "phone": "(949) 472-5352",
+      "rosterId": "2026-11-24:223",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 228,
+      "name": "A Buyers Choice",
+      "type": "Used Vehicle Dealer",
+      "city": "Jurupa Valley",
+      "phone": "(951) 681-2101",
+      "rosterId": "2026-11-24:224",
+      "matchedAuditCandidates": [
+        {
+          "name": "A Buyers Choice Jurupa Valley",
+          "href": "https://www.mybestcar.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 229,
+      "name": "Enterprise Car Sales – Kearny Mesa",
+      "type": "Used Vehicle Dealer",
+      "city": "Kearny Mesa",
+      "phone": "(619) 604-1210",
+      "rosterId": "2026-11-24:225",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales, Kearny Mesa",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-kearny-mesa-32rk"
+        }
+      ]
+    },
+    {
+      "line": 230,
+      "name": "EpikSun Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "La Mesa",
+      "phone": "(858) 222-2223",
+      "rosterId": "2026-11-24:226",
+      "matchedAuditCandidates": [
+        {
+          "name": "EpikSun Motors, La Mesa",
+          "href": "https://www.epiksunmotors.com/pre-owned-cars"
+        }
+      ]
+    },
+    {
+      "line": 231,
+      "name": "Sedano Ford",
+      "type": "New Vehicle Franchise",
+      "city": "La Mesa",
+      "phone": "619-648-8691",
+      "rosterId": "2026-11-24:227",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sedano Ford, La Mesa",
+          "href": "https://www.sedanoford.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 232,
+      "name": "Hyundai of La Quinta",
+      "type": "New Vehicle Dealer",
+      "city": "La Quinta",
+      "phone": "(760) 564-5070",
+      "rosterId": "2026-11-24:228",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hyundai of La Quinta",
+          "href": "https://www.hyundaioflaquinta.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 233,
+      "name": "Paz Auto Group",
+      "type": "Used Vehicle Dealer",
+      "city": "Laguna Hills",
+      "phone": "(949) 885-1818",
+      "rosterId": "2026-11-24:229",
+      "matchedAuditCandidates": [
+        {
+          "name": "Paz Auto Group Laguna Hills",
+          "href": "https://www.capitalone.com/cars/dealers/paz-auto-group-inc-laguna-hills-ca-52900"
+        }
+      ]
+    },
+    {
+      "line": 234,
+      "name": "AV Chevy",
+      "type": "New Vehicle Franchise",
+      "city": "Lancaster",
+      "phone": "(661) 952-2300",
+      "rosterId": "2026-11-24:230",
+      "matchedAuditCandidates": [
+        {
+          "name": "AV Chevy Lancaster",
+          "href": "https://www.avchevy.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 235,
+      "name": "Toyota of Lancaster",
+      "type": "New Vehicle Franchise",
+      "city": "Lancaster",
+      "phone": "(661) 948-0731",
+      "rosterId": "2026-11-24:231",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota of Lancaster",
+          "href": "https://www.toyotaoflancaster.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 236,
+      "name": "Hawthorne Motors Pre-owned",
+      "type": "Used Vehicle Dealer",
+      "city": "Lawndale",
+      "phone": "(310) 793-9999",
+      "rosterId": "2026-11-24:232",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hawthorne Motors Pre-Owned Lawndale",
+          "href": "https://www.hawthornemotorspreowned.com/used-cars/"
+        }
+      ]
+    },
+    {
+      "line": 237,
+      "name": "ByrdLuxe Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Lawndale",
+      "phone": "(323) 329-3936",
+      "rosterId": "2026-11-24:233",
+      "matchedAuditCandidates": [
+        {
+          "name": "ByrdLuxe Motors Lawndale",
+          "href": "https://www.byrdluxemotors.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 238,
+      "name": "Maverick Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Lemon Grove",
+      "phone": "(619) 335-2887",
+      "rosterId": "2026-11-24:234",
+      "matchedAuditCandidates": [
+        {
+          "name": "Maverick Toyota, Lemon Grove",
+          "href": "https://www.mavericktoyota.com/used-vehicles-san-diego/prius-phev"
+        }
+      ]
+    },
+    {
+      "line": 239,
+      "name": "Onyx Moto",
+      "type": "Motorcycle Dealership",
+      "city": "Lemon Grove",
+      "phone": "(619) 777-6725",
+      "rosterId": "2026-11-24:235",
+      "matchedAuditCandidates": [
+        {
+          "name": "Onyx Moto Lemon Grove",
+          "href": "https://onyxmoto.com/search/"
+        }
+      ]
+    },
+    {
+      "line": 240,
+      "name": "Livermore Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Livermore",
+      "phone": "(925) 294-7700",
+      "rosterId": "2026-11-24:236",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 241,
+      "name": "Livermore Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Livermore",
+      "phone": "(925) 961-5080",
+      "rosterId": "2026-11-24:237",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 242,
+      "name": "Toyota of Lompoc",
+      "type": "New Vehicle Franchise",
+      "city": "Lompoc",
+      "phone": "(805) 902-3591",
+      "rosterId": "2026-11-24:238",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota of Lompoc",
+          "href": "https://www.toyotaoflompoc.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 243,
+      "name": "CARUSO FORD LINCOLN",
+      "type": "New Vehicle Franchise",
+      "city": "Long Beach",
+      "phone": "(562) 627-5100",
+      "rosterId": "2026-11-24:239",
+      "matchedAuditCandidates": [
+        {
+          "name": "Caruso Ford Lincoln, Long Beach",
+          "href": "https://www.carusoford.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 244,
+      "name": "Enterprise Car Sales – Long Beach",
+      "type": "Used Vehicle Dealer",
+      "city": "Long Beach",
+      "phone": "(562) 989-9911",
+      "rosterId": "2026-11-24:240",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 245,
+      "name": "Harbor Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Long Beach",
+      "phone": "(562) 485-9036",
+      "rosterId": "2026-11-24:241",
+      "matchedAuditCandidates": [
+        {
+          "name": "Harbor Chevrolet, Long Beach",
+          "href": "https://www.harborchevrolet.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 246,
+      "name": "Harbor Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Long Beach",
+      "phone": "(562) 304-2220",
+      "rosterId": "2026-11-24:242",
+      "matchedAuditCandidates": [
+        {
+          "name": "Harbor Hyundai Long Beach",
+          "href": "https://www.harbor-hyundai.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 247,
+      "name": "Veloce Auto Center & Leasing",
+      "type": "Used Vehicle Dealer",
+      "city": "Long Beach",
+      "phone": "(562) 666-8869",
+      "rosterId": "2026-11-24:243",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 248,
+      "name": "CA Auto Mall",
+      "type": "Used Vehicle Dealer",
+      "city": "Los Angeles",
+      "phone": "(818) 390-7413",
+      "rosterId": "2026-11-24:244",
+      "matchedAuditCandidates": [
+        {
+          "name": "CA Auto Mall Los Angeles",
+          "href": "https://www.caautomall.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 249,
+      "name": "Felix Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Los Angeles",
+      "phone": "(213) 566-7790",
+      "rosterId": "2026-11-24:245",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 250,
+      "name": "Fremont & Purdon Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Los Angeles",
+      "phone": "(626) 662-7025",
+      "rosterId": "2026-11-24:246",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 251,
+      "name": "Kia Downtown Los Angeles",
+      "type": "New Vehicle Franchise",
+      "city": "Los Angeles",
+      "phone": "(866) 414-5619",
+      "rosterId": "2026-11-24:247",
+      "matchedAuditCandidates": [
+        {
+          "name": "Kia Downtown Los Angeles",
+          "href": "https://www.kiaofdtla.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 252,
+      "name": "Mercedes Benz Of Los Angeles",
+      "type": "New Vehicle Franchise",
+      "city": "Los Angeles",
+      "phone": "(213) 425-3100",
+      "rosterId": "2026-11-24:248",
+      "matchedAuditCandidates": [
+        {
+          "name": "Mercedes-Benz of Los Angeles",
+          "href": "https://www.mbzla.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 253,
+      "name": "Polestar Los Angeles",
+      "type": "New Vehicle Franchise",
+      "city": "Los Angeles",
+      "phone": "(877) 959-4325",
+      "rosterId": "2026-11-24:249",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 254,
+      "name": "Space Auto Group",
+      "type": "Used Vehicle Dealer",
+      "city": "Los Angeles",
+      "phone": "(213)275-7427",
+      "rosterId": "2026-11-24:250",
+      "matchedAuditCandidates": [
+        {
+          "name": "Space Auto Group Los Angeles",
+          "href": "https://www.spaceautola.com/contact-us/"
+        }
+      ]
+    },
+    {
+      "line": 255,
+      "name": "Carvault Madera",
+      "type": "Used Vehicle Dealer",
+      "city": "Madera",
+      "phone": "(559) 673-1900",
+      "rosterId": "2026-11-24:251",
+      "matchedAuditCandidates": [
+        {
+          "name": "Car Vault Madera",
+          "href": "https://www.cvmadera.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 256,
+      "name": "Madera Car Connection Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "Madera",
+      "phone": "(559) 270-9964",
+      "rosterId": "2026-11-24:252",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 257,
+      "name": "Madera Toyota Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Madera",
+      "phone": "(559) 674-9000",
+      "rosterId": "2026-11-24:253",
+      "matchedAuditCandidates": [
+        {
+          "name": "Madera Toyota Chevrolet",
+          "href": "https://www.maderatoyota.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 258,
+      "name": "Marin county ford",
+      "type": "New Vehicle Franchise",
+      "city": "Marin",
+      "phone": "(415) 895-3000",
+      "rosterId": "2026-11-24:254",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 259,
+      "name": "Marin Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Marin",
+      "phone": "(628) 245-0201",
+      "rosterId": "2026-11-24:255",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 260,
+      "name": "Bartels Harley Davidson & Livewire Marina Del Rey",
+      "type": "Motorcycle Dealership",
+      "city": "Marina Del Rey",
+      "phone": "(310) 823-1112",
+      "rosterId": "2026-11-24:256",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 261,
+      "name": "Auto Resources",
+      "type": "Used Vehicle Dealer",
+      "city": "Merced",
+      "phone": "(209) 383-4990",
+      "rosterId": "2026-11-24:257",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 262,
+      "name": "Merced Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Merced",
+      "phone": "(209) 722-8100",
+      "rosterId": "2026-11-24:258",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 263,
+      "name": "Envision Toyota of Milpitas",
+      "type": "New Vehicle Franchise",
+      "city": "Milpitas",
+      "phone": "(408) 240-1400",
+      "rosterId": "2026-11-24:259",
+      "matchedAuditCandidates": [
+        {
+          "name": "Envision Toyota of Milpitas",
+          "href": "https://www.toyotamilpitas.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 264,
+      "name": "Land Rover Mission Viejo",
+      "type": "Used Vehicle Dealer",
+      "city": "Mission Viejo",
+      "phone": "(949) 670-0566",
+      "rosterId": "2026-11-24:260",
+      "matchedAuditCandidates": [
+        {
+          "name": "Land Rover Mission Viejo",
+          "href": "https://www.landrovermissionviejo.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 265,
+      "name": "American Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Modesto",
+      "phone": "(209) 575-1606",
+      "rosterId": "2026-11-24:261",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 266,
+      "name": "Central Valley Chrysler Jeep Dodge Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Modesto",
+      "phone": "(209) 554-5641",
+      "rosterId": "2026-11-24:262",
+      "matchedAuditCandidates": [
+        {
+          "name": "Central Valley Chrysler Jeep Dodge Ram Modesto",
+          "href": "https://www.centralvalleychryslerjeepdodge.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 267,
+      "name": "Central Valley Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Modesto",
+      "phone": "(209) 524-6811",
+      "rosterId": "2026-11-24:263",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 268,
+      "name": "Central Valley Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Modesto",
+      "phone": "(209) 618-2724",
+      "rosterId": "2026-11-24:264",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 269,
+      "name": "Central Valley Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Modesto",
+      "phone": "(209) 481-1911",
+      "rosterId": "2026-11-24:265",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 270,
+      "name": "Devine Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Modesto",
+      "phone": "(209) 370-2693",
+      "rosterId": "2026-11-24:266",
+      "matchedAuditCandidates": [
+        {
+          "name": "Devine Auto Sales Modesto",
+          "href": "https://www.devineauto209.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 271,
+      "name": "Honda Kawasaki KTM of Modesto",
+      "type": "Motorcycle Dealership",
+      "city": "Modesto",
+      "phone": "(209) 529-5424",
+      "rosterId": "2026-11-24:267",
+      "matchedAuditCandidates": [
+        {
+          "name": "Honda Kawasaki KTM of Modesto",
+          "href": "https://www.hkmodesto.com/search/inventory/availability/In%20Stock"
+        }
+      ]
+    },
+    {
+      "line": 272,
+      "name": "Modesto Mazda",
+      "type": "New Vehicle Franchise",
+      "city": "Modesto",
+      "phone": "(209) 248-4390",
+      "rosterId": "2026-11-24:268",
+      "matchedAuditCandidates": [
+        {
+          "name": "Modesto Mazda",
+          "href": "https://www.modestomazda.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 273,
+      "name": "Modesto Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "Modesto",
+      "phone": "(209)846-8500",
+      "rosterId": "2026-11-24:269",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 274,
+      "name": "Enterprise Car Sales - Montclair",
+      "type": "Used Vehicle Dealer",
+      "city": "Montclair",
+      "phone": "(909) 482-4848",
+      "rosterId": "2026-11-24:270",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Montclair",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-montclair-32r5"
+        }
+      ]
+    },
+    {
+      "line": 275,
+      "name": "Anstar Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "Monterey Park",
+      "phone": "(626)876-1999",
+      "rosterId": "2026-11-24:271",
+      "matchedAuditCandidates": [
+        {
+          "name": "Anstar Auto Monterey Park",
+          "href": "https://anstarauto.com/"
+        }
+      ]
+    },
+    {
+      "line": 276,
+      "name": "Pedder Hyundai of Morena Valley",
+      "type": "New Vehicle Franchise",
+      "city": "Morena Valley",
+      "phone": "(951) 596-3051",
+      "rosterId": "2026-11-24:272",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 277,
+      "name": "Premier Hyundai of Moreno Valley",
+      "type": "New Vehicle Franchise",
+      "city": "Moreno Valley",
+      "phone": "(909) 316-0101",
+      "rosterId": "2026-11-24:273",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 278,
+      "name": "The Ford Store Morgan Hill",
+      "type": "New Vehicle Franchise",
+      "city": "Morgan Hill",
+      "phone": "(408) 782-8201",
+      "rosterId": "2026-11-24:274",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 279,
+      "name": "Abramovich Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Murrieta",
+      "phone": "(951) 326-8800",
+      "rosterId": "2026-11-24:275",
+      "matchedAuditCandidates": [
+        {
+          "name": "Abramovich Motors Murrieta",
+          "href": "https://www.abram-motors.com/pre-owned-cars"
+        }
+      ]
+    },
+    {
+      "line": 280,
+      "name": "BMW of Murrieta",
+      "type": "New Vehicle Franchise",
+      "city": "Murrieta",
+      "phone": "(877) 889-0111",
+      "rosterId": "2026-11-24:276",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 281,
+      "name": "Volkswagen of Murrieta",
+      "type": "New Vehicle Franchise",
+      "city": "Murrieta",
+      "phone": "(833) 416-0590",
+      "rosterId": "2026-11-24:277",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 282,
+      "name": "TEMECULA MOTORSPORTS",
+      "type": "Motorcycle Dealership",
+      "city": "Murrieta",
+      "phone": "(951) 698-4123",
+      "rosterId": "2026-11-24:278",
+      "matchedAuditCandidates": [
+        {
+          "name": "Temecula Motorsports Murrieta",
+          "href": "https://www.temeculamotorsports.com/"
+        }
+      ]
+    },
+    {
+      "line": 283,
+      "name": "Jimmy Vassar Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Napa",
+      "phone": "(707) 981-4202",
+      "rosterId": "2026-11-24:279",
+      "matchedAuditCandidates": [
+        {
+          "name": "Jimmy Vassar Chevrolet, Napa",
+          "href": "https://www.jimmyvasserchevrolet.com/searchused.aspx?pt=1"
+        }
+      ]
+    },
+    {
+      "line": 284,
+      "name": "Jimmy Vasser Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Napa",
+      "phone": "(707) 927-4466",
+      "rosterId": "2026-11-24:280",
+      "matchedAuditCandidates": [
+        {
+          "name": "Jimmy Vasser Toyota, Napa",
+          "href": "https://www.jimmyvassertoyota.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 285,
+      "name": "Napa Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Napa",
+      "phone": "(707) 253-1551",
+      "rosterId": "2026-11-24:281",
+      "matchedAuditCandidates": [
+        {
+          "name": "Napa Nissan",
+          "href": "https://www.napanissan.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 286,
+      "name": "National City Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "National City",
+      "phone": "(858) 599-0073",
+      "rosterId": "2026-11-24:282",
+      "matchedAuditCandidates": [
+        {
+          "name": "National City Volkswagen",
+          "href": "https://www.nationalcityvolkswagen.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 287,
+      "name": "Face Autos Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Newark",
+      "phone": "(510) 737-2018",
+      "rosterId": "2026-11-24:283",
+      "matchedAuditCandidates": [
+        {
+          "name": "Face Autos Sales Newark",
+          "href": "https://www.cars.com/dealers/6070115/faceautos/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 288,
+      "name": "Fremont Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Newark",
+      "phone": "(510) 980-9680",
+      "rosterId": "2026-11-24:284",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 289,
+      "name": "Winn Kia of Fremont",
+      "type": "New Vehicle Franchise",
+      "city": "Newark",
+      "phone": "(510) 879-5149",
+      "rosterId": "2026-11-24:285",
+      "matchedAuditCandidates": [
+        {
+          "name": "Winn Kia of Fremont Newark",
+          "href": "https://www.winnkiaoffremont.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 290,
+      "name": "Winn Volkswagen of Fremont",
+      "type": "New Vehicle Franchise",
+      "city": "Newark",
+      "phone": "(510) 201-9247",
+      "rosterId": "2026-11-24:286",
+      "matchedAuditCandidates": [
+        {
+          "name": "Winn Volkswagen of Fremont Newark",
+          "href": "https://www.winnvw.com/inventory/used"
+        }
+      ]
+    },
+    {
+      "line": 291,
+      "name": "XSELL Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "Newark",
+      "phone": "(510) 214-7003",
+      "rosterId": "2026-11-24:287",
+      "matchedAuditCandidates": [
+        {
+          "name": "XSELL Auto Newark",
+          "href": "https://www.xsellauto.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 292,
+      "name": "Lucid Motors",
+      "type": "New Vehicle Franchise",
+      "city": "Newark",
+      "phone": "(650) 802-8181",
+      "rosterId": "2026-11-24:288",
+      "matchedAuditCandidates": [
+        {
+          "name": "Lucid Motors Newark",
+          "href": "https://lucidmotors.com/locations/studios/lucid-headquarters"
+        }
+      ]
+    },
+    {
+      "line": 293,
+      "name": "Platinum Sales and Services",
+      "type": "Used Vehicle Dealer",
+      "city": "Norco",
+      "phone": "(951) 519-7008",
+      "rosterId": "2026-11-24:289",
+      "matchedAuditCandidates": [
+        {
+          "name": "Platinum Sales and Services Norco",
+          "href": "https://www.pss.autos/inventory"
+        }
+      ]
+    },
+    {
+      "line": 294,
+      "name": "Millennium Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "North Highlands",
+      "phone": "(916) 494-2402",
+      "rosterId": "2026-11-24:290",
+      "matchedAuditCandidates": [
+        {
+          "name": "Millennium Auto Sales, North Highlands",
+          "href": "https://www.millenniumautosalesinc.com/sedan-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 295,
+      "name": "Sunrise Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Noth Hollywood",
+      "phone": "(818) 980-9800",
+      "rosterId": "2026-11-24:291",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 296,
+      "name": "Novato Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Novato",
+      "phone": "(415)761-9048",
+      "rosterId": "2026-11-24:292",
+      "matchedAuditCandidates": [
+        {
+          "name": "Novato Chevrolet",
+          "href": "https://www.novatochevrolet.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 297,
+      "name": "Steves Chevrolet of Oakdale, Inc.",
+      "type": "New Vehicle Franchise",
+      "city": "Oakdale",
+      "phone": "(209) 845-7910",
+      "rosterId": "2026-11-24:293",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 298,
+      "name": "Oakland Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Oakland",
+      "phone": "(510) 267-0688",
+      "rosterId": "2026-11-24:294",
+      "matchedAuditCandidates": [
+        {
+          "name": "Oakland Kia",
+          "href": "https://fitzdg.com/used-kia-oakland-ca/"
+        }
+      ]
+    },
+    {
+      "line": 299,
+      "name": "Uptown Ford of Oakland",
+      "type": "New Vehicle Franchise",
+      "city": "Oakland",
+      "phone": "(510) 588-1088",
+      "rosterId": "2026-11-24:295",
+      "matchedAuditCandidates": [
+        {
+          "name": "Uptown Ford of Oakland",
+          "href": "https://www.uptownford.com/"
+        }
+      ]
+    },
+    {
+      "line": 300,
+      "name": "Volkswagen of Oakland",
+      "type": "New Vehicle Franchise",
+      "city": "Oakland",
+      "phone": "(510) 834-7711",
+      "rosterId": "2026-11-24:296",
+      "matchedAuditCandidates": [
+        {
+          "name": "Volkswagen of Oakland",
+          "href": "https://vwofoakland.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 301,
+      "name": "One Toyota of Oakland",
+      "type": "New Vehicle Franchise",
+      "city": "Oakland",
+      "phone": "(510) 877-7989",
+      "rosterId": "2026-11-24:297",
+      "matchedAuditCandidates": [
+        {
+          "name": "One Toyota of Oakland",
+          "href": "https://www.onetoyota.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 302,
+      "name": "Audi Ontario",
+      "type": "New Vehicle Franchise",
+      "city": "Ontario",
+      "phone": "(909) 292-1918",
+      "rosterId": "2026-11-24:298",
+      "matchedAuditCandidates": [
+        {
+          "name": "Audi Ontario",
+          "href": "https://www.audiontario.com/en/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 303,
+      "name": "Citrus Motors Ontario",
+      "type": "New Vehicle Franchise",
+      "city": "Ontario",
+      "phone": "(909) 390-0930",
+      "rosterId": "2026-11-24:299",
+      "matchedAuditCandidates": [
+        {
+          "name": "Citrus Motors Ontario",
+          "href": "https://www.citruskia.net/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 304,
+      "name": "Empire Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Ontario",
+      "phone": "(909)563-7714",
+      "rosterId": "2026-11-24:300",
+      "matchedAuditCandidates": [
+        {
+          "name": "Empire Nissan Ontario",
+          "href": "https://www.empirenissan.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 305,
+      "name": "Ontario Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Ontario",
+      "phone": "(909) 284-9914",
+      "rosterId": "2026-11-24:301",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 306,
+      "name": "Auto Connections",
+      "type": "New Vehicle Franchise",
+      "city": "Orange",
+      "phone": "(949) 870-0004",
+      "rosterId": "2026-11-24:302",
+      "matchedAuditCandidates": [
+        {
+          "name": "Auto Connections Orange",
+          "href": "https://app.oav.io/dealer/ca/orange/auto-connections-h-f7b1"
+        }
+      ]
+    },
+    {
+      "line": 307,
+      "name": "Auto Facil Club",
+      "type": "Used Vehicle Dealer",
+      "city": "Orange",
+      "phone": "(714) 844-1849",
+      "rosterId": "2026-11-24:303",
+      "matchedAuditCandidates": [
+        {
+          "name": "Auto Facil Club Orange",
+          "href": "https://www.autofacilclub.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 308,
+      "name": "David Wilsons Villa Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Orange",
+      "phone": "(714) 602-1012",
+      "rosterId": "2026-11-24:304",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 309,
+      "name": "Dong Car Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "Orange",
+      "phone": "(949) 491-2368",
+      "rosterId": "2026-11-24:305",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 310,
+      "name": "Enterprise Car Sales – Orange",
+      "type": "Used Vehicle Dealer",
+      "city": "Orange",
+      "phone": "(714) 279-0444",
+      "rosterId": "2026-11-24:306",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Orange",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-orange-32rh"
+        }
+      ]
+    },
+    {
+      "line": 311,
+      "name": "Fulgora",
+      "type": "Motorcycle Dealership",
+      "city": "Orange",
+      "phone": "(714) 978-4487",
+      "rosterId": "2026-11-24:307",
+      "matchedAuditCandidates": [
+        {
+          "name": "Fulgora Orange",
+          "href": "https://fulgorausa.com/pages/contact"
+        }
+      ]
+    },
+    {
+      "line": 312,
+      "name": "Orange Garage Automobile LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Orange",
+      "phone": "(913)991-8322",
+      "rosterId": "2026-11-24:308",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 313,
+      "name": "Premier Car Source",
+      "type": "Used Vehicles",
+      "city": "Orange",
+      "phone": "(949) 677-3222",
+      "rosterId": "2026-11-24:309",
+      "matchedAuditCandidates": [
+        {
+          "name": "Premier Car Source Orange",
+          "href": "https://www.premiercarsource.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 314,
+      "name": "Southern CA Preowned",
+      "type": "Used Vehicle Dealer",
+      "city": "Orange",
+      "phone": "(714) 403-6057",
+      "rosterId": "2026-11-24:310",
+      "matchedAuditCandidates": [
+        {
+          "name": "Southern CA Preowned Orange",
+          "href": "https://www.autostoday.com/dealerships/southern-california-preowned-orange-ca"
+        }
+      ]
+    },
+    {
+      "line": 315,
+      "name": "B & J Car Company",
+      "type": "Used Vehicle Dealer",
+      "city": "Orange",
+      "phone": "(714) 323-1033",
+      "rosterId": "2026-11-24:311",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 316,
+      "name": "Oroville Toyota DBA Oroville Chevrolet Cadillac",
+      "type": "New Vehicle Franchise",
+      "city": "Oroville",
+      "phone": "(530) 703-6434",
+      "rosterId": "2026-11-24:312",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 317,
+      "name": "Oroville Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Oroville",
+      "phone": "(530) 703-6585",
+      "rosterId": "2026-11-24:313",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 318,
+      "name": "Alexander Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Oxnard",
+      "phone": "(805) 512-9759",
+      "rosterId": "2026-11-24:314",
+      "matchedAuditCandidates": [
+        {
+          "name": "Alexander Hyundai, Oxnard",
+          "href": "https://www.oxnardhyundai.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 319,
+      "name": "Oxnard Mitsubishi",
+      "type": "New Vehicle Franchise",
+      "city": "Oxnard",
+      "phone": "(805) 483-5555",
+      "rosterId": "2026-11-24:315",
+      "matchedAuditCandidates": [
+        {
+          "name": "Oxnard Mitsubishi",
+          "href": "https://www.oxnardmitsubishi.com/inventory/used"
+        }
+      ]
+    },
+    {
+      "line": 320,
+      "name": "Palm Springs Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Palm Springs",
+      "phone": "(760) 328-2828",
+      "rosterId": "2026-11-24:316",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 321,
+      "name": "Antelope Valley Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Palmdale",
+      "phone": "(661) 486-5142",
+      "rosterId": "2026-11-24:317",
+      "matchedAuditCandidates": [
+        {
+          "name": "Antelope Valley Nissan Palmdale",
+          "href": "https://www.avnissan.com/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 322,
+      "name": "AV GMC Cadillac",
+      "type": "New Vehicle Franchise",
+      "city": "Palmdale",
+      "phone": "(661) 947-6000",
+      "rosterId": "2026-11-24:318",
+      "matchedAuditCandidates": [
+        {
+          "name": "AV GMC Cadillac Palmdale",
+          "href": "https://www.avgmccadillac.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 323,
+      "name": "Volvo Cars Palo Alto",
+      "type": "New Vehicle Franchise",
+      "city": "Palo Alto",
+      "phone": "(650) 353-4700",
+      "rosterId": "2026-11-24:319",
+      "matchedAuditCandidates": [
+        {
+          "name": "Volvo Cars Palo Alto",
+          "href": "https://www.volvocarspaloalto.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 324,
+      "name": "Enterprise Car Sales – Pasadena",
+      "type": "Used Vehicle Dealer",
+      "city": "Pasadena",
+      "phone": "(626) 395-7800",
+      "rosterId": "2026-11-24:320",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Pasadena",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-pasadena-32r7"
+        }
+      ]
+    },
+    {
+      "line": 325,
+      "name": "Honda of Pasadena",
+      "type": "New Vehicle Franchise",
+      "city": "Pasadena",
+      "phone": "(626) 808-4717",
+      "rosterId": "2026-11-24:321",
+      "matchedAuditCandidates": [
+        {
+          "name": "Honda of Pasadena",
+          "href": "https://hondaofpasadena.com/used-listings/"
+        }
+      ]
+    },
+    {
+      "line": 326,
+      "name": "Thompson Chevrolet Buick GMC",
+      "type": "New Vehicle Franchise",
+      "city": "Patterson",
+      "phone": "(209) 690-9062",
+      "rosterId": "2026-11-24:322",
+      "matchedAuditCandidates": [
+        {
+          "name": "Thompson Chevrolet Buick GMC Patterson",
+          "href": "https://www.thompsonbuickgmc.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 327,
+      "name": "Hansel Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Petaluma",
+      "phone": "(707)232-0242",
+      "rosterId": "2026-11-24:323",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 328,
+      "name": "Hansel Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Petaluma",
+      "phone": "(707) 683-7873",
+      "rosterId": "2026-11-24:324",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hansel Honda Petaluma",
+          "href": "https://www.hanselhonda.com/inventory/used"
+        }
+      ]
+    },
+    {
+      "line": 329,
+      "name": "Hansel Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Petaluma",
+      "phone": "(707) 366-6966",
+      "rosterId": "2026-11-24:325",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hansel Toyota Petaluma",
+          "href": "https://www.hanseltoyota.com/inventory/used"
+        }
+      ]
+    },
+    {
+      "line": 330,
+      "name": "All Star Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Pittsburg",
+      "phone": "(925) 752-7800",
+      "rosterId": "2026-11-24:326",
+      "matchedAuditCandidates": [
+        {
+          "name": "All Star Ford, Pittsburg",
+          "href": "https://www.allstarford.net/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 331,
+      "name": "All Star Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Pittsburg",
+      "phone": "(925) 778-7878",
+      "rosterId": "2026-11-24:327",
+      "matchedAuditCandidates": [
+        {
+          "name": "All Star Hyundai, Pittsburg",
+          "href": "https://www.allstarhyundai.net/inventory/used"
+        }
+      ]
+    },
+    {
+      "line": 332,
+      "name": "Auto Network Group, Inc.",
+      "type": "Used Vehicle Dealer",
+      "city": "Placentia",
+      "phone": "(714) 916-1200",
+      "rosterId": "2026-11-24:328",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 333,
+      "name": "D&M Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Placentia",
+      "phone": "(714) 858-1416",
+      "rosterId": "2026-11-24:329",
+      "matchedAuditCandidates": [
+        {
+          "name": "D&M Auto Sales Placentia",
+          "href": "https://www.dandmauto.com/"
+        }
+      ]
+    },
+    {
+      "line": 334,
+      "name": "Concord Auto Sales LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Pleasant Hill",
+      "phone": "(925) 771-9357",
+      "rosterId": "2026-11-24:330",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 335,
+      "name": "Dublin Buick GMC",
+      "type": "New Vehicle Franchise",
+      "city": "Pleasanton",
+      "phone": "(925) 452-4621",
+      "rosterId": "2026-11-24:331",
+      "matchedAuditCandidates": [
+        {
+          "name": "Dublin Buick GMC, Pleasanton",
+          "href": "https://www.dublinbuickgmc.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 336,
+      "name": "Eco Drive LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Rancho Cordova",
+      "phone": "(916)299-3334",
+      "rosterId": "2026-11-24:332",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 337,
+      "name": "Top Quality Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "Rancho Cordova",
+      "phone": "(916) 665-4917",
+      "rosterId": "2026-11-24:333",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 338,
+      "name": "Fair Oakes Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "Rancho Cordova",
+      "phone": "(916) 761-4984",
+      "rosterId": "2026-11-24:334",
+      "matchedAuditCandidates": [
+        {
+          "name": "Fair Oakes Auto, Rancho Cordova",
+          "href": "https://www.fairoaksautosales.net/Inventory.aspx?wsid=31"
+        }
+      ]
+    },
+    {
+      "line": 339,
+      "name": "JMF Wholesale Autos LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Rancho Cucamonga",
+      "phone": "(909) 727-9158",
+      "rosterId": "2026-11-24:335",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 340,
+      "name": "Redlands CDJR",
+      "type": "New Vehicle Franchise",
+      "city": "Redlands",
+      "phone": "(909) 550-5334",
+      "rosterId": "2026-11-24:336",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 341,
+      "name": "Enterprise Car Sales – Redwood City",
+      "type": "Used Vehicle Dealer",
+      "city": "Redwood City",
+      "phone": "(650) 278-8369",
+      "rosterId": "2026-11-24:337",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Redwood City",
+          "href": "https://www.capitalone.com/cars/dealers/enterprise-car-sales-redwood-city-ca-29140"
+        }
+      ]
+    },
+    {
+      "line": 342,
+      "name": "EZM Automotive",
+      "type": "Used Vehicle Dealer",
+      "city": "Redwood City",
+      "phone": "(650) 245-0233",
+      "rosterId": "2026-11-24:338",
+      "matchedAuditCandidates": [
+        {
+          "name": "EZM Automotive Redwood City",
+          "href": "https://www.ezmauto.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 343,
+      "name": "Redwood City Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Redwood City",
+      "phone": "(650) 241-2525",
+      "rosterId": "2026-11-24:339",
+      "matchedAuditCandidates": [
+        {
+          "name": "Redwood City Nissan",
+          "href": "https://www.redwoodcitynissan.com/used-cars-redwood-city-ca.html"
+        }
+      ]
+    },
+    {
+      "line": 344,
+      "name": "Enterprise Car Sales – Reseda",
+      "type": "Used Vehicle Dealer",
+      "city": "Reseda",
+      "phone": "(818) 654-9066",
+      "rosterId": "2026-11-24:340",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 345,
+      "name": "Honda of Reseda",
+      "type": "New Vehicle Franchise",
+      "city": "Reseda",
+      "phone": "(844) 264-2754",
+      "rosterId": "2026-11-24:341",
+      "matchedAuditCandidates": [
+        {
+          "name": "Honda of Reseda",
+          "href": "https://www.hondaofreseda.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 346,
+      "name": "Enterprise Car Sales – Rialto",
+      "type": "Used Vehicle Dealer",
+      "city": "Rialto",
+      "phone": "(909) 874-4000",
+      "rosterId": "2026-11-24:342",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 347,
+      "name": "International Vehicle Wholesalers",
+      "type": "Used Vehicle Dealer",
+      "city": "Rialto",
+      "phone": "(323) 974-2218",
+      "rosterId": "2026-11-24:343",
+      "matchedAuditCandidates": [
+        {
+          "name": "International Vehicle Wholesalers Rialto",
+          "href": "https://www.autosellers.us/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 348,
+      "name": "Hilltop Chrysler Jeep Dodge Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Richmond",
+      "phone": "(510) 243-6100",
+      "rosterId": "2026-11-24:344",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hilltop Chrysler Jeep Dodge Ram, Richmond",
+          "href": "https://www.hilltopchryslerjeepdodge.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 349,
+      "name": "Hilltop Ford Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Richmond",
+      "phone": "(510) 222-4444",
+      "rosterId": "2026-11-24:345",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hilltop Ford Kia, Richmond",
+          "href": "https://www.hilltopford.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 350,
+      "name": "Hanlees Hilltop Hyundai Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Richmond",
+      "phone": "(510) 222-8882",
+      "rosterId": "2026-11-24:346",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hanlees Hilltop Hyundai Nissan, Richmond",
+          "href": "https://www.hanleeshilltophyundai.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 351,
+      "name": "Hanlees Hilltop Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Richmond",
+      "phone": "(510) 243-2020",
+      "rosterId": "2026-11-24:347",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hanlees Hilltop Toyota, Richmond",
+          "href": "https://www.hanleesrichmondtoyota.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 352,
+      "name": "ALSBOU Motors Inc.",
+      "type": "Used Vehicle Dealer",
+      "city": "Riverside",
+      "phone": "(951) 249-7905",
+      "rosterId": "2026-11-24:348",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 353,
+      "name": "Dutton Motor Company - Buick/GMC",
+      "type": "New Vehicle Franchise",
+      "city": "Riverside",
+      "phone": "(951) 643-7012",
+      "rosterId": "2026-11-24:349",
+      "matchedAuditCandidates": [
+        {
+          "name": "Dutton Motor Company Buick/GMC Riverside",
+          "href": "https://www.duttonbuickgmc.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 354,
+      "name": "Dutton Motor Company - Cadillac",
+      "type": "New Vehicle Franchise",
+      "city": "Riverside",
+      "phone": "(951) 842-2566",
+      "rosterId": "2026-11-24:350",
+      "matchedAuditCandidates": [
+        {
+          "name": "Dutton Motor Company Cadillac Riverside",
+          "href": "https://www.duttoncadillac.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 355,
+      "name": "Enterprise Car Sales – Riverside",
+      "type": "Used Vehicle Dealer",
+      "city": "Riverside",
+      "phone": "(951) 509-5800",
+      "rosterId": "2026-11-24:351",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Riverside",
+          "href": "https://www.enterprisecarsales.com/search/used-cars-riverside-ca"
+        }
+      ]
+    },
+    {
+      "line": 356,
+      "name": "Virtuous Automotive Group",
+      "type": "Used Vehicle Dealer",
+      "city": "Riverside",
+      "phone": "(661) 373-1143",
+      "rosterId": "2026-11-24:352",
+      "matchedAuditCandidates": [
+        {
+          "name": "Virtuous Automotive Group Riverside",
+          "href": "https://drivingcleanca.org/wp-content/uploads/2026/12/Dealer-List-11-24-26-.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "line": 357,
+      "name": "Xpert Auto Consulting",
+      "type": "Used Vehicle Dealer",
+      "city": "Riverside",
+      "phone": "(800) 359-4567",
+      "rosterId": "2026-11-24:353",
+      "matchedAuditCandidates": [
+        {
+          "name": "Xpert Auto Consulting Riverside",
+          "href": "https://drivingcleanca.org/wp-content/uploads/2026/12/Dealer-List-11-24-26-.pdf#page=11"
+        }
+      ]
+    },
+    {
+      "line": 358,
+      "name": "Cost Less Auto Inc.",
+      "type": "Used Vehicle Dealer",
+      "city": "Rocklin",
+      "phone": "(916) 859-0007",
+      "rosterId": "2026-11-24:354",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 359,
+      "name": "East West Trust Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "Rosemead",
+      "phone": "(909) 524-2699",
+      "rosterId": "2026-11-24:355",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 360,
+      "name": "FJ Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Rosemead",
+      "phone": "(206) 934-9300",
+      "rosterId": "2026-11-24:356",
+      "matchedAuditCandidates": [
+        {
+          "name": "FJ Motors Rosemead",
+          "href": "https://www.cars.com/dealers/6062970/fj-motor-group/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 361,
+      "name": "Nextcar Motor LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Rosemead",
+      "phone": "(626) 621-2066",
+      "rosterId": "2026-11-24:357",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 362,
+      "name": "Auto King",
+      "type": "Used Vehicle Dealer",
+      "city": "Roseville",
+      "phone": "(916) 676-6867",
+      "rosterId": "2026-11-24:358",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 363,
+      "name": "BETA AUTOMOTIVE SUPERSTORE LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Roseville",
+      "phone": "(925) 436-9444",
+      "rosterId": "2026-11-24:359",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 364,
+      "name": "BMW OF ROSEVILLE",
+      "type": "New Vehicle Franchise",
+      "city": "Roseville",
+      "phone": "(855) 944-1085",
+      "rosterId": "2026-11-24:360",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 365,
+      "name": "Future Ford of Roseville",
+      "type": "New Vehicle Franchise",
+      "city": "Roseville",
+      "phone": "(888) 656-7577",
+      "rosterId": "2026-11-24:361",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 366,
+      "name": "Roseville Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Roseville",
+      "phone": "(916) 289-4740",
+      "rosterId": "2026-11-24:362",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 367,
+      "name": "Roseville Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Roseville",
+      "phone": "(916) 677-3636",
+      "rosterId": "2026-11-24:363",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 368,
+      "name": "USA Car Planet LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Roseville",
+      "phone": "(916) 822-2420",
+      "rosterId": "2026-11-24:364",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 369,
+      "name": "Open Country Motorsports LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Roseville",
+      "phone": "(916) 740-5522",
+      "rosterId": "2026-11-24:365",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 370,
+      "name": "CARSIGHT INC",
+      "type": "Used Vehicle Dealer",
+      "city": "Sacramento",
+      "phone": "(916)761-4515",
+      "rosterId": "2026-11-24:366",
+      "matchedAuditCandidates": [
+        {
+          "name": "CarSight Inc, Sacramento",
+          "href": "https://www.carsight.com/"
+        }
+      ]
+    },
+    {
+      "line": 371,
+      "name": "Epic Chevrolet*",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 270-2073",
+      "rosterId": "2026-11-24:367",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 372,
+      "name": "Future Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 604-8449",
+      "rosterId": "2026-11-24:368",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 373,
+      "name": "Maita Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 512-1567",
+      "rosterId": "2026-11-24:369",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 374,
+      "name": "Maita Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 486-8500",
+      "rosterId": "2026-11-24:370",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 375,
+      "name": "Niello Audi",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 480-2800",
+      "rosterId": "2026-11-24:371",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 376,
+      "name": "Niello BMW",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 246-6890",
+      "rosterId": "2026-11-24:372",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 377,
+      "name": "Niello Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 359-9927",
+      "rosterId": "2026-11-24:373",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 378,
+      "name": "Niello Volvo",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 488-2400",
+      "rosterId": "2026-11-24:374",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 379,
+      "name": "Nissan of Sacramento",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 604-4095",
+      "rosterId": "2026-11-24:375",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 380,
+      "name": "Prestige Wholesale",
+      "type": "Used Vehicle Dealer",
+      "city": "Sacramento",
+      "phone": "(916) 800-7476",
+      "rosterId": "2026-11-24:376",
+      "matchedAuditCandidates": [
+        {
+          "name": "Prestige Wholesale, Sacramento",
+          "href": "https://www.sacbestcar.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 381,
+      "name": "Revd Motors Inc",
+      "type": "New Vehicle Franchise",
+      "city": "Sacramento",
+      "phone": "(916) 738-9065",
+      "rosterId": "2026-11-24:377",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 382,
+      "name": "Zen Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Sacramento",
+      "phone": "(916) 665-4850",
+      "rosterId": "2026-11-24:378",
+      "matchedAuditCandidates": [
+        {
+          "name": "Zen Auto Sales, Sacramento",
+          "href": "https://www.zenautosales.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 383,
+      "name": "Vast Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Sacramento",
+      "phone": "(888) 824-0028",
+      "rosterId": "2026-11-24:379",
+      "matchedAuditCandidates": [
+        {
+          "name": "Vast Auto Sales, Sacramento",
+          "href": "https://caredge.com/dealer/vast-auto-sale--ca-sacramento"
+        }
+      ]
+    },
+    {
+      "line": 384,
+      "name": "A Ok Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "Sacramento",
+      "phone": "(916) 802-1842",
+      "rosterId": "2026-11-24:380",
+      "matchedAuditCandidates": [
+        {
+          "name": "A Ok Auto, Sacramento",
+          "href": "https://www.aokautoca.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 385,
+      "name": "Safa Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Safa Motors",
+      "phone": "(916) 821-6020",
+      "rosterId": "2026-11-24:381",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 386,
+      "name": "MY Nissan/Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Salinas",
+      "phone": "(831) 444-8888",
+      "rosterId": "2026-11-24:382",
+      "matchedAuditCandidates": [
+        {
+          "name": "MY Nissan/Kia, Salinas",
+          "href": "https://www.mynissan.org/sitemap.aspx"
+        }
+      ]
+    },
+    {
+      "line": 387,
+      "name": "Salinas Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Salinas",
+      "phone": "(831) 424-1500",
+      "rosterId": "2026-11-24:383",
+      "matchedAuditCandidates": [
+        {
+          "name": "Salinas Honda",
+          "href": "https://www.salinashonda.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 388,
+      "name": "Toyota Salinas",
+      "type": "New Vehicle Franchise",
+      "city": "Salinas",
+      "phone": "(831) 444-0700",
+      "rosterId": "2026-11-24:384",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota Salinas",
+          "href": "https://www.toyotasalinas.com/used-cars/"
+        }
+      ]
+    },
+    {
+      "line": 389,
+      "name": "Ducky's Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "San Bernadino",
+      "phone": "(840) 587-0782",
+      "rosterId": "2026-11-24:385",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 390,
+      "name": "Fairview Ford",
+      "type": "New Vehicle Franchise",
+      "city": "San Bernadino",
+      "phone": "(909) 384-3483",
+      "rosterId": "2026-11-24:386",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 391,
+      "name": "Toyota Of San Bernardino",
+      "type": "New Vehicle Franchise",
+      "city": "San Bernadino",
+      "phone": "(909) 381-4444",
+      "rosterId": "2026-11-24:387",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota of San Bernardino",
+          "href": "https://www.toyotasb.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 392,
+      "name": "Allstar Kia",
+      "type": "New Vehicle Franchise",
+      "city": "San Bernardino",
+      "phone": "(888) 480-0418",
+      "rosterId": "2026-11-24:388",
+      "matchedAuditCandidates": [
+        {
+          "name": "AllStar Kia San Bernardino",
+          "href": "https://www.allstarkiasanbernardino.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 393,
+      "name": "Ford of Upland",
+      "type": "New Vehicle Franchise",
+      "city": "San Bernardino",
+      "phone": "(909) 956-5555",
+      "rosterId": "2026-11-24:389",
+      "matchedAuditCandidates": [
+        {
+          "name": "Ford of Upland",
+          "href": "https://www.fordofupland.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 394,
+      "name": "Spreen Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "San Bernardino",
+      "phone": "(909) 414-2752",
+      "rosterId": "2026-11-24:390",
+      "matchedAuditCandidates": [
+        {
+          "name": "Spreen Subaru San Bernardino",
+          "href": "https://www.spreensubaru.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 395,
+      "name": "Hyundai Genesis of San Bruno",
+      "type": "New Vehicle Franchise",
+      "city": "San Bruno",
+      "phone": "(650) 935-4120",
+      "rosterId": "2026-11-24:391",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hyundai Genesis of San Bruno",
+          "href": "https://www.hyundaiofsanbruno.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 396,
+      "name": "RMC Motorcars",
+      "type": "Motorcycle Dealership",
+      "city": "San Bruno",
+      "phone": "(650) 453-8877",
+      "rosterId": "2026-11-24:392",
+      "matchedAuditCandidates": [
+        {
+          "name": "RMC Motorcars San Bruno",
+          "href": "https://rmcmotorcars.com/locate-a-car"
+        }
+      ]
+    },
+    {
+      "line": 397,
+      "name": "Victory Toyota of San Bruno",
+      "type": "New Vehicle Franchise",
+      "city": "San Bruno",
+      "phone": "(650) 502-2741",
+      "rosterId": "2026-11-24:393",
+      "matchedAuditCandidates": [
+        {
+          "name": "Victory Toyota of San Bruno",
+          "href": "https://www.victorytoyotasanbruno.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 398,
+      "name": "AUTOLINK",
+      "type": "Used Vehicle Dealer",
+      "city": "San Diego",
+      "phone": "(858) 945-0143",
+      "rosterId": "2026-11-24:394",
+      "matchedAuditCandidates": [
+        {
+          "name": "AutoLink San Diego",
+          "href": "https://www.capitalone.com/cars/dealers/autolink-san-diego-ca-51197"
+        }
+      ]
+    },
+    {
+      "line": 399,
+      "name": "Event Motoring",
+      "type": "Used Vehicle Dealer",
+      "city": "San Diego",
+      "phone": "(619) 223-2221",
+      "rosterId": "2026-11-24:395",
+      "matchedAuditCandidates": [
+        {
+          "name": "Event Motoring San Diego",
+          "href": "https://www.eventmotoring.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 400,
+      "name": "Kearny Mesa Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "San Diego",
+      "phone": "(858) 293-9773",
+      "rosterId": "2026-11-24:396",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 401,
+      "name": "MERCEDES-BENZ OF SAN DIEGO",
+      "type": "New Vehicle Franchise",
+      "city": "San Diego",
+      "phone": "(858) 295-3136",
+      "rosterId": "2026-11-24:397",
+      "matchedAuditCandidates": [
+        {
+          "name": "Mercedes-Benz of San Diego",
+          "href": "https://www.mbsd.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 402,
+      "name": "Miramar Car Center",
+      "type": "Used Vehicle Dealer",
+      "city": "San Diego",
+      "phone": "(858) 536-8142",
+      "rosterId": "2026-11-24:398",
+      "matchedAuditCandidates": [
+        {
+          "name": "Miramar Car Center San Diego",
+          "href": "https://www.miramarcarcenter.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 403,
+      "name": "Mossy Ford",
+      "type": "New Vehicle Franchise",
+      "city": "San Diego",
+      "phone": "(858) 273-7500",
+      "rosterId": "2026-11-24:399",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 404,
+      "name": "Mossy Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "San Diego",
+      "phone": "(619) 922-1791",
+      "rosterId": "2026-11-24:400",
+      "matchedAuditCandidates": [
+        {
+          "name": "Mossy Toyota San Diego",
+          "href": "https://www.mossytoyota.com/inventory/used/toyota-bz4x"
+        }
+      ]
+    },
+    {
+      "line": 405,
+      "name": "Norm Reeves Toyota San Diego",
+      "type": "New Vehicle Franchise",
+      "city": "San Diego",
+      "phone": "(888) 781-3388",
+      "rosterId": "2026-11-24:401",
+      "matchedAuditCandidates": [
+        {
+          "name": "Norm Reeves Toyota San Diego",
+          "href": "https://www.normreevestoyotasandiego.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 406,
+      "name": "Pacific Honda",
+      "type": "New Vehicle Franchise",
+      "city": "San Diego",
+      "phone": "(858) 694-1000",
+      "rosterId": "2026-11-24:402",
+      "matchedAuditCandidates": [
+        {
+          "name": "Pacific Honda San Diego",
+          "href": "https://www.pacifichonda.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 407,
+      "name": "San Diego Pre-owned Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "San Diego",
+      "phone": "(858)-222-2223",
+      "rosterId": "2026-11-24:403",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 408,
+      "name": "Sandiegocarforsale.com",
+      "type": "Used Vehicle Dealer",
+      "city": "San Diego",
+      "phone": "(619) 722-9555",
+      "rosterId": "2026-11-24:404",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 409,
+      "name": "Mossy Nissan Kearny Mesa",
+      "type": "New Vehicle Franchise",
+      "city": "San Diego",
+      "phone": "(858) 801-6606",
+      "rosterId": "2026-11-24:405",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 410,
+      "name": "Genesis of San Diego",
+      "type": "New Vehicle Franchise",
+      "city": "San Diego",
+      "phone": "(858) 999-2620",
+      "rosterId": "2026-11-24:406",
+      "matchedAuditCandidates": [
+        {
+          "name": "Genesis of San Diego",
+          "href": "https://www.genesisofsandiego.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 411,
+      "name": "Galpin Honda (Boeckmann Automotive)",
+      "type": "New Vehicle Franchise",
+      "city": "San Fernando",
+      "phone": "(866) 995-2546",
+      "rosterId": "2026-11-24:407",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 412,
+      "name": "SF Moto",
+      "type": "Motorcycle Dealership",
+      "city": "San Francisco",
+      "phone": "(415) 861-6100",
+      "rosterId": "2026-11-24:408",
+      "matchedAuditCandidates": [
+        {
+          "name": "SF Moto San Francisco",
+          "href": "https://www.sfmoto.com/used-motorcycles/"
+        }
+      ]
+    },
+    {
+      "line": 413,
+      "name": "Alfa Romeo of San Jose",
+      "type": "Used Vehicle Dealer",
+      "city": "San Jose",
+      "phone": "(669) 231-6377",
+      "rosterId": "2026-11-24:409",
+      "matchedAuditCandidates": [
+        {
+          "name": "Alfa Romeo of San Jose",
+          "href": "https://www.sjalfaromeo.com/llm/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 414,
+      "name": "Bay Area Auto Sales Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "San Jose",
+      "phone": "(408) 899-2325",
+      "rosterId": "2026-11-24:410",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 415,
+      "name": "Capitol Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408) 622-1851",
+      "rosterId": "2026-11-24:411",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 416,
+      "name": "CAPITOL GMC",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408) 556-9244",
+      "rosterId": "2026-11-24:412",
+      "matchedAuditCandidates": [
+        {
+          "name": "Capitol GMC",
+          "href": "https://www.capitolgmc.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 417,
+      "name": "Capitol Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408) 266-5200",
+      "rosterId": "2026-11-24:413",
+      "matchedAuditCandidates": [
+        {
+          "name": "Capitol Hyundai",
+          "href": "https://www.capitolhyundaisj.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 418,
+      "name": "Capitol Kia",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408) 266-5900",
+      "rosterId": "2026-11-24:414",
+      "matchedAuditCandidates": [
+        {
+          "name": "Capitol Kia",
+          "href": "https://www.capitolkia.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 419,
+      "name": "Capitol Nissan-Infiniti",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408) 889-7334",
+      "rosterId": "2026-11-24:415",
+      "matchedAuditCandidates": [
+        {
+          "name": "Capitol Nissan-Infiniti",
+          "href": "https://www.capitolnissan.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 420,
+      "name": "Capitol Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408) 723-9500",
+      "rosterId": "2026-11-24:416",
+      "matchedAuditCandidates": [
+        {
+          "name": "Capitol Subaru",
+          "href": "https://www.capitolsubarusj.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 421,
+      "name": "Capitol Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408)265-4400",
+      "rosterId": "2026-11-24:417",
+      "matchedAuditCandidates": [
+        {
+          "name": "Capitol Volkswagen",
+          "href": "https://www.capitolvw.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 422,
+      "name": "Crown Vic Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "San Jose",
+      "phone": "(408) 684-5036",
+      "rosterId": "2026-11-24:418",
+      "matchedAuditCandidates": [
+        {
+          "name": "Crown Vic Auto Sales San Jose",
+          "href": "https://www.crownvicauto.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 423,
+      "name": "Dino Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "San Jose",
+      "phone": "(408) 306-7741",
+      "rosterId": "2026-11-24:419",
+      "matchedAuditCandidates": [
+        {
+          "name": "Dino Motors San Jose",
+          "href": "https://www.dinomotors.net/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 424,
+      "name": "European Legend Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "San Jose",
+      "phone": "(408) 499-7244",
+      "rosterId": "2026-11-24:420",
+      "matchedAuditCandidates": [
+        {
+          "name": "European Legend Auto San Jose",
+          "href": "https://www.europeanlegendauto.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 425,
+      "name": "H&K Auto Sales and Leasing*",
+      "type": "Used Vehicle Dealer",
+      "city": "San Jose",
+      "phone": "(408) 971-4989",
+      "rosterId": "2026-11-24:421",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 426,
+      "name": "Paradise Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "San Jose",
+      "phone": "(408) 609-6620",
+      "rosterId": "2026-11-24:422",
+      "matchedAuditCandidates": [
+        {
+          "name": "Paradise Auto Sales San Jose",
+          "href": "https://www.paradiseautosales.in/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 427,
+      "name": "San Jose Mitsubishi",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408) 581-0081",
+      "rosterId": "2026-11-24:423",
+      "matchedAuditCandidates": [
+        {
+          "name": "San Jose Mitsubishi",
+          "href": "https://www.sanjosemitsubishi.com/used-cars-san-jose-ca.html"
+        }
+      ]
+    },
+    {
+      "line": 428,
+      "name": "Stevens Creek Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(408) 984-1234",
+      "rosterId": "2026-11-24:424",
+      "matchedAuditCandidates": [
+        {
+          "name": "Stevens Creek Toyota",
+          "href": "https://www.stevenscreektoyota.com/pre-owned-electric-vehicles.html"
+        }
+      ]
+    },
+    {
+      "line": 429,
+      "name": "AutoNation Volvo Cars San Jose",
+      "type": "New Vehicle Franchise",
+      "city": "San Jose",
+      "phone": "(669) 322-1009",
+      "rosterId": "2026-11-24:425",
+      "matchedAuditCandidates": [
+        {
+          "name": "AutoNation Volvo Cars San Jose",
+          "href": "https://www.autonationvolvocarssanjose.com/used-inventory/electric.htm"
+        }
+      ]
+    },
+    {
+      "line": 430,
+      "name": "McBay Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "San Jose",
+      "phone": "(650) 386-6920",
+      "rosterId": "2026-11-24:426",
+      "matchedAuditCandidates": [
+        {
+          "name": "McBay Auto San Jose",
+          "href": "https://www.mcbayauto.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 431,
+      "name": "Enterprise Car Sales – San Leandro",
+      "type": "Used Vehicle Dealer",
+      "city": "San Leandro",
+      "phone": "(510) 210-0702",
+      "rosterId": "2026-11-24:427",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales San Leandro",
+          "href": "https://www.capitalone.com/cars/dealers/enterprise-car-sales-san-leandro-ca-29139"
+        }
+      ]
+    },
+    {
+      "line": 432,
+      "name": "FH Dailey Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "San Leandro",
+      "phone": "(866) 627-6817",
+      "rosterId": "2026-11-24:428",
+      "matchedAuditCandidates": [
+        {
+          "name": "FH Dailey Chevrolet",
+          "href": "https://www.fhdailey.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 433,
+      "name": "San Leandro Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "San Leandro",
+      "phone": "(510) 347-3000",
+      "rosterId": "2026-11-24:429",
+      "matchedAuditCandidates": [
+        {
+          "name": "San Leandro Hyundai",
+          "href": "https://www.sanleandrohyundai.com/"
+        }
+      ]
+    },
+    {
+      "line": 434,
+      "name": "San Leandro Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "San Leandro",
+      "phone": "(510) 347-3030",
+      "rosterId": "2026-11-24:430",
+      "matchedAuditCandidates": [
+        {
+          "name": "San Leandro Nissan",
+          "href": "https://www.sanleandronissan.com/used-cars-san-leandro-ca.html"
+        }
+      ]
+    },
+    {
+      "line": 435,
+      "name": "The Ford Store - San Leandro",
+      "type": "New Vehicle Franchise",
+      "city": "San Leandro",
+      "phone": "(510) 352-2000",
+      "rosterId": "2026-11-24:431",
+      "matchedAuditCandidates": [
+        {
+          "name": "The Ford Store, San Leandro",
+          "href": "https://www.fordsanleandro.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 436,
+      "name": "Cuesta GMC",
+      "type": "New Vehicle Franchise",
+      "city": "San Luis Obispo",
+      "phone": "(888) 445-1384",
+      "rosterId": "2026-11-24:432",
+      "matchedAuditCandidates": [
+        {
+          "name": "Cuesta GMC, San Luis Obispo",
+          "href": "https://www.cuestagmc.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 437,
+      "name": "Hyundai of San Luis Obispo",
+      "type": "New Vehicle Franchise",
+      "city": "San Luis Obispo",
+      "phone": "(805) 781-6381",
+      "rosterId": "2026-11-24:433",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 438,
+      "name": "Mercedes-Benz & Chevrolet of San Luis Obispo",
+      "type": "New Vehicle Franchise",
+      "city": "San Luis Obispo",
+      "phone": "(805) 544-9502",
+      "rosterId": "2026-11-24:434",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 439,
+      "name": "Subaru of San Luis Obispo",
+      "type": "New Vehicle Franchise",
+      "city": "San Luis Obispo",
+      "phone": "(805) 834-9461",
+      "rosterId": "2026-11-24:435",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 440,
+      "name": "Sunset Honda",
+      "type": "New Vehicle Franchise",
+      "city": "San Luis Obispo",
+      "phone": "(805) 544-9500",
+      "rosterId": "2026-11-24:436",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 441,
+      "name": "Green Light EVs",
+      "type": "Used Vehicle Dealer",
+      "city": "San Marcos",
+      "phone": "(760) 227-1000",
+      "rosterId": "2026-11-24:437",
+      "matchedAuditCandidates": [
+        {
+          "name": "Green Light EVs San Marcos",
+          "href": "https://www.cars.com/dealers/6079350/green-light-evs/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 442,
+      "name": "Trax Auto Wholesale Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "San Mateo",
+      "phone": "(650) 212-2900",
+      "rosterId": "2026-11-24:438",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 443,
+      "name": "Chase Auto Wholesale",
+      "type": "Used Vehicle Dealer",
+      "city": "San Mateo",
+      "phone": "(650) 235-9626",
+      "rosterId": "2026-11-24:439",
+      "matchedAuditCandidates": [
+        {
+          "name": "Chase Auto Wholesale San Mateo",
+          "href": "https://www.cars.com/dealers/5367526/chase-auto-wholesale-inc/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 444,
+      "name": "Hattar motorcycles / Marin Speed Shop",
+      "type": "Motorcycle Dealership",
+      "city": "San Rafael",
+      "phone": "(415) 456-3345",
+      "rosterId": "2026-11-24:440",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hattar Motorcycles / Marin Speed Shop San Rafael",
+          "href": "https://www.marinspeedshop.com/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 445,
+      "name": "Marin Mazda",
+      "type": "New Vehicle Franchise",
+      "city": "San Rafael",
+      "phone": "(415) 454-7000",
+      "rosterId": "2026-11-24:441",
+      "matchedAuditCandidates": [
+        {
+          "name": "Marin Mazda San Rafael",
+          "href": "https://www.marinmazda.net/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 446,
+      "name": "Polestar Marin",
+      "type": "Used Vehicle Dealer",
+      "city": "San Rafael",
+      "phone": "(415) 275-3315",
+      "rosterId": "2026-11-24:442",
+      "matchedAuditCandidates": [
+        {
+          "name": "Polestar Marin",
+          "href": "https://www.polestar.com/us/locations/marin/"
+        }
+      ]
+    },
+    {
+      "line": 447,
+      "name": "Volvo Cars Marin",
+      "type": "New Vehicle Franchise",
+      "city": "San Rafael",
+      "phone": "(415) 758-4008",
+      "rosterId": "2026-11-24:443",
+      "matchedAuditCandidates": [
+        {
+          "name": "Volvo Cars Marin San Rafael",
+          "href": "https://www.volvocarsmarin.com/inventory/used/volvo-san-rafael.htm"
+        }
+      ]
+    },
+    {
+      "line": 448,
+      "name": "California Motors Direct Santa Ana",
+      "type": "Used Vehicle Dealer",
+      "city": "Santa Ana",
+      "phone": "(714) 699-2167",
+      "rosterId": "2026-11-24:444",
+      "matchedAuditCandidates": [
+        {
+          "name": "California Motors Direct Santa Ana",
+          "href": "https://www.ocmotorsdirect1.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 449,
+      "name": "DUX LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Santa Ana",
+      "phone": "(646) 535-5153",
+      "rosterId": "2026-11-24:445",
+      "matchedAuditCandidates": [
+        {
+          "name": "DUX LLC Santa Ana",
+          "href": "https://www.autostoday.com/dealerships/dux-llc-santa-ana-ca"
+        }
+      ]
+    },
+    {
+      "line": 450,
+      "name": "Dynamic Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Santa Ana",
+      "phone": "(951) 541-8390",
+      "rosterId": "2026-11-24:446",
+      "matchedAuditCandidates": [
+        {
+          "name": "Dynamic Auto Sales Santa Ana",
+          "href": "https://localairegistry.com/biz/ca/santa-ana/dynamic-auto-sales-santa-ana-ca"
+        }
+      ]
+    },
+    {
+      "line": 451,
+      "name": "Coastal Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Barbara",
+      "phone": "(805) 456-8793",
+      "rosterId": "2026-11-24:447",
+      "matchedAuditCandidates": [
+        {
+          "name": "Coastal Chevrolet, Santa Barbara",
+          "href": "https://www.coastalchevysb.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 452,
+      "name": "Santa Barbara Chrysler Dodge Jeep Ram Fiat",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Barbara",
+      "phone": "(805) 695-3409",
+      "rosterId": "2026-11-24:448",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 453,
+      "name": "Perry Ford Mazda of Santa Barbara",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Barbara",
+      "phone": "(805) 682-2411",
+      "rosterId": "2026-11-24:449",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 454,
+      "name": "Car Bros",
+      "type": "Used Vehicle Dealer",
+      "city": "Santa Clara",
+      "phone": "669-225-0416",
+      "rosterId": "2026-11-24:450",
+      "matchedAuditCandidates": [
+        {
+          "name": "Car Bros Santa Clara",
+          "href": "https://www.bbb.org/us/ca/santa-clara/profile/auto-body-repair-and-painting/carbros-1216-1000042736"
+        }
+      ]
+    },
+    {
+      "line": 455,
+      "name": "Enterprise Car Sales – Santa Clara",
+      "type": "Used Vehicle Dealer",
+      "city": "Santa Clara",
+      "phone": "(408) 329-4576",
+      "rosterId": "2026-11-24:451",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Santa Clara",
+          "href": "https://www.capitalone.com/cars/dealers/enterprise-car-sales-santa-clara-ca-43146"
+        }
+      ]
+    },
+    {
+      "line": 456,
+      "name": "Frontier Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Clara",
+      "phone": "(844) 501-7697",
+      "rosterId": "2026-11-24:452",
+      "matchedAuditCandidates": [
+        {
+          "name": "Frontier Ford Santa Clara",
+          "href": "https://www.frontierford.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 457,
+      "name": "Starfire Auto Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "Santa Clara",
+      "phone": "(818) 605-2446",
+      "rosterId": "2026-11-24:453",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 458,
+      "name": "Stevens Creek Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Clara",
+      "phone": "(408) 983-5900",
+      "rosterId": "2026-11-24:454",
+      "matchedAuditCandidates": [
+        {
+          "name": "Stevens Creek Nissan Santa Clara",
+          "href": "https://www.stevenscreeknissan.com/used-Santa%2BClara-2024-Nissan-Leaf-S-1N4AZ1BV5RC551440"
+        }
+      ]
+    },
+    {
+      "line": 459,
+      "name": "Sunnyvale Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Clara",
+      "phone": "(408) 739-7321",
+      "rosterId": "2026-11-24:455",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sunnyvale Volkswagen Santa Clara",
+          "href": "https://www.sunnyvalevw.com/used-inventory/index.htm?make=Volkswagen&model=ID.4"
+        }
+      ]
+    },
+    {
+      "line": 460,
+      "name": "North Bay Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Cruz",
+      "phone": "(831) 457-5858",
+      "rosterId": "2026-11-24:456",
+      "matchedAuditCandidates": [
+        {
+          "name": "North Bay Ford, Santa Cruz",
+          "href": "https://www.northbayford.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 461,
+      "name": "Santa Cruz Chrysler Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Cruz",
+      "phone": "(831) 777-6183",
+      "rosterId": "2026-11-24:457",
+      "matchedAuditCandidates": [
+        {
+          "name": "Santa Cruz Chrysler Dodge Jeep Ram",
+          "href": "https://www.santacruzcdjr.com/sitemap/"
+        }
+      ]
+    },
+    {
+      "line": 462,
+      "name": "Santa Cruz Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Cruz",
+      "phone": "(831) 426-5100",
+      "rosterId": "2026-11-24:458",
+      "matchedAuditCandidates": [
+        {
+          "name": "Santa Cruz Volkswagen",
+          "href": "https://www.santacruzvw.com/vw-certified-pre-owned/"
+        }
+      ]
+    },
+    {
+      "line": 463,
+      "name": "Epic Deals LLC",
+      "type": "Used Vehicle Dealer",
+      "city": "Santa Fe Springs",
+      "phone": "(626) 298-3252",
+      "rosterId": "2026-11-24:459",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 464,
+      "name": "Kia Santa Maria",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Maria",
+      "phone": "(805) 361-2337",
+      "rosterId": "2026-11-24:460",
+      "matchedAuditCandidates": [
+        {
+          "name": "Kia Santa Maria",
+          "href": "https://www.kiasm.com/used-inventory/suvs-santa-maria.htm"
+        }
+      ]
+    },
+    {
+      "line": 465,
+      "name": "SANTA MARIA MOTORCYCLES",
+      "type": "Motorcycle Dealership",
+      "city": "Santa Maria",
+      "phone": "(805) 928-3668",
+      "rosterId": "2026-11-24:461",
+      "matchedAuditCandidates": [
+        {
+          "name": "Santa Maria Motorcycles",
+          "href": "https://santamariamotorcycles.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 466,
+      "name": "Toyota Santa Maria",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Maria",
+      "phone": "(805) 567-6988",
+      "rosterId": "2026-11-24:462",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota Santa Maria",
+          "href": "https://www.toyotasm.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 467,
+      "name": "Honda Santa Monica",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Monica",
+      "phone": "(310) 264-4900",
+      "rosterId": "2026-11-24:463",
+      "matchedAuditCandidates": [
+        {
+          "name": "Honda Santa Monica",
+          "href": "https://www.hondasantamonica.com/search/2024-honda/?mk=23&yr=2024"
+        }
+      ]
+    },
+    {
+      "line": 468,
+      "name": "Hyundai Santa Monica",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Monica",
+      "phone": "(424) 552-2007",
+      "rosterId": "2026-11-24:464",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hyundai Santa Monica",
+          "href": "https://www.hyundaisantamonica.com/all-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 469,
+      "name": "Subaru Santa Monica",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Monica",
+      "phone": "(424) 383-8055",
+      "rosterId": "2026-11-24:465",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 470,
+      "name": "Toyota Santa Monica",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Monica",
+      "phone": "(424) 678-1063",
+      "rosterId": "2026-11-24:466",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota Santa Monica",
+          "href": "https://www.toyotasantamonica.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 471,
+      "name": "VOLVO CARS SANTA MONICA",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Monica",
+      "phone": "(310) 564-2667",
+      "rosterId": "2026-11-24:467",
+      "matchedAuditCandidates": [
+        {
+          "name": "Volvo Cars Santa Monica",
+          "href": "https://www.volvocarsofsantamonica.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 472,
+      "name": "Bunnin Chevrolet of Santa Paula",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Paula",
+      "phone": "(888) 865-0282",
+      "rosterId": "2026-11-24:468",
+      "matchedAuditCandidates": [
+        {
+          "name": "Bunnin Chevrolet of Santa Paula",
+          "href": "https://www.bunninchevroletofsantapaula.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 473,
+      "name": "Hansel Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Rosa",
+      "phone": "(707) 474-3778",
+      "rosterId": "2026-11-24:469",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 474,
+      "name": "Hansel Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Rosa",
+      "phone": "(707) 244-7073",
+      "rosterId": "2026-11-24:470",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hansel Volkswagen Santa Rosa",
+          "href": "https://www.hanselvolkswagen.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 475,
+      "name": "Manly Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Rosa",
+      "phone": "(707)535-1112",
+      "rosterId": "2026-11-24:471",
+      "matchedAuditCandidates": [
+        {
+          "name": "Manly Hyundai Santa Rosa",
+          "href": "https://www.manlyhyundai.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 476,
+      "name": "Platinum Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Rosa",
+      "phone": "(707) 525-1800",
+      "rosterId": "2026-11-24:472",
+      "matchedAuditCandidates": [
+        {
+          "name": "Platinum Chevrolet Santa Rosa",
+          "href": "https://www.platinum-chevrolet.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 477,
+      "name": "Manly Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Santa Rosa",
+      "phone": "(707) 636-9065",
+      "rosterId": "2026-11-24:473",
+      "matchedAuditCandidates": [
+        {
+          "name": "Manly Honda Santa Rosa",
+          "href": "https://www.manlyhonda.com/inventory/used/honda/prologue"
+        }
+      ]
+    },
+    {
+      "line": 478,
+      "name": "Sedano Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Santee",
+      "phone": "(619) 276-1423",
+      "rosterId": "2026-11-24:474",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sedano Chevrolet Santee",
+          "href": "https://www.sedanochevrolet.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 479,
+      "name": "Seaside Chrysler Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Seaside",
+      "phone": "(831) 394-6666",
+      "rosterId": "2026-11-24:475",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 480,
+      "name": "Victory Toyota Seaside",
+      "type": "New Vehicle Franchise",
+      "city": "Seaside",
+      "phone": "(831) 275-2536",
+      "rosterId": "2026-11-24:476",
+      "matchedAuditCandidates": [
+        {
+          "name": "Victory Toyota, Seaside",
+          "href": "https://www.victorytoyota.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 481,
+      "name": "Val Strough Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Seaside",
+      "phone": "(831) 265-5796",
+      "rosterId": "2026-11-24:477",
+      "matchedAuditCandidates": [
+        {
+          "name": "Val Strough Honda, Seaside",
+          "href": "https://www.valstroughhonda.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 482,
+      "name": "Lexus of Serramonte",
+      "type": "New Vehicle Franchise",
+      "city": "Serramonte",
+      "phone": "(877) 200-4494",
+      "rosterId": "2026-11-24:478",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 483,
+      "name": "Richland Chevrolet Co",
+      "type": "New Vehicle Franchise",
+      "city": "Shafter",
+      "phone": "(661) 630-4390",
+      "rosterId": "2026-11-24:479",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 484,
+      "name": "Audi Van Nuys",
+      "type": "Used Vehicle Dealer",
+      "city": "Sherman Oaks",
+      "phone": "(747) 209-0662",
+      "rosterId": "2026-11-24:480",
+      "matchedAuditCandidates": [
+        {
+          "name": "Audi Van Nuys Sherman Oaks",
+          "href": "https://www.audivannuys.com/en/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 485,
+      "name": "Anytime Auto Group",
+      "type": "Used Vehicle Dealer",
+      "city": "Sherman Oaks",
+      "phone": "(818) 510-0472",
+      "rosterId": "2026-11-24:481",
+      "matchedAuditCandidates": [
+        {
+          "name": "Anytime Auto Group Sherman Oaks",
+          "href": "https://car.ms/en/dealers/2468934/anytime-auto-group/"
+        }
+      ]
+    },
+    {
+      "line": 486,
+      "name": "Shingle Springs Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "Shingle Springs",
+      "phone": "(530) 677-8771",
+      "rosterId": "2026-11-24:482",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 487,
+      "name": "Fairfield Subaru",
+      "type": "New Vehicle Franchise",
+      "city": "Solano",
+      "phone": "(707) 639-9073",
+      "rosterId": "2026-11-24:483",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 488,
+      "name": "Audi Napa Valley",
+      "type": "New Vehicle Franchise",
+      "city": "Solano",
+      "phone": "(707) 439-8001",
+      "rosterId": "2026-11-24:484",
+      "matchedAuditCandidates": [
+        {
+          "name": "Audi Napa Valley",
+          "href": "https://www.audinapavalley.com/en/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 489,
+      "name": "Silveira Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Sonoma",
+      "phone": "(707) 200-4181",
+      "rosterId": "2026-11-24:485",
+      "matchedAuditCandidates": [
+        {
+          "name": "Silveira Chevrolet Sonoma",
+          "href": "https://www.silveirachevy.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 490,
+      "name": "Upgrade Auto Sale",
+      "type": "Used Vehicle Dealer",
+      "city": "South Gate",
+      "phone": "(323) 999-2969",
+      "rosterId": "2026-11-24:486",
+      "matchedAuditCandidates": [
+        {
+          "name": "Upgrade Auto Sale South Gate",
+          "href": "https://www.upgradeautosale.com/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 491,
+      "name": "Sager Ford",
+      "type": "New Vehicle Franchise",
+      "city": "St. Helena",
+      "phone": "(707) 963-2771",
+      "rosterId": "2026-11-24:487",
+      "matchedAuditCandidates": [
+        {
+          "name": "Sager Ford St. Helena",
+          "href": "https://www.sagerford.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 492,
+      "name": "Stevens Creek Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Stevens Creek",
+      "phone": "(408) 249-3131",
+      "rosterId": "2026-11-24:488",
+      "matchedAuditCandidates": [
+        {
+          "name": "Stevens Creek Chevrolet",
+          "href": "https://www.stevenscreekchevy.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 493,
+      "name": "Stevens Creek Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Stevens Creek",
+      "phone": "(408) 343-7538",
+      "rosterId": "2026-11-24:489",
+      "matchedAuditCandidates": [
+        {
+          "name": "Stevens Creek Hyundai",
+          "href": "https://www.stevenscreekhyundai.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 494,
+      "name": "Stevens Creek Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Stevens Creek",
+      "phone": "(408) 533-1500",
+      "rosterId": "2026-11-24:490",
+      "matchedAuditCandidates": [
+        {
+          "name": "Stevens Creek Kia",
+          "href": "https://www.stevenscreekkia.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 495,
+      "name": "209 Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Stockton",
+      "phone": "(209) 465-2277",
+      "rosterId": "2026-11-24:491",
+      "matchedAuditCandidates": [
+        {
+          "name": "209 Motors Stockton",
+          "href": "https://vehisales.com/dealer/209-motors-ca-95205"
+        }
+      ]
+    },
+    {
+      "line": 496,
+      "name": "Beas Auto Sales Corporation",
+      "type": "Used Vehicle Dealer",
+      "city": "Stockton",
+      "phone": "(209) 944-5770",
+      "rosterId": "2026-11-24:492",
+      "matchedAuditCandidates": [
+        {
+          "name": "Beas Auto Sales Corporation Stockton",
+          "href": "https://www.beasautosales.com/autos"
+        }
+      ]
+    },
+    {
+      "line": 497,
+      "name": "Chase Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Stockton",
+      "phone": "(209) 451-5340",
+      "rosterId": "2026-11-24:493",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 498,
+      "name": "Electric Auto Group",
+      "type": "Used Vehicle Dealer",
+      "city": "Stockton",
+      "phone": "(209) 871-6645",
+      "rosterId": "2026-11-24:494",
+      "matchedAuditCandidates": [
+        {
+          "name": "Electric Auto Group, Stockton",
+          "href": "https://www.electricautogroup.com/autos"
+        }
+      ]
+    },
+    {
+      "line": 499,
+      "name": "Mega Motors Inc.",
+      "type": "Used Vehicle Dealer",
+      "city": "Stockton",
+      "phone": "(209) 888-5306",
+      "rosterId": "2026-11-24:495",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 500,
+      "name": "Stockton Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Stockton",
+      "phone": "(209) 314-1571",
+      "rosterId": "2026-11-24:496",
+      "matchedAuditCandidates": [
+        {
+          "name": "Stockton Honda",
+          "href": "https://www.stocktonhonda.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 501,
+      "name": "Stockton Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Stockton",
+      "phone": "(209) 227-1612",
+      "rosterId": "2026-11-24:497",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 502,
+      "name": "Stockton Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Stockton",
+      "phone": "(209) 307-9260",
+      "rosterId": "2026-11-24:498",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 503,
+      "name": "Toyota Town of Stockton",
+      "type": "New Vehicle Franchise",
+      "city": "Stockton",
+      "phone": "(209) 473-2513",
+      "rosterId": "2026-11-24:499",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 504,
+      "name": "Bimmer Motorsports",
+      "type": "Used Vehicle Dealer",
+      "city": "Studio City",
+      "phone": "(323) 459-5855",
+      "rosterId": "2026-11-24:500",
+      "matchedAuditCandidates": [
+        {
+          "name": "Bimmer Motorsports Studio City",
+          "href": "https://autos-xchange.com/dealers/bimmer-motorsports-studio-city"
+        }
+      ]
+    },
+    {
+      "line": 505,
+      "name": "Santa Clara Cycle Accessories",
+      "type": "Used Vehicle Dealer",
+      "city": "Sunnyvale",
+      "phone": "(408) 730-0600",
+      "rosterId": "2026-11-24:501",
+      "matchedAuditCandidates": [
+        {
+          "name": "Santa Clara Cycle Accessories Sunnyvale",
+          "href": "https://santaclaracycle.com/collections/used-motorcycles-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 506,
+      "name": "Toyota of Sunnyvale",
+      "type": "New Vehicle Franchise",
+      "city": "Sunnyvale",
+      "phone": "(408) 245-6640",
+      "rosterId": "2026-11-24:502",
+      "matchedAuditCandidates": [
+        {
+          "name": "Toyota of Sunnyvale",
+          "href": "https://www.toyotasunnyvale.com/used-vehicles/"
+        }
+      ]
+    },
+    {
+      "line": 507,
+      "name": "Paradise Chevrolet Cadillac",
+      "type": "New Vehicle Franchise",
+      "city": "Temecula",
+      "phone": "(951) 699-2699",
+      "rosterId": "2026-11-24:503",
+      "matchedAuditCandidates": [
+        {
+          "name": "Paradise Chevrolet Cadillac Temecula",
+          "href": "https://www.paradiseautos.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 508,
+      "name": "Top Notch Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Temecula",
+      "phone": "(951) 694-4411",
+      "rosterId": "2026-11-24:504",
+      "matchedAuditCandidates": [
+        {
+          "name": "Top Notch Auto Sales Temecula",
+          "href": "https://www.topnotch-auto.com/pre-owned-cars"
+        }
+      ]
+    },
+    {
+      "line": 509,
+      "name": "Allen Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Thousand Oaks",
+      "phone": "(805) 496-3370",
+      "rosterId": "2026-11-24:505",
+      "matchedAuditCandidates": [
+        {
+          "name": "Allen Motors Thousand Oaks",
+          "href": "https://www.allenmotors.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 510,
+      "name": "DCH SUBARU OF THOUSAND OAKS",
+      "type": "New Vehicle Franchise",
+      "city": "Thousand Oaks",
+      "phone": "(805) 367-5295",
+      "rosterId": "2026-11-24:506",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 511,
+      "name": "Nissan of Torrance",
+      "type": "New Vehicle Franchise",
+      "city": "Torrance",
+      "phone": "(310) 536-4000",
+      "rosterId": "2026-11-24:507",
+      "matchedAuditCandidates": [
+        {
+          "name": "Nissan of Torrance",
+          "href": "https://www.nissanoftorrance.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 512,
+      "name": "Autonation Land Rover South Bay",
+      "type": "Used Vehicle Dealer",
+      "city": "Torrance",
+      "phone": "(310) 975-6999",
+      "rosterId": "2026-11-24:508",
+      "matchedAuditCandidates": [
+        {
+          "name": "AutoNation Land Rover South Bay Torrance",
+          "href": "https://www.landroversouthbay.com/used-inventory/hybrid.htm"
+        }
+      ]
+    },
+    {
+      "line": 513,
+      "name": "Martin Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Torrence",
+      "phone": "(310) 853-5846",
+      "rosterId": "2026-11-24:509",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 514,
+      "name": "ECO DRIVE AUTO SALES & REPAIR",
+      "type": "Used Vehicle Dealer",
+      "city": "Torrence",
+      "phone": "(310) 293-5600",
+      "rosterId": "2026-11-24:510",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 515,
+      "name": "Harvey Auto Group - Tracy Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Tracy",
+      "phone": "(209) 832-1400",
+      "rosterId": "2026-11-24:511",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 516,
+      "name": "L W Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Tracy",
+      "phone": "(209) 407-2749",
+      "rosterId": "2026-11-24:512",
+      "matchedAuditCandidates": [
+        {
+          "name": "L W Motors Tracy",
+          "href": "https://www.lwmotors.net/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 517,
+      "name": "Tracy Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Tracy",
+      "phone": "(209) 879-4700",
+      "rosterId": "2026-11-24:513",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 518,
+      "name": "Tracy Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Tracy",
+      "phone": "(209) 229-7920",
+      "rosterId": "2026-11-24:514",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 519,
+      "name": "Auto NATIX",
+      "type": "Used Vehicle Dealer",
+      "city": "Tulare",
+      "phone": "(559) 245-5158",
+      "rosterId": "2026-11-24:515",
+      "matchedAuditCandidates": [
+        {
+          "name": "Auto NATIX, Tulare",
+          "href": "https://www.autonatix.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 520,
+      "name": "Bonander GMC",
+      "type": "New Vehicle Franchise",
+      "city": "Turlock",
+      "phone": "(209) 250-7763",
+      "rosterId": "2026-11-24:516",
+      "matchedAuditCandidates": [
+        {
+          "name": "Bonander GMC, Turlock",
+          "href": "https://www.bonandergmc.com/sitemap.aspx"
+        }
+      ]
+    },
+    {
+      "line": 521,
+      "name": "Smith Chevrolet Co., Inc.",
+      "type": "New Vehicle Franchise",
+      "city": "Turlock",
+      "phone": "(209) 632-3946",
+      "rosterId": "2026-11-24:517",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 522,
+      "name": "DCH Acura Tustin",
+      "type": "New Vehicle Franchise",
+      "city": "Tustin",
+      "phone": "(657) 530-5807",
+      "rosterId": "2026-11-24:518",
+      "matchedAuditCandidates": [
+        {
+          "name": "DCH Acura Tustin",
+          "href": "https://www.dchtustinacura.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 523,
+      "name": "Tustin Toyota",
+      "type": "New Vehicle Franchise",
+      "city": "Tustin",
+      "phone": "(714) 602-5311",
+      "rosterId": "2026-11-24:519",
+      "matchedAuditCandidates": [
+        {
+          "name": "Tustin Toyota",
+          "href": "https://www.tustintoyota.com/used-vehicles-tustin-ca/"
+        }
+      ]
+    },
+    {
+      "line": 524,
+      "name": "Nissan of Tustin",
+      "type": "New Vehicle Franchise",
+      "city": "Tustin",
+      "phone": "(714) 479-8860",
+      "rosterId": "2026-11-24:520",
+      "matchedAuditCandidates": [
+        {
+          "name": "Nissan of Tustin",
+          "href": "https://www.nissanoftustin.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 525,
+      "name": "Thurston Honda",
+      "type": "New Vehicle Franchise",
+      "city": "Ukiah",
+      "phone": "(707) 380-8788",
+      "rosterId": "2026-11-24:521",
+      "matchedAuditCandidates": [
+        {
+          "name": "Thurston Honda, Ukiah",
+          "href": "https://www.thurstonhonda.com/inventory/used"
+        }
+      ]
+    },
+    {
+      "line": 526,
+      "name": "Ken Fowler Motors, Inc.",
+      "type": "New Vehicle Franchise",
+      "city": "Ukiah",
+      "phone": "(800) 287-0107",
+      "rosterId": "2026-11-24:522",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 527,
+      "name": "RTR Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Upland",
+      "phone": "(909) 377-4899",
+      "rosterId": "2026-11-24:523",
+      "matchedAuditCandidates": [
+        {
+          "name": "RTR Auto Sales Upland",
+          "href": "https://www.rtrautosales.com/inventory"
+        }
+      ]
+    },
+    {
+      "line": 528,
+      "name": "Hyundai of Vacaville",
+      "type": "New Vehicle Franchise",
+      "city": "Vacaville",
+      "phone": "(707) 752-1708",
+      "rosterId": "2026-11-24:524",
+      "matchedAuditCandidates": [
+        {
+          "name": "Hyundai of Vacaville",
+          "href": "https://www.hyundaivacaville.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 529,
+      "name": "Kia of Vacaville",
+      "type": "New Vehicle Franchise",
+      "city": "Vacaville",
+      "phone": "(707) 679-7606",
+      "rosterId": "2026-11-24:525",
+      "matchedAuditCandidates": [
+        {
+          "name": "Kia of Vacaville",
+          "href": "https://www.kiavacaville.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 530,
+      "name": "Mazzei Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Vacaville",
+      "phone": "(707) 909-7595",
+      "rosterId": "2026-11-24:526",
+      "matchedAuditCandidates": [
+        {
+          "name": "Mazzei Chevrolet, Vacaville",
+          "href": "https://www.mazzeichevrolet.com/searchused.aspx"
+        }
+      ]
+    },
+    {
+      "line": 531,
+      "name": "Magic GMC Cadillac",
+      "type": "New Vehicle Franchise",
+      "city": "Valencia",
+      "phone": "(661) 451-6164",
+      "rosterId": "2026-11-24:527",
+      "matchedAuditCandidates": [
+        {
+          "name": "Magic GMC Cadillac, Valencia",
+          "href": "https://www.magicgmc.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 532,
+      "name": "Valencia BMW",
+      "type": "New Vehicle Franchise",
+      "city": "Valencia",
+      "phone": "(661) 200-9111",
+      "rosterId": "2026-11-24:528",
+      "matchedAuditCandidates": [
+        {
+          "name": "Valencia BMW",
+          "href": "https://www.valenciabmw.com/used-inventory/electric.htm"
+        }
+      ]
+    },
+    {
+      "line": 533,
+      "name": "Honda of Vallejo",
+      "type": "New Vehicle Franchise",
+      "city": "Vallejo",
+      "phone": "(707) 551-3200",
+      "rosterId": "2026-11-24:529",
+      "matchedAuditCandidates": [
+        {
+          "name": "Honda of Vallejo",
+          "href": "https://www.hondaofvallejo.com/search/used/?tp=used"
+        }
+      ]
+    },
+    {
+      "line": 534,
+      "name": "Team Chevrolet Cadillac Mazda",
+      "type": "New Vehicle Franchise",
+      "city": "Vallejo",
+      "phone": "(707) 633-4013",
+      "rosterId": "2026-11-24:530",
+      "matchedAuditCandidates": [
+        {
+          "name": "Team Chevrolet Cadillac Mazda, Vallejo",
+          "href": "https://www.vallejochevy.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 535,
+      "name": "Vallejo Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Vallejo",
+      "phone": "(707) 814-4539",
+      "rosterId": "2026-11-24:531",
+      "matchedAuditCandidates": [
+        {
+          "name": "Vallejo Dodge Jeep Ram",
+          "href": "https://www.cars.com/dealers/6066875/vallejo-chrysler-dodge-jeep-ram/inventory/"
+        }
+      ]
+    },
+    {
+      "line": 536,
+      "name": "Vallejo Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Vallejo",
+      "phone": "(707) 606-1914",
+      "rosterId": "2026-11-24:532",
+      "matchedAuditCandidates": [
+        {
+          "name": "Vallejo Hyundai",
+          "href": "https://www.vallejohyundai.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 537,
+      "name": "Vallejo Nissan",
+      "type": "New Vehicle Franchise",
+      "city": "Vallejo",
+      "phone": "(707)656-4041",
+      "rosterId": "2026-11-24:533",
+      "matchedAuditCandidates": [
+        {
+          "name": "Vallejo Nissan",
+          "href": "https://www.vallejonissan.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 538,
+      "name": "Loyal Signature Motors",
+      "type": "Used Vehicle Dealer",
+      "city": "Van Nuys",
+      "phone": "(818) 853-2434",
+      "rosterId": "2026-11-24:534",
+      "matchedAuditCandidates": [
+        {
+          "name": "Loyal Signature Motors Van Nuys",
+          "href": "https://www.capitalone.com/cars/dealers/loyal-signature-motors-van-nuys-ca-48310"
+        }
+      ]
+    },
+    {
+      "line": 539,
+      "name": "Universal Mitsubishi",
+      "type": "New Vehicle Franchise",
+      "city": "Van Nuys",
+      "phone": "(818) 550-1500",
+      "rosterId": "2026-11-24:535",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 540,
+      "name": "Van Nuys Kia",
+      "type": "New Vehicle Franchise",
+      "city": "Van Nuys",
+      "phone": "(818) 208-6726",
+      "rosterId": "2026-11-24:536",
+      "matchedAuditCandidates": [
+        {
+          "name": "Van Nuys Kia",
+          "href": "https://www.vannuyskia.com/certified-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 541,
+      "name": "4 Crown Dodge",
+      "type": "New Vehicle Franchise",
+      "city": "Ventura",
+      "phone": "(805) 918-4486",
+      "rosterId": "2026-11-24:537",
+      "matchedAuditCandidates": [
+        {
+          "name": "4 Crown Dodge, Ventura",
+          "href": "https://www.crowndodgechryslerjeep.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 542,
+      "name": "Bunnin Chevrolet of Fillmore",
+      "type": "New Vehicle Franchise",
+      "city": "Ventura",
+      "phone": "(805) 524-0333",
+      "rosterId": "2026-11-24:538",
+      "matchedAuditCandidates": [
+        {
+          "name": "Bunnin Chevrolet of Fillmore",
+          "href": "https://www.bunninchevroletoffillmore.com/used-inventory/index.htm"
+        }
+      ]
+    },
+    {
+      "line": 543,
+      "name": "Channel Islands Motorcars",
+      "type": "Used Vehicle Dealer",
+      "city": "Ventura",
+      "phone": "(805) 990-5626",
+      "rosterId": "2026-11-24:539",
+      "matchedAuditCandidates": [
+        {
+          "name": "Channel Islands Motorcars, Ventura",
+          "href": "https://www.channelislandsmotorcars.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 544,
+      "name": "Enterprise Car Sales – Ventura",
+      "type": "Used Vehicle Dealer",
+      "city": "Ventura",
+      "phone": "(805) 658-9638",
+      "rosterId": "2026-11-24:540",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Ventura",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-ventura-32ra"
+        }
+      ]
+    },
+    {
+      "line": 545,
+      "name": "Kirby KIA of Ventura",
+      "type": "New Vehicle Franchise",
+      "city": "Ventura",
+      "phone": "(925) 755-2600",
+      "rosterId": "2026-11-24:541",
+      "matchedAuditCandidates": [
+        {
+          "name": "Kirby Kia of Ventura",
+          "href": "https://www.kiaofventura.com/llm/inventory?condition=used"
+        }
+      ]
+    },
+    {
+      "line": 546,
+      "name": "Ocean Honda Ventura",
+      "type": "New Vehicle Franchise",
+      "city": "Ventura",
+      "phone": "805) 793-0338",
+      "rosterId": "2026-11-24:542",
+      "matchedAuditCandidates": [
+        {
+          "name": "Ocean Honda Ventura",
+          "href": "https://www.oceanhondaventura.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 547,
+      "name": "Enterprise Car Sales – Victorville",
+      "type": "Used Vehicle Dealer",
+      "city": "Victorville",
+      "phone": "(442) 219-0079",
+      "rosterId": "2026-11-24:543",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Victorville",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-victorville-32rd"
+        }
+      ]
+    },
+    {
+      "line": 548,
+      "name": "Victorville Mitsubishi",
+      "type": "New Vehicle Franchise",
+      "city": "Victorville",
+      "phone": "(760) 955-2700",
+      "rosterId": "2026-11-24:544",
+      "matchedAuditCandidates": [
+        {
+          "name": "Victorville Mitsubishi",
+          "href": "https://www.victorvillemitsubishi.com/cars/used/"
+        }
+      ]
+    },
+    {
+      "line": 549,
+      "name": "Dealers Choice Visalia",
+      "type": "Used Vehicle Dealer",
+      "city": "Visalia",
+      "phone": "(559) 710-2277",
+      "rosterId": "2026-11-24:545",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 550,
+      "name": "Lampe Chrysler Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Visalia",
+      "phone": "(559) 737-6400",
+      "rosterId": "2026-11-24:546",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 551,
+      "name": "Visalia Hyundai",
+      "type": "New Vehicle Franchise",
+      "city": "Visalia",
+      "phone": "(559) 733-3325",
+      "rosterId": "2026-11-24:547",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 552,
+      "name": "Enterprise Car Sales – Vista",
+      "type": "Used Vehicle Dealer",
+      "city": "Vista",
+      "phone": "(760) 806-9806",
+      "rosterId": "2026-11-24:548",
+      "matchedAuditCandidates": [
+        {
+          "name": "Enterprise Car Sales Vista",
+          "href": "https://www.enterprisecarsales.com/locations/us/california/enterprise-car-sales-vista-32rl"
+        }
+      ]
+    },
+    {
+      "line": 553,
+      "name": "DIRITO Brothers Volkswagen",
+      "type": "New Vehicle Franchise",
+      "city": "Walnut Creek",
+      "phone": "(925) 934-8224",
+      "rosterId": "2026-11-24:549",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 554,
+      "name": "Mercedes-Benz of Walnut Creek",
+      "type": "New Vehicle Franchise",
+      "city": "Walnut Creek",
+      "phone": "(844) 896-1941",
+      "rosterId": "2026-11-24:550",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 555,
+      "name": "Toyota Walnut Creek",
+      "type": "New Vehicle Franchise",
+      "city": "Walnut Creek",
+      "phone": "(925) 933-7440",
+      "rosterId": "2026-11-24:551",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 556,
+      "name": "Walnut Creek Cadillac",
+      "type": "New Vehicle Franchise",
+      "city": "Walnut Creek",
+      "phone": "(925) 344-4106",
+      "rosterId": "2026-11-24:552",
+      "matchedAuditCandidates": [
+        {
+          "name": "Walnut Creek Cadillac",
+          "href": "https://www.walnutcreekcadillac.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 557,
+      "name": "Walnut Creek Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Walnut Creek",
+      "phone": "(925) 932-2900",
+      "rosterId": "2026-11-24:553",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 558,
+      "name": "Diablo Subaru Walnut Creek",
+      "type": "New Vehicle Franchise",
+      "city": "Walnut Creek",
+      "phone": "(925) 892-8988",
+      "rosterId": "2026-11-24:554",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 559,
+      "name": "Watsonville Cadillac GMC",
+      "type": "New Vehicle Franchise",
+      "city": "Watsonville",
+      "phone": "(831) 722-3522",
+      "rosterId": "2026-11-24:555",
+      "matchedAuditCandidates": [
+        {
+          "name": "Watsonville Cadillac GMC",
+          "href": "https://www.watsonvillegmc.com/sitemap.aspx"
+        }
+      ]
+    },
+    {
+      "line": 560,
+      "name": "Watsonville CDJR",
+      "type": "New Vehicle Franchise",
+      "city": "Watsonville",
+      "phone": "(877) 814-7054",
+      "rosterId": "2026-11-24:556",
+      "matchedAuditCandidates": [
+        {
+          "name": "Watsonville CDJR",
+          "href": "https://www.watsonvillecdjr.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 561,
+      "name": "Watsonville Chevrolet",
+      "type": "New Vehicle Franchise",
+      "city": "Watsonville",
+      "phone": "(831) 536-4002",
+      "rosterId": "2026-11-24:557",
+      "matchedAuditCandidates": [
+        {
+          "name": "Watsonville Chevrolet",
+          "href": "https://www.chevroletofwatsonville.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 562,
+      "name": "Watsonville Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Watsonville",
+      "phone": "(831) 750-3442",
+      "rosterId": "2026-11-24:558",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 563,
+      "name": "Audi West Covina",
+      "type": "New Vehicle Franchise",
+      "city": "West Covina",
+      "phone": "(626) 669-1562",
+      "rosterId": "2026-11-24:559",
+      "matchedAuditCandidates": [
+        {
+          "name": "Audi West Covina",
+          "href": "https://www.audiwestcovina.com/en/inventory/used/"
+        }
+      ]
+    },
+    {
+      "line": 564,
+      "name": "Plug In Auto",
+      "type": "Used Vehicle Dealer",
+      "city": "West Covina",
+      "phone": "(626) 686-9001",
+      "rosterId": "2026-11-24:560",
+      "matchedAuditCandidates": [
+        {
+          "name": "Plug In Auto West Covina",
+          "href": "https://www.pluginauto.com/pre-owned-cars"
+        }
+      ]
+    },
+    {
+      "line": 565,
+      "name": "Trusted Auto Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "West Sacramento",
+      "phone": "(279) 247-7777",
+      "rosterId": "2026-11-24:561",
+      "matchedAuditCandidates": [
+        {
+          "name": "Trusted Auto Inc, West Sacramento",
+          "href": "https://www.trustedauto.org/contact-us/"
+        }
+      ]
+    },
+    {
+      "line": 566,
+      "name": "Beach Cities Toyota Westminster",
+      "type": "New Vehicle Franchise",
+      "city": "Westminster",
+      "phone": "(714) 497-2398",
+      "rosterId": "2026-11-24:562",
+      "matchedAuditCandidates": [
+        {
+          "name": "Beach Cities Toyota Westminster",
+          "href": "https://www.beachcitiestoyotawestminster.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 567,
+      "name": "Dapper Auto Sales",
+      "type": "Used Vehicle Dealer",
+      "city": "Whittier",
+      "phone": "(323) 452-3909",
+      "rosterId": "2026-11-24:563",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 568,
+      "name": "Euro Cycle Sonoma",
+      "type": "Motorcycle Dealership",
+      "city": "Windsor (Solano)",
+      "phone": "(707) 838-9100",
+      "rosterId": "2026-11-24:564",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 569,
+      "name": "Woodland Ford",
+      "type": "New Vehicle Franchise",
+      "city": "Woodland",
+      "phone": "(530) 490-2782",
+      "rosterId": "2026-11-24:565",
+      "matchedAuditCandidates": [
+        {
+          "name": "Woodland Ford",
+          "href": "https://www.woodlandford.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 570,
+      "name": "Woodland Motors",
+      "type": "New Vehicle Franchise",
+      "city": "Woodland",
+      "phone": "(800) 896-0199",
+      "rosterId": "2026-11-24:566",
+      "matchedAuditCandidates": [
+        {
+          "name": "Woodland Motors",
+          "href": "https://www.woodlandmotors.com/llm/inventory/?type=used"
+        }
+      ]
+    },
+    {
+      "line": 571,
+      "name": "Kivano Inc",
+      "type": "Used Vehicle Dealer",
+      "city": "Woodland hills",
+      "phone": "(323) 620-1544",
+      "rosterId": "2026-11-24:567",
+      "matchedAuditCandidates": [
+        {
+          "name": "Kivano Inc. Woodland Hills",
+          "href": "https://www.kivanoinc.com/cars-for-sale"
+        }
+      ]
+    },
+    {
+      "line": 572,
+      "name": "Porsche Woodland Hills",
+      "type": "New Vehicle Franchise",
+      "city": "Woodland Hills",
+      "phone": "(818) 932-1600",
+      "rosterId": "2026-11-24:568",
+      "matchedAuditCandidates": [
+        {
+          "name": "Porsche Woodland Hills",
+          "href": "https://woodlandhills.porsche.com/en/inventory/porsche/search?condition=used&engineType=ELECTRIC"
+        }
+      ]
+    },
+    {
+      "line": 573,
+      "name": "Geweke Kia",
+      "type": "Motorcycle Dealership",
+      "city": "Yuba City",
+      "phone": "(530) 634-6161",
+      "rosterId": "2026-11-24:569",
+      "matchedAuditCandidates": []
+    },
+    {
+      "line": 574,
+      "name": "Joshua Tree Chrysler Dodge Jeep Ram",
+      "type": "New Vehicle Franchise",
+      "city": "Yucca Valley",
+      "phone": "(760) 228-1818",
+      "rosterId": "2026-11-24:570",
+      "matchedAuditCandidates": []
+    }
+  ]
+}

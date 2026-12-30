@@ -10449,6 +10449,822 @@
         "evidence": "Exact dealer advertisement; no independent physical stock or title confirmation."
       },
       "id": "3GN7DNRP9SS252252"
+    },
+    {
+      "vin": "WA1L2BFZ0RP006842",
+      "name": "2024 Audi Q4 e-tron Premium Plus · Volkswagen of Fairfield",
+      "dealer": "Volkswagen of Fairfield",
+      "price": 33060,
+      "miles": 13670,
+      "drive": "AWD",
+      "href": "https://www.vwoffairfield.com/inventory/used-2024-audi-q4-e-tron-premium-plus-quattro-4d-sport-utility-wa1l2bfz0rp006842/",
+      "note": "Dealer detail and VW branch inventory; price includes $172 fees. Confirm contracting seller/title/recall/stock. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "WA1L2BFZ0RP006842"
+    },
+    {
+      "vin": "WA132BFZ1PP046957",
+      "name": "2023 Audi Q4 Sportback e-tron Premium Plus · Volkswagen of Fairfield",
+      "dealer": "Volkswagen of Fairfield",
+      "price": 30060,
+      "miles": 21282,
+      "drive": "AWD",
+      "href": "https://www.vwoffairfield.com/inventory/used-2023-audi-q4-sportback-e-tron-premium-plus-quattro-4d-sport-utility-wa132bfz1pp046957/",
+      "note": "Cross-listed Audi OEM CPO claimed; exact VW branch feed. Confirm actual contracting Audi/VW branch and program acceptance. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail advertises a certified pre-owned vehicle; verify OEM certification."
+      },
+      "id": "WA132BFZ1PP046957"
+    },
+    {
+      "vin": "WA15AAGE4RB045383",
+      "name": "2024 Audi Q8 e-tron Premium Plus · Volkswagen of Fairfield",
+      "dealer": "Volkswagen of Fairfield",
+      "price": 38060,
+      "miles": 19087,
+      "drive": "AWD",
+      "href": "https://www.vwoffairfield.com/inventory/used-2024-audi-q8-e-tron-premium-plus-quattro-4d-sport-utility-wa15aage4rb045383/",
+      "note": "Audi OEM CPO claimed; price includes $172 fees. Confirm actual contracting branch. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail advertises a certified pre-owned vehicle; verify OEM certification."
+      },
+      "id": "WA15AAGE4RB045383"
+    },
+    {
+      "vin": "WA15AAGE3RB038036",
+      "name": "2024 Audi Q8 e-tron Premium Plus · Volkswagen of Fairfield",
+      "dealer": "Volkswagen of Fairfield",
+      "price": 40171,
+      "miles": 4996,
+      "drive": "AWD",
+      "href": "https://www.vwoffairfield.com/inventory/used-2024-audi-q8-e-tron-premium-plus-quattro-4d-sport-utility-wa15aage3rb038036/",
+      "note": "Audi OEM CPO claimed; price includes $172 fees. Confirm actual contracting branch. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail advertises a certified pre-owned vehicle; verify OEM certification."
+      },
+      "id": "WA15AAGE3RB038036"
+    },
+    {
+      "vin": "3GN7DPRR5RS241515",
+      "name": "2024 Chevrolet Equinox EV RS · Premier Chevrolet Buena Park",
+      "dealer": "Premier Chevrolet Buena Park",
+      "price": 29139,
+      "miles": 18126,
+      "drive": "AWD",
+      "href": "https://www.premierchevybp.com/inventory/used-2024-chevrolet-equinox-ev-rs-all-wheel-drive-suv-3gn7dprr5rs241515/",
+      "note": "Current index price; older detail $29,089 inclusive add-ons; confirm cash terms and seller. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "3GN7DPRR5RS241515"
+    },
+    {
+      "vin": "3GN7DLRR1RS297959",
+      "name": "2024 Chevrolet Equinox EV 2LT · Premier Chevrolet Buena Park",
+      "dealer": "Premier Chevrolet Buena Park",
+      "price": 26360,
+      "miles": 14718,
+      "drive": "AWD",
+      "href": "https://www.premierchevybp.com/inventory/used-2024-chevrolet-equinox-ev-2lt-all-wheel-drive-suv-3gn7dlrr1rs297959/",
+      "note": "Dealer exact ordinary used inventory listing. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "3GN7DLRR1RS297959"
+    },
+    {
+      "vin": "3GN7DNRP0RS230943",
+      "name": "2024 Chevrolet Equinox EV RS · Capitol GMC San Jose",
+      "dealer": "Capitol GMC San Jose",
+      "price": 23718,
+      "miles": 21403,
+      "drive": "FWD",
+      "href": "https://www.capitolgmc.com/inventory/used-2024-chevrolet-equinox-ev-rs-front-wheel-drive-suv-3gn7dnrp0rs230943/",
+      "note": "Dealer listing; price includes $172 fees. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "3GN7DNRP0RS230943"
+    },
+    {
+      "vin": "3GN7DNRP2RS224741",
+      "name": "2024 Chevrolet Equinox EV RS · Capitol GMC San Jose",
+      "dealer": "Capitol GMC San Jose",
+      "price": 23548,
+      "miles": 21180,
+      "drive": "FWD",
+      "href": "https://www.capitolgmc.com/inventory/used-2024-chevrolet-equinox-ev-rs-front-wheel-drive-suv-3gn7dnrp2rs224741/",
+      "note": "Dealer listing; price includes $172 fees. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "3GN7DNRP2RS224741"
+    },
+    {
+      "vin": "1GYKPWRL5RZ108802",
+      "name": "2024 Cadillac LYRIQ Sport 3 · Capitol GMC San Jose",
+      "dealer": "Capitol GMC San Jose",
+      "price": 40995,
+      "miles": 26910,
+      "drive": "AWD",
+      "href": "https://www.capitolgmc.com/inventory/used-2024-cadillac-lyriq-sport-3-all-wheel-drive-suv-1gykpwrl5rz108802/",
+      "note": "Dealer listing; price includes $172 fees. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "1GYKPWRL5RZ108802"
+    },
+    {
+      "vin": "JN1BF0BA6PM409025",
+      "name": "2023 Nissan Ariya Evolve+ · Dublin dealer group",
+      "dealer": "Dublin dealer group",
+      "price": 20456,
+      "miles": 44865,
+      "drive": "FWD",
+      "href": "https://www.dublinbuickgmc.com/used-Dublin-2023-Nissan-Ariya-EVOLVE%2B%2BCertified-JN1BF0BA6PM409025",
+      "note": "Group source says Dublin Nissan/Infiniti seller, actual contracting branch not confirmed. Possible broker, price excludes any broker fees; certified claim. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail advertises a certified pre-owned vehicle; verify OEM certification."
+      },
+      "id": "JN1BF0BA6PM409025"
+    },
+    {
+      "vin": "JN1BF0BAXPM411201",
+      "name": "2023 Nissan Ariya Evolve+ · Dublin dealer group",
+      "dealer": "Dublin dealer group",
+      "price": 21255,
+      "miles": 36013,
+      "drive": "FWD",
+      "href": "https://www.dublinbuickgmc.com/used-Dublin-2023-Nissan-Ariya-EVOLVE%2B-JN1BF0BAXPM411201",
+      "note": "Group source says Dublin Nissan/Infiniti seller, actual contracting branch not confirmed. Possible broker, price excludes any broker fees. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "JN1BF0BAXPM411201"
+    },
+    {
+      "vin": "KNDC3DLC1R5221902",
+      "name": "2024 Kia EV6 Wind · Dublin dealer group",
+      "dealer": "Dublin dealer group",
+      "price": 25364,
+      "miles": 27813,
+      "drive": "AWD",
+      "href": "https://www.dublinbuickgmc.com/used-Dublin-2024-Kia-EV6-Wind-KNDC3DLC1R5221902",
+      "note": "Group source, exact contracting branch not confirmed, possible broker; price excludes any broker fees. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "KNDC3DLC1R5221902"
+    },
+    {
+      "vin": "KNDC3DLC7R5216140",
+      "name": "2024 Kia EV6 Wind · Dublin dealer group",
+      "dealer": "Dublin dealer group",
+      "price": 26171,
+      "miles": 19883,
+      "drive": "AWD",
+      "href": "https://www.dublinbuickgmc.com/used-Dublin-2024-Kia-EV6-Wind-KNDC3DLC7R5216140",
+      "note": "Group source, exact contracting branch not confirmed, possible broker; price excludes any broker fees. Exact VIN recall, title, physical stock and grant approval not independently verified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer inventory evidence; confirm current stock and contracting branch."
+      },
+      "id": "KNDC3DLC7R5216140"
+    },
+    {
+      "vin": "3FMTK4SEXNMA09683",
+      "name": "2022 Ford Mustang Mach-E GT · A Buyers Choice Jurupa Valley",
+      "dealer": "A Buyers Choice Jurupa Valley",
+      "price": 33999,
+      "miles": 43021,
+      "drive": "AWD",
+      "href": "https://www.mybestcar.com/vehicle/36/2022-ford-mustang-mach-e-gt",
+      "note": "Dealer notes personally owned; verify legal dealer contracting status and title, fees extra. Current stock/title/exact VIN recall and grant acceptance unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2022,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; confirm current stock."
+      },
+      "id": "3FMTK4SEXNMA09683"
+    },
+    {
+      "vin": "JTDACACU4R3038214",
+      "name": "2024 Toyota Prius Prime XSE · A Buyers Choice Jurupa Valley",
+      "dealer": "A Buyers Choice Jurupa Valley",
+      "price": 28750,
+      "miles": 46743,
+      "drive": "FWD",
+      "href": "https://www.mybestcar.com/vehicle/39/2024-toyota-prius-prime-phev-xse",
+      "note": "Exact first-party stock, price/miles; fees extra. Current stock/title/exact VIN recall and grant acceptance unverified.",
+      "route": "direct",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; confirm current stock."
+      },
+      "id": "JTDACACU4R3038214"
+    },
+    {
+      "vin": "JTMAAAAA0PA014564",
+      "name": "2023 Toyota bZ4X Limited · A Buyers Choice Jurupa Valley",
+      "dealer": "A Buyers Choice Jurupa Valley",
+      "price": 22500,
+      "miles": 64107,
+      "drive": "FWD",
+      "href": "https://www.mybestcar.com/vehicle/31/2023-toyota-bz4x-limited",
+      "note": "Exact dealer stock price/miles; fees extra. Current stock/title/exact VIN recall and grant acceptance unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; confirm current stock."
+      },
+      "id": "JTMAAAAA0PA014564"
+    },
+    {
+      "vin": "1FTVW1EL1PWG32834",
+      "name": "2023 Ford F-150 Lightning XLT · Chino Hills Ford",
+      "dealer": "Chino Hills Ford",
+      "price": 43030,
+      "miles": 26546,
+      "drive": "AWD",
+      "href": "https://www.chinohillsford.com/used/Ford/2023-Ford-F-150-Lightning-381e9c51ac18037e9f76b2d29d4d6c31.htm",
+      "note": "Stock PFO11405, $42,858 + disclosed fees; dealer advertises heated seats, 311A, Tow Technology and trailer brake controller; 9.6 kW not listed. Dealer refuses broker sales, direct roster p2. Current stock/title/exact VIN recall and grant acceptance unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; confirm current stock."
+      },
+      "vehiclePrice": 42858,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail explicitly lists heated seats."
+      },
+      "id": "1FTVW1EL1PWG32834"
+    },
+    {
+      "vin": "1FTVW1EL9NWG09248",
+      "name": "2022 Ford F-150 Lightning XLT · STG Montclair",
+      "dealer": "STG Montclair",
+      "price": 34380,
+      "miles": 72327,
+      "drive": "AWD",
+      "href": "https://www.stgautogroup.com/inventory/2022-ford-f-150-lightning-xlt-1FTVW1EL9NWG09248",
+      "note": "Stock X18583A, exact Montclair seller (not Bellflower). Dealer not roster-listed, provisional broker fee excluded. Heated seats/inverter unknown. Current stock/title/exact VIN recall and grant acceptance unverified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2022,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; confirm current stock."
+      },
+      "id": "1FTVW1EL9NWG09248"
+    },
+    {
+      "vin": "JN1DF0BB9RM735129",
+      "name": "2024 Nissan Ariya Engage+ e-4ORCE · Nissan of Gilroy",
+      "dealer": "Nissan of Gilroy",
+      "price": 21119,
+      "miles": 38202,
+      "drive": "AWD",
+      "href": "https://www.nissanofgilroy.com/electric-certified/Nissan/2024-Nissan-Ariya-7c9a56a7ac1809749b03a9b7d82f6235.htm",
+      "note": "Stock RM735129, dealer CPO, 272 miles EPA originally, exact dealer phone roster. Current stock/title/exact VIN recall and grant acceptance unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; confirm current stock."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller detail advertises OEM CPO; terms and status not independently confirmed."
+      },
+      "id": "JN1DF0BB9RM735129"
+    },
+    {
+      "vin": "JN1DF0BB3RM734459",
+      "name": "2024 Nissan Ariya Evolve+ e-4ORCE · Nissan of Gilroy",
+      "dealer": "Nissan of Gilroy",
+      "price": 24771,
+      "miles": 18933,
+      "drive": "AWD",
+      "href": "https://www.nissanofgilroy.com/electric-used/Nissan/2024-Nissan-Ariya-ef39200eac184f02216b4e4705a6122d.htm",
+      "note": "Stock RM734459, Nissan Certified in seller comment, 272 EPA originally; exact roster phone. Current stock/title/exact VIN recall and grant acceptance unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; confirm current stock."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller detail advertises OEM CPO; terms and status not independently confirmed."
+      },
+      "id": "JN1DF0BB3RM734459"
+    },
+    {
+      "vin": "JN1CF0BB4RM737866",
+      "name": "2024 Nissan Ariya Engage e-4ORCE · Mossy Toyota San Diego",
+      "dealer": "Mossy Toyota San Diego",
+      "price": 20047,
+      "vehiclePrice": 19925,
+      "miles": 38945,
+      "drive": "AWD",
+      "href": "https://www.mossynissan.com/inventory/used/nissan/ariya/used-2024-nissan-ariya-engage-e-4orce-in-san-diego-ca-jn1cf0bb4rm737866",
+      "note": "Stock T3993U, actual Mossy Toyota branch on group detail. Price expiry Dec29 so confirm current cash. Heated seats/rears advertised. Exact recall/title/stock/program acceptance remain unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Dealer index/detail evidence; confirm current price and physical stock."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing advertises heated seats."
+      },
+      "id": "JN1CF0BB4RM737866"
+    },
+    {
+      "vin": "JN1CF0BB3PM704662",
+      "name": "2023 Nissan Ariya Engage e-4ORCE · Mossy Toyota San Diego",
+      "dealer": "Mossy Toyota San Diego",
+      "price": 19766,
+      "vehiclePrice": 19644,
+      "miles": 31944,
+      "drive": "AWD",
+      "href": "https://www.mossy.com/inventory/2023-nissan-ariya-engage-e-4orce-JN1CF0BB3PM704662",
+      "note": "Stock T3994U, price expiry Dec28 so confirm current terms. Exact Mossy group seller detail. Exact recall/title/stock/program acceptance remain unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Dealer index/detail evidence; confirm current price and physical stock."
+      },
+      "id": "JN1CF0BB3PM704662"
+    },
+    {
+      "vin": "JTMABABA9PA031052",
+      "name": "2023 Subaru Solterra Touring · Genesis of San Diego",
+      "dealer": "Genesis of San Diego",
+      "price": 21236,
+      "vehiclePrice": 21114,
+      "miles": 42790,
+      "drive": "AWD",
+      "href": "https://www.genesisofsandiego.com/inventory/used-2023-subaru-solterra-touring-awd-4d-sport-utility-jtmababa9pa031052/",
+      "note": "Stock US031052, heated seats advertised, price/stock detail two weeks old; exact roster phone. Exact recall/title/stock/program acceptance remain unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Dealer index/detail evidence; confirm current price and physical stock."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing advertises heated seats."
+      },
+      "id": "JTMABABA9PA031052"
+    },
+    {
+      "vin": "JTMABABA7RA067034",
+      "name": "2024 Subaru Solterra Limited · Spreen Subaru San Bernardino",
+      "dealer": "Spreen Subaru San Bernardino",
+      "price": 22113,
+      "vehiclePrice": 21991,
+      "miles": 61486,
+      "drive": "AWD",
+      "href": "https://www.spreensubaru.com/inventory/used-2024-subaru-solterra-limited-awd-sport-utility-jtmababa7ra067034/",
+      "note": "Stock 270052-1, CPO claim, sibling Mazda ad exists, confirm exact contracting branch. Exact recall/title/stock/program acceptance remain unverified.",
+      "route": "direct",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Dealer index/detail evidence; confirm current price and physical stock."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller detail advertises certified pre-owned status."
+      },
+      "id": "JTMABABA7RA067034"
+    },
+    {
+      "vin": "1FTVW1EL1PWG26385",
+      "name": "2023 Ford F-150 Lightning XLT · Aaron Ford Lake Elsinore",
+      "dealer": "Aaron Ford Lake Elsinore",
+      "price": 37605,
+      "vehiclePrice": 37483,
+      "miles": 42799,
+      "drive": "AWD",
+      "href": "https://www.aaronfordoflakeelsinore.com/used/Ford/2023-Ford-F-150-Lightning-67bee2b2ac180d668f964fd1091bdc3f.htm",
+      "note": "Stock 602483K, heated seats advertised, 9.6 unknown; CARFAX no damage reported, title not verified. Not matched to direct DCAP roster branch; possible broker, fees separate, no approval implied. Title, recall, current stock unverified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; verify physical stock."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing explicitly advertises heated seats."
+      },
+      "id": "1FTVW1EL1PWG26385"
+    },
+    {
+      "vin": "1FTVW1EL1PWG06587",
+      "name": "2023 Ford F-150 Lightning XLT · Ever Costa Mesa",
+      "dealer": "Ever Costa Mesa",
+      "price": 39299,
+      "vehiclePrice": 39299,
+      "miles": 74825,
+      "drive": "AWD",
+      "href": "https://www.evercars.com/cars/1FTVW1EL1PWG06587",
+      "note": "Dealer explicitly pre-order, not ready; 175 miles below DCAP cap. Heated seats and Max Trailer Tow Package advertised, exact 9.6 unknown. Recheck sale and odometer. Not matched to direct DCAP roster branch; possible broker, fees separate, no approval implied. Title, recall, current stock unverified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "availability": "unavailable",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "unavailable",
+        "checked": "2026-12-30",
+        "evidence": "Dealer explicitly says pre-order, not ready for sale."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing explicitly advertises heated seats."
+      },
+      "id": "1FTVW1EL1PWG06587"
+    },
+    {
+      "vin": "JTMABABA5PA024079",
+      "name": "2023 Subaru Solterra Premium · Summit Subaru El Cajon",
+      "dealer": "Summit Subaru El Cajon",
+      "price": 18991,
+      "vehiclePrice": 18869,
+      "miles": 29701,
+      "drive": "AWD",
+      "href": "https://summitsubaru.com/inventory/Used-2023-Subaru-Solterra-Premium-JTMABABA5PA024079",
+      "note": "Stock RI6777, CPO claimed. Not matched to direct DCAP roster branch; possible broker, fees separate, no approval implied. Title, recall, current stock unverified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; verify physical stock."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller listing advertises certified pre-owned status."
+      },
+      "id": "JTMABABA5PA024079"
+    },
+    {
+      "vin": "JTMABABA6PA036113",
+      "name": "2023 Subaru Solterra Limited · Volvo Cars San Diego",
+      "dealer": "Volvo Cars San Diego",
+      "price": 20615,
+      "vehiclePrice": 20493,
+      "miles": 31249,
+      "drive": "AWD",
+      "href": "https://www.volvocarssandiego.com/inventory/used/subaru/solterra",
+      "note": "Stock U11796, exact VIN on dealer index, individual detail not confirmed. Not matched to direct DCAP roster branch; possible broker, fees separate, no approval implied. Title, recall, current stock unverified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "inaccessible",
+        "checked": "2026-12-30",
+        "evidence": "Original dealer index with exact VIN; individual detail not verified."
+      },
+      "id": "JTMABABA6PA036113"
+    },
+    {
+      "vin": "JTMABABA9PA030841",
+      "name": "2023 Subaru Solterra Touring · Dalton Subaru National City",
+      "dealer": "Dalton Subaru National City",
+      "price": 23981,
+      "vehiclePrice": 23859,
+      "miles": 14925,
+      "drive": "AWD",
+      "href": "https://subarudalton.com/inventory/Used-2023-Subaru-Solterra-Touring-JTMABABA9PA030841",
+      "note": "Stock S3570P, CPO and heated/ventilated front seats advertised. Not matched to direct DCAP roster branch; possible broker, fees separate, no approval implied. Title, recall, current stock unverified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; verify physical stock."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller listing advertises certified pre-owned status."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing explicitly advertises heated seats."
+      },
+      "id": "JTMABABA9PA030841"
+    },
+    {
+      "vin": "JTMABABA5PA045501",
+      "name": "2023 Subaru Solterra Touring · Subaru Pacific",
+      "dealer": "Subaru Pacific",
+      "price": 25072,
+      "vehiclePrice": 24950,
+      "miles": 9263,
+      "drive": "AWD",
+      "href": "https://subarupacific.com/inventory/Used-2023-Subaru-Solterra-Touring-JTMABABA5PA045501",
+      "note": "Stock SP14425, CPO and heated seats advertised. Not matched to direct DCAP roster branch; possible broker, fees separate, no approval implied. Title, recall, current stock unverified.",
+      "route": "broker",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Original seller listing evidence; verify physical stock."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller listing advertises certified pre-owned status."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing explicitly advertises heated seats."
+      },
+      "id": "JTMABABA5PA045501"
     }
   ],
   "audit": [
@@ -10611,7 +11427,10 @@
     {
       "name": "Premier Chevrolet Buena Park",
       "href": "https://www.premierchevybp.com/llm/inventory/?type=used",
-      "status": "Partial review"
+      "status": "Full public inventory",
+      "checkedAt": "2026-12-30",
+      "count": 60,
+      "evidence": "40/40 distinct Used today and 20/20 separate CTP yesterday, disjoint, combined retail today 60. CTP title status not treated as ordinary used; no separate Certified Used feed; no competing scope observed. Roster p2."
     },
     {
       "name": "Culver City Toyota",
@@ -10752,7 +11571,10 @@
     {
       "name": "Dublin Buick GMC, Pleasanton",
       "href": "https://www.dublinbuickgmc.com/searchused.aspx",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-30",
+      "count": 0,
+      "evidence": "Exact roster phone 925-452-4621; official dealer group sitemap includes mixed makes and sibling location stock. Exact branch-specific preowned total unverified; four EV lead details recovered, contracting branch remains provisional."
     },
     {
       "name": "Octane Auto Vault, Concord",
@@ -11030,7 +11852,10 @@
     {
       "name": "Vast Auto Sales, Sacramento",
       "href": "https://caredge.com/dealer/vast-auto-sale--ca-sacramento",
-      "status": "Unresolved"
+      "status": "Full public inventory",
+      "checkedAt": "2026-12-30",
+      "count": 1,
+      "evidence": "Official https://www.vastautosale.com/view-inventory today reports one vehicle found, page 1 of 1; unique gasoline BMW VIN WBA3A5G55FNS84646. Roster exact phone 888-824-0028; older sold archive excluded."
     },
     {
       "name": "Safa Motors, Roseville",
@@ -11119,7 +11944,10 @@
     {
       "name": "Capitol GMC",
       "href": "https://www.capitolgmc.com/llm/inventory/?type=used",
-      "status": "Partial review"
+      "status": "Full public inventory",
+      "checkedAt": "2026-12-30",
+      "count": 26,
+      "evidence": "Current 24/24 distinct Used + 1/1 separate CTP +1/1 Demo, all current and disjoint. OEM CPO route returns zero. 26 public reviewed, 24 ordinary used; CTP/Demo gas. Exact roster p13."
     },
     {
       "name": "San Jose Mitsubishi",
@@ -11174,7 +12002,10 @@
     {
       "name": "Volkswagen of Fairfield",
       "href": "https://www.vwoffairfield.com/llm/inventory/?type=used",
-      "status": "Partial review"
+      "status": "Full public inventory",
+      "checkedAt": "2026-12-30",
+      "count": 44,
+      "evidence": "Current first-party all-inventory and page 2 109/109 unique VINs = 65 new, 29 Used +15 Certified Used, 44 preowned, no demo/CTP lane. Roster p5 exact name/city and phone."
     },
     {
       "name": "Fairfield Chevrolet",
@@ -11545,7 +12376,10 @@
     {
       "name": "Polestar Marin",
       "href": "https://www.polestar.com/us/locations/marin/",
-      "status": "Unresolved"
+      "status": "Service-only",
+      "checkedAt": "2026-12-30",
+      "count": 0,
+      "evidence": "Official polestarmarin.com identifies Polestar Service Center at 619 Francisco Blvd E, San Rafael. Service/parts only, no active published sale stock. Sales location separate Corte Madera; do not conflate branches."
     },
     {
       "name": "Manly Hyundai Santa Rosa",
@@ -11583,7 +12417,10 @@
     {
       "name": "Euro Cycle Sonoma Windsor",
       "href": "https://inventory.rideeurocycle.com/--inventory?location=sonoma",
-      "status": "Unresolved"
+      "status": "Outside scope",
+      "checkedAt": "2026-12-30",
+      "count": 0,
+      "evidence": "Official DCAP roster p17 explicitly Motorcycle Dealership Windsor phone 707-838-9100; official inventory and Zero Motorcycles dealer page confirm motorcycle-only product scope. Do not infer closure."
     },
     {
       "name": "Toyota of Lancaster",
@@ -12533,7 +13370,10 @@
     {
       "name": "A Buyers Choice Jurupa Valley",
       "href": "https://www.mybestcar.com/inventory",
-      "status": "Partial review"
+      "status": "Full public inventory",
+      "checkedAt": "2026-12-30",
+      "count": 16,
+      "evidence": "Official inventory current 16 headline, all 16 distinct stock-number cards one unfiltered page, 4 RVs and 2 in negotiations; included as counted categories, no CPO lane. Roster p7 exact phone 951-681-2101 plus address."
     },
     {
       "name": "Enterprise Car Sales Montclair",
@@ -12872,10 +13712,10 @@
   "coverage": {
     "total": 570,
     "logged": 570,
-    "full": 156,
-    "partial": 342,
-    "service": 1,
-    "unresolved": 66,
+    "full": 161,
+    "partial": 339,
+    "service": 2,
+    "unresolved": 63,
     "duplicates": 5,
     "date": "2026-12-30"
   },
