@@ -5122,17 +5122,22 @@
       "modelYear": 2023,
       "recall": "none-shown",
       "stage": "watch",
-      "note": "Dec. 30 dealer total $23,670 (valid only December 30 Pacific; recheck price). Dealer advertises 27,493 mi; dealer-linked history 28,506 mi on Dec. 2 retained pending current odometer. Auburn Honda not on direct roster; provisional broker or separate enrollment. Stock, cash contract and title unverified. Earlier Dec. 14 exact Nissan VIN no open campaigns, recheck before sale.",
+      "note": "Dec. 31 dealer total $23,670 (valid only Dec. 31 Pacific). Dealer advertises 27,493 mi; dealer-linked history 28,506 mi Dec. 2 retained pending current odometer. Earlier Nissan VIN lookup Dec. 14 showed no open campaign, Dec. 31 NHTSA temporarily unavailable. Auburn Honda unlisted, broker or separate dealer enrollment unconfirmed. Stock/title/cash contract unverified.",
       "dealerEnrollmentPossible": true,
       "recallProof": "Nissan USA’s exact VIN lookup showed no open recalls or campaigns on Dec. 14, 2026. Check To Protect separately showed zero. This does not verify stock, title or the sale.",
       "availabilityAudit": {
-        "checked": "2026-12-30",
         "state": "indexed",
-        "crawl": "today",
-        "evidence": "Dealer listing returned an indexed page; physical stock and sale status were not confirmed."
+        "checked": "2026-12-31",
+        "evidence": "Exact original dealer VIN listing checked Dec. 31; physical stock and title unverified."
       },
       "vehiclePrice": 23548,
-      "checkedAt": "2026-12-30"
+      "checkedAt": "2026-12-31",
+      "availability": "advertised",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail lists heated front and rear seats."
+      }
     },
     {
       "id": "KNDCC3LG8N5146655",
@@ -8725,8 +8730,8 @@
     {
       "powertrain": "EV",
       "stage": "watch",
-      "recall": "unverified",
-      "recallProof": "Exact VIN recall check pending; seller disclosure and grant approval are separate.",
+      "recall": "none-shown",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate.",
       "checkedAt": "2026-12-30",
       "availability": "advertised",
       "vin": "JN1DF0BB1RM734198",
@@ -8799,9 +8804,9 @@
     {
       "powertrain": "EV",
       "stage": "watch",
-      "recall": "unverified",
-      "recallProof": "Exact VIN recall check pending; seller disclosure and grant approval are separate.",
-      "checkedAt": "2026-12-30",
+      "recall": "none-shown",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate.",
+      "checkedAt": "2026-12-31",
       "availability": "advertised",
       "vin": "JN1DF0BB9RM731680",
       "name": "2024 Nissan Ariya Engage+ e-4ORCE AWD · Nissan of Elk Grove",
@@ -8814,25 +8819,29 @@
       "href": "https://nissanofelkgrove.com/inventory/Used-2024-Nissan-ARIYA-ENGAGE_-JN1DF0BB9RM731680",
       "modelYear": 2024,
       "kind": "EV",
-      "note": "CPO advertised, stock 29639. $23,785 + $85 doc + $37 electronic. Group index identifies Nissan of Elk Grove; Mazda sister site advertises same VIN and price. Both branches appear on roster but actual contracting branch and stock must be confirmed.",
+      "note": "Stock 29639, $23,785 + $85 doc/$37 electronic; 17,255 mi, 272 mi original EPA for Engage+, heated seats and Nissan EV Certified advertised. Nissan and Mazda group listings; both rostered, actual contracting branch, stock, title and price terms unconfirmed.",
       "id": "JN1DF0BB9RM731680",
       "availabilityAudit": {
-        "checked": "2026-12-30",
         "state": "indexed",
-        "crawl": "today",
-        "evidence": "Exact dealer listing advertises the VIN and stated price; physical stock and sale terms are not confirmed."
+        "checked": "2026-12-31",
+        "evidence": "Exact original dealer VIN listing checked Dec. 31; physical stock and title unverified."
       },
       "certification": {
         "state": "advertised",
-        "checked": "2026-12-30",
-        "evidence": "Previously recorded dealer certification listing or explicit CPO claim; current OEM status is not independently verified."
+        "checked": "2026-12-31",
+        "evidence": "Exact seller page explicitly describes Nissan factory EV Certified."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller feature list: heated seats."
       }
     },
     {
       "powertrain": "EV",
       "stage": "watch",
-      "recall": "unverified",
-      "recallProof": "Exact VIN recall check pending; seller disclosure and grant approval are separate.",
+      "recall": "none-shown",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate.",
       "checkedAt": "2026-12-30",
       "availability": "advertised",
       "vin": "JN1DF0CD9PM705531",
@@ -9712,30 +9721,31 @@
       "drive": "AWD",
       "route": "direct",
       "href": "https://www.serramonteford.com/certified/Ford/2022-Ford-F-150-Lightning-for-sale-near-San-Francisco-8f3d402dac18401fef80878d159688d5.htm",
-      "note": "Stock PG11725. 510A, seller CPO, heated/ventilated seats; 9.6kW standard for 2022 Lariat per guide but verify outlet/sticker on this VIN; roster p3. Exact VIN recall, title, physical stock and program acceptance remain unverified.",
-      "recall": "unverified",
+      "note": "Stock PG11725. $37,993 + $122 listed fees, 55,625 mi. Seller Lariat 510A, Ford Blue Certified (not EV Certified), heated/ventilated seats; Ford packaging guide p15 lists 9.6 kW standard with 510A, actual working outlet/tow equipment/sticker not verified. Dealer-linked CARFAX reports damage July 29, 2025, no title brand or structural damage reported, generic battery replacements and A/C, radiator, mirror, brake module service Dec. 31, 2025; independent inspection and repair records advised, do not infer traction pack replacement. Roster matched, physical stock and title/terms unconfirmed.",
+      "recall": "none-shown",
       "stage": "watch",
       "modelYear": 2022,
       "kind": "truck",
       "powertrain": "EV",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "availability": "advertised",
       "certification": {
         "state": "advertised",
-        "checked": "2026-12-30",
-        "evidence": "Dealer advertised certified pre-owned on the source listing."
+        "checked": "2026-12-31",
+        "evidence": "Dealer and CARFAX explicitly identify Ford Blue Certified, not EV Certified; confirm warranty paperwork."
       },
       "availabilityAudit": {
-        "checked": "2026-12-30",
         "state": "indexed",
-        "evidence": "Original dealer detail or inventory evidence; physical stock not independently confirmed."
+        "checked": "2026-12-31",
+        "evidence": "Exact original dealer VIN listing checked Dec. 31; physical stock and title unverified."
       },
       "id": "1FTVW1ELXNWG16466",
       "heatedSeats": {
         "state": "advertised",
-        "checked": "2026-12-30",
-        "evidence": "Dealer listing or previously recorded equipment description advertises heated seats; confirm operation on exact car."
-      }
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer Lariat detail lists heated/ventilated front seats."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KR4DE5RU324056",
@@ -10958,26 +10968,32 @@
       "miles": 38202,
       "drive": "AWD",
       "href": "https://www.nissanofgilroy.com/electric-certified/Nissan/2024-Nissan-Ariya-7c9a56a7ac1809749b03a9b7d82f6235.htm",
-      "note": "Stock RM735129, dealer CPO, 272 miles EPA originally, exact dealer phone roster. Current stock/title/exact VIN recall and grant acceptance unverified.",
+      "note": "Stock RM735129, $21,119 displayed total, 38,202 mi, AWD Engage+, 272 mi original EPA, 91 kWh gross advertised, 6.7 inch clearance; exact roster branch Nissan of Gilroy. CPO advertised, warranty/title and stock/terms unconfirmed.",
       "route": "direct",
       "powertrain": "EV",
       "kind": "EV",
       "modelYear": 2024,
       "availability": "advertised",
       "stage": "watch",
-      "recall": "unverified",
-      "checkedAt": "2026-12-30",
+      "recall": "none-shown",
+      "checkedAt": "2026-12-31",
       "availabilityAudit": {
         "state": "indexed",
-        "checked": "2026-12-30",
-        "evidence": "Original seller listing evidence; confirm current stock."
+        "checked": "2026-12-31",
+        "evidence": "Exact original dealer VIN listing checked Dec. 31; physical stock and title unverified."
       },
       "certification": {
         "state": "advertised",
         "checked": "2026-12-30",
         "evidence": "Seller detail advertises OEM CPO; terms and status not independently confirmed."
       },
-      "id": "JN1DF0BB9RM735129"
+      "id": "JN1DF0BB9RM735129",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail lists heated front and rear seats."
+      }
     },
     {
       "vin": "JN1DF0BB3RM734459",
@@ -11024,7 +11040,7 @@
       "modelYear": 2024,
       "availability": "advertised",
       "stage": "watch",
-      "recall": "unverified",
+      "recall": "none-shown",
       "checkedAt": "2026-12-30",
       "availabilityAudit": {
         "state": "indexed",
@@ -11036,7 +11052,8 @@
         "checked": "2026-12-30",
         "evidence": "Exact seller listing advertises heated seats."
       },
-      "id": "JN1CF0BB4RM737866"
+      "id": "JN1CF0BB4RM737866",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "JN1CF0BB3PM704662",
@@ -12495,7 +12512,7 @@
       "modelYear": 2022,
       "href": "https://www.jimburkeford.com/vehicle/1FTVW1EL7NWG10074/Used--2022--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-30",
@@ -12516,7 +12533,9 @@
         "checked": "2026-12-30",
         "evidence": "Exact seller detail identifies certified used; actual Ford EV certification terms unverified."
       },
-      "towEquipment": "Exact Ford sticker confirms Max Trailer Tow and Tow Technology packages; standard-range 510A, verify actual rating and bed outlet. https://www.windowsticker.forddirect.com/windowsticker.pdf?cguid=%5Bt3website_cguid%5D&vin=1FTVW1EL7NWG10074"
+      "towEquipment": "Exact Ford sticker confirms Max Trailer Tow and Tow Technology packages; standard-range 510A, verify actual rating and bed outlet. https://www.windowsticker.forddirect.com/windowsticker.pdf?cguid=%5Bt3website_cguid%5D&vin=1FTVW1EL7NWG10074",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate.",
+      "feeCaution": "Seller includes $58 emissions fee; California battery EVs are smog-exempt. Ask for written itemization/explanation; do not assume deduction."
     },
     {
       "vin": "1FTVW1EL4PWG37865",
@@ -12531,7 +12550,7 @@
       "modelYear": 2023,
       "href": "https://www.jimburkeford.com/vehicle/1FTVW1EL4PWG37865/Used--2023--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-30",
@@ -12549,10 +12568,12 @@
       },
       "certification": {
         "state": "advertised",
-        "checked": "2026-12-30",
-        "evidence": "Exact seller advertises Ford Blue Certified benefits; confirm EV-specific certification terms."
+        "checked": "2026-12-31",
+        "evidence": "Exact seller advertises Ford Blue Certified; not established as EV Certified."
       },
-      "towEquipment": "Factory sticker explicitly shows 9.6 kW Pro Power Onboard / 240 V system; confirm actual outlet operation. https://www.windowsticker.forddirect.com/windowsticker.pdf?cguid=%5Bt3website_cguid%5D&vin=1FTVW1EL4PWG37865"
+      "towEquipment": "Factory sticker explicitly shows 9.6 kW Pro Power Onboard / 240 V system; confirm actual outlet operation. https://www.windowsticker.forddirect.com/windowsticker.pdf?cguid=%5Bt3website_cguid%5D&vin=1FTVW1EL4PWG37865",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate.",
+      "feeCaution": "Seller includes $58 emissions fee; California battery EVs are smog-exempt. Ask for written itemization/explanation; do not assume deduction."
     },
     {
       "vin": "JTMABABA9PA035974",
@@ -13264,7 +13285,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de5ru330550/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13279,7 +13300,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DE5RU330550"
+      "id": "KM8KN4DE5RU330550",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8S7DA29PU096561",
@@ -13293,7 +13315,7 @@
       "modelYear": 2023,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2023-hyundai-santa-fe-plug-in-hybrid-limited-awd-4d-sport-utility-km8s7da29pu096561/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13313,7 +13335,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8S7DA29PU096561"
+      "id": "KM8S7DA29PU096561",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KN4DE3RU325069",
@@ -13327,7 +13350,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de3ru325069/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13347,7 +13370,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DE3RU325069"
+      "id": "KM8KN4DE3RU325069",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KMHM34AC1RA074233",
@@ -13361,7 +13385,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-6-sel-awd-4d-sedan-kmhm34ac1ra074233/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "open",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13381,7 +13405,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KMHM34AC1RA074233"
+      "id": "KMHM34AC1RA074233",
+      "recallProof": "NHTSA official bulk VIN lookup 2026-12-31: 1 unrepaired recall. https://www.nhtsa.gov/recalls?vymm=KMHM34AC1RA074233 ; exclude until repaired and independently rechecked."
     },
     {
       "vin": "KM8S7DA28PU096681",
@@ -13395,7 +13420,7 @@
       "modelYear": 2023,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2023-hyundai-santa-fe-plug-in-hybrid-limited-awd-4d-sport-utility-km8s7da28pu096681/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13415,7 +13440,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8S7DA28PU096681"
+      "id": "KM8S7DA28PU096681",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KN4DE9RU335623",
@@ -13429,7 +13455,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de9ru335623/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13449,7 +13475,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DE9RU335623"
+      "id": "KM8KN4DE9RU335623",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KN4DEXRU335243",
@@ -13463,7 +13490,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4dexru335243/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13483,7 +13510,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DEXRU335243"
+      "id": "KM8KN4DEXRU335243",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KMHM34AA0SA091867",
@@ -13497,7 +13525,7 @@
       "modelYear": 2025,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2025-hyundai-ioniq-6-sel-rwd-4d-sedan-kmhm34aa0sa091867/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13517,7 +13545,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KMHM34AA0SA091867"
+      "id": "KMHM34AA0SA091867",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KM4DB4RU278028",
@@ -13531,7 +13560,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-se-standard-range-rwd-4d-sport-utility-km8km4db4ru278028/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13551,7 +13580,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KM4DB4RU278028"
+      "id": "KM8KM4DB4RU278028",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KN4DE4RU341281",
@@ -13565,7 +13595,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de4ru341281/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "open",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13585,7 +13615,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DE4RU341281"
+      "id": "KM8KN4DE4RU341281",
+      "recallProof": "NHTSA official bulk VIN lookup 2026-12-31: 1 unrepaired recall. https://www.nhtsa.gov/recalls?vymm=KM8KN4DE4RU341281 ; exclude until repaired and independently rechecked."
     },
     {
       "vin": "KM8KN4DE9RU327067",
@@ -13599,7 +13630,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de9ru327067/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13614,7 +13645,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DE9RU327067"
+      "id": "KM8KN4DE9RU327067",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KN4DEXRU320418",
@@ -13628,7 +13660,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4dexru320418/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13648,7 +13680,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DEXRU320418"
+      "id": "KM8KN4DEXRU320418",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KN4DE7RU325897",
@@ -13662,7 +13695,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de7ru325897/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13682,7 +13715,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DE7RU325897"
+      "id": "KM8KN4DE7RU325897",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KNDC44LA2R5215618",
@@ -13696,7 +13730,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/used-2024-kia-ev6-gt-line-rwd-4d-sport-utility-kndc44la2r5215618/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13706,7 +13740,8 @@
         "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
       },
       "note": "Stock U12468. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 26,905 miles; grid $27,120, detail total $27,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route.",
-      "id": "KNDC44LA2R5215618"
+      "id": "KNDC44LA2R5215618",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KN4DE5RU336882",
@@ -13720,7 +13755,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de5ru336882/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13740,7 +13775,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KN4DE5RU336882"
+      "id": "KM8KN4DE5RU336882",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KM4DB1RU277712",
@@ -13754,7 +13790,7 @@
       "modelYear": 2024,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-se-standard-range-rwd-4d-sport-utility-km8km4db1ru277712/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13774,7 +13810,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8KM4DB1RU277712"
+      "id": "KM8KM4DB1RU277712",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8S6DA21PU096895",
@@ -13788,7 +13825,7 @@
       "modelYear": 2023,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2023-hyundai-santa-fe-plug-in-hybrid-sel-convenience-awd-4d-sport-utility-km8s6da21pu096895/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13803,7 +13840,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8S6DA21PU096895"
+      "id": "KM8S6DA21PU096895",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8S6DA24PU091559",
@@ -13817,7 +13855,7 @@
       "modelYear": 2023,
       "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2023-hyundai-santa-fe-plug-in-hybrid-sel-convenience-awd-4d-sport-utility-km8s6da24pu091559/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13837,7 +13875,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
       },
-      "id": "KM8S6DA24PU091559"
+      "id": "KM8S6DA24PU091559",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "WVGTMPE2XNP068126",
@@ -13851,7 +13890,7 @@
       "modelYear": 2022,
       "href": "https://www.capitolhyundaisj.com/inventory/used-2022-volkswagen-id-4-pro-s-rwd-4d-sport-utility-wvgtmpe2xnp068126/",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13866,7 +13905,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact seller detail advertises heated seats; verify operation."
       },
-      "id": "WVGTMPE2XNP068126"
+      "id": "WVGTMPE2XNP068126",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KR4DE3RU326100",
@@ -13880,7 +13920,7 @@
       "modelYear": 2024,
       "href": "https://www.hyundaivacaville.com/viewdetails/used/km8kr4de3ru326100/2024-hyundai-ioniq-5-suv",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13895,7 +13935,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact dealer VIN detail lists heated front seats."
       },
-      "id": "KM8KR4DE3RU326100"
+      "id": "KM8KR4DE3RU326100",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "5YJ3E1EA7PF714452",
@@ -13909,7 +13950,7 @@
       "modelYear": 2023,
       "href": "https://www.hyundaivacaville.com/viewdetails/used/5yj3e1ea7pf714452/2023-tesla-model-3-sedan",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13924,7 +13965,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact dealer VIN detail lists heated front seats."
       },
-      "id": "5YJ3E1EA7PF714452"
+      "id": "5YJ3E1EA7PF714452",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8HC3A68RU012039",
@@ -13938,7 +13980,7 @@
       "modelYear": 2024,
       "href": "https://www.hyundaivacaville.com/viewdetails/used/km8hc3a68ru012039/2024-hyundai-kona-electric-suv",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13958,7 +14000,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai dealer listing labels certified pre-owned; manufacturer certificate/tier unverified."
       },
-      "id": "KM8HC3A68RU012039"
+      "id": "KM8HC3A68RU012039",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KNDDF6RU333806",
@@ -13972,7 +14015,7 @@
       "modelYear": 2024,
       "href": "https://www.hyundaivacaville.com/viewdetails/used/km8knddf6ru333806/2024-hyundai-ioniq-5-suv",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -13992,7 +14035,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai dealer listing labels certified pre-owned; manufacturer certificate/tier unverified."
       },
-      "id": "KM8KNDDF6RU333806"
+      "id": "KM8KNDDF6RU333806",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KRDAF8PU182618",
@@ -14006,7 +14050,7 @@
       "modelYear": 2023,
       "href": "https://www.hyundaivacaville.com/viewdetails/used/km8krdaf8pu182618/2023-hyundai-ioniq-5-suv",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -14026,7 +14070,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai dealer listing labels certified pre-owned; manufacturer certificate/tier unverified."
       },
-      "id": "KM8KRDAF8PU182618"
+      "id": "KM8KRDAF8PU182618",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
     },
     {
       "vin": "KM8KR4AE1PU209178",
@@ -14040,7 +14085,7 @@
       "modelYear": 2023,
       "href": "https://www.hyundaivacaville.com/viewdetails/used/km8kr4ae1pu209178/2023-hyundai-ioniq-5-suv",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -14060,7 +14105,101 @@
         "checked": "2026-12-31",
         "evidence": "Exact Hyundai dealer listing labels certified pre-owned; manufacturer certificate/tier unverified."
       },
-      "id": "KM8KR4AE1PU209178"
+      "id": "KM8KR4AE1PU209178",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate."
+    },
+    {
+      "vin": "1FTVW1EL9NWG12795",
+      "checkedAt": "2026-12-31",
+      "availability": "advertised",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact original dealer VIN listing checked Dec. 31; physical stock and title unverified."
+      },
+      "name": "2022 Ford F-150 Lightning XLT · James Ford Half Moon Bay",
+      "dealer": "James Ford Half Moon Bay",
+      "price": 38872,
+      "vehiclePrice": 38750,
+      "miles": 45077,
+      "drive": "AWD",
+      "modelYear": 2022,
+      "kind": "truck",
+      "powertrain": "EV",
+      "stage": "watch",
+      "route": "broker",
+      "href": "https://www.jamesford.com/certified/Ford/2022-Ford-F-150-Lightning-6ac3a13dac1822f5a3c0cac98774f13d.htm",
+      "recall": "none-shown",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; stock/title/terms not confirmed.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller labels exact VIN certified; warranty tier not confirmed."
+      },
+      "note": "Stock P8986. Exact seller XLT (not aggregator Lariat), $38,750 plus stated $122. No confirmed heated seats, 9.6 kW or tow package beyond hitch; roster match not found, broker or dealer enrollment unconfirmed. No physical stock/title/terms confirmation.",
+      "id": "1FTVW1EL9NWG12795"
+    },
+    {
+      "vin": "JN1DF0BB7RM736487",
+      "checkedAt": "2026-12-31",
+      "availability": "advertised",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact original dealer VIN listing checked Dec. 31; physical stock and title unverified."
+      },
+      "name": "2024 Nissan Ariya Engage+ e-4ORCE · Mossy Nissan Oceanside",
+      "dealer": "Mossy Nissan Oceanside",
+      "price": 23722,
+      "vehiclePrice": 23600,
+      "miles": 19536,
+      "drive": "AWD",
+      "modelYear": 2024,
+      "kind": "EV",
+      "powertrain": "EV",
+      "stage": "watch",
+      "route": "broker",
+      "href": "https://www.mossynissan.com/inventory/used/nissan/ariya/used-2024-nissan-ariya-engage-e-4orce-in-san-diego-ca-jn1df0bb7rm736487",
+      "recall": "none-shown",
+      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; stock/title/terms not confirmed.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated front and rear seats."
+      },
+      "note": "Stock 836875, 3535 College Blvd Oceanside; $23,600 + $122, offer expires Dec. 31. 272-mile original EPA range for Engage+; exact stock, price after today, title and broker/program approval not verified. Oceanside not in roster, don't substitute Kearny Mesa.",
+      "id": "JN1DF0BB7RM736487"
+    },
+    {
+      "vin": "JN1CF0BB6PM704784",
+      "checkedAt": "2026-12-31",
+      "availability": "advertised",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact original dealer VIN listing checked Dec. 31; physical stock and title unverified."
+      },
+      "name": "2023 Nissan Ariya Engage e-4ORCE · Mossy Ineos Grenadier National City",
+      "dealer": "Mossy Ineos Grenadier National City",
+      "price": 19099,
+      "vehiclePrice": 18977,
+      "miles": 21111,
+      "drive": "AWD",
+      "modelYear": 2023,
+      "kind": "EV",
+      "powertrain": "EV",
+      "stage": "watch",
+      "route": "broker",
+      "href": "https://www.mossyineosgrenadierca.com/inventory/used/nissan/ariya/used-2023-nissan-ariya-engage-e-4orce-in-national-city-ca-jn1cf0bb6pm704784",
+      "recall": "unverified",
+      "recallProof": "NHTSA Dec. 31 bulk lookup temporarily unavailable; do not infer clearance.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer detail advertises front/rear heated seats."
+      },
+      "note": "Stock 848751, $18,977 + $122, offer expires Dec. 31; National City branch advertised, not verified on roster. Physical branch, actual price, title and stock must be confirmed.",
+      "id": "JN1CF0BB6PM704784"
     }
   ],
   "audit": [
