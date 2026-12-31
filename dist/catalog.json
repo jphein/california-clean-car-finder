@@ -5537,25 +5537,31 @@
       "id": "1FTVW1EL1PWG33157",
       "vin": "1FTVW1EL1PWG33157",
       "name": "2023 Ford F-150 Lightning XLT · Galpin Ford Used",
-      "price": 44985,
+      "price": 44707,
       "miles": 29218,
       "drive": "4WD",
       "powertrain": "EV",
       "route": "broker",
-      "href": "https://www.galpinlincoln.com/vehicle/1FTVW1EL1PWG33157/Used--2023--Ford--F--150_Lightning--Truck_Electric----North_Hills--CA/",
+      "href": "https://www.galpinford.com/inventory/used-vehicles/conditions-Certified/conditions-Used/conditions-Blue_Certified/models-Ford-F--150_Lightning/years-2023--2023/",
       "dealer": "Galpin Ford Used North Hills",
       "recall": "unverified",
       "stage": "watch",
       "modelYear": 2023,
-      "note": "ClearlyEV discovery. $45,107 including listed fees on the group listing; another Galpin page differs. Confirm written vehicle price and fees, exact seller approval or broker acceptance, title, stock, recalls and 240 V.",
+      "note": "ClearlyEV discovery; current seller model-filtered inventory lists exact VIN P44225, 29,218 mi, $44,585 plus $85/$37; earlier exact page inaccessible. Galpin Ford Used North Hills is not roster-listed; broker fees could take amount over DCAP ceiling, confirm exact contract/route. Seller-supplied earlier group detail advertises heated front seats and mobile charging cord (not proof of 240 V bed outlet). Exact 9.6 kW/240 V, title, current physical stock and recall unverified.",
       "kind": "truck",
       "dealerEnrollmentPossible": true,
       "towEquipment": "Exact 9.6 kW Pro Power Onboard / 240 V bed outlet not verified.",
       "availabilityAudit": {
+        "state": "indexed",
         "checked": "2026-12-30",
-        "state": "inaccessible",
-        "crawl": "not available",
-        "evidence": "Original detail could not be read; seller-domain VIN search returned results but does not establish current stock or sale."
+        "evidence": "Exact VIN present in seller's model inventory; exact detail not independently accessible and stock unverified."
+      },
+      "vehiclePrice": 44585,
+      "checkedAt": "2026-12-30",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller filtered inventory identifies Certified Used and Ford Blue Certified."
       }
     },
     {
@@ -11265,6 +11271,625 @@
         "evidence": "Exact seller listing explicitly advertises heated seats."
       },
       "id": "JTMABABA5PA045501"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "JN1CF0BB0PM704571",
+      "name": "2023 Nissan Ariya ENGAGE e-4ORCE · Dalton Toyota National City",
+      "dealer": "Dalton Toyota National City",
+      "price": 20311,
+      "vehiclePrice": 20189,
+      "miles": 34786,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.toyotadalton.com/used-National%2BCity%2B-2023-Nissan-Ariya-ENGAGE%2Be%2B4ORCE-JN1CF0BB0PM704571",
+      "note": "Stock H9275P, dealer detail indexed two weeks ago; price includes $85 doc and $37 filing. Branch at 2400 National City Blvd not on roster. Confirm current retail price, stock, title, recall, broker willingness and DCAP separately.",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer listing advertises heated front and rear seats."
+      },
+      "id": "JN1CF0BB0PM704571"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "JN1DF0CDXPM700208",
+      "name": "2023 Nissan Ariya PLATINUM+ e-4ORCE · Mossy Nissan Oceanside",
+      "dealer": "Mossy Nissan Oceanside",
+      "price": 27083,
+      "vehiclePrice": 26961,
+      "miles": 19067,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.mossynissan.com/inventory/used/nissan/ariya/certified-2023-nissan-ariya-platinum-e-4orce-in-san-diego-ca-jn1df0cdxpm700208",
+      "note": "Stock 851356; exact group listing identifies Oceanside branch at 3535 College Blvd, not roster-listed Kearny Mesa. Price includes $85 doc/$37 filing and expires Dec. 30; reconfirm. CPO advertised; conflicting gas-only warranty boilerplate means actual EV certification/coverage requires verification. Confirm physical stock, title, recall, broker/route.",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing advertises heated and cooled front seats and heated rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing labels Nissan certified; EV warranty terms not verified."
+      },
+      "id": "JN1DF0CDXPM700208"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "JN1DF0BB2PM703717",
+      "name": "2023 Nissan Ariya ENGAGE+ e-4ORCE · Nissan of Redlands",
+      "dealer": "Nissan of Redlands",
+      "price": 21917,
+      "vehiclePrice": 21795,
+      "miles": 38744,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.nissanofredlands.com/inventory/used-2023-nissan-ariya/",
+      "note": "Stock P4923. Exact VIN in sole model-specific inventory row, branch identified as Redlands; $21,795 plus $85/$37; accessories or additional markup may apply. Branch not on roster, broker acceptance, actual title, stock and recall unverified.",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller's single-vehicle inventory filter identifies heated seats for the exact VIN."
+      },
+      "id": "JN1DF0BB2PM703717"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "JN8DF0BF6SM768888",
+      "name": "2025 Nissan Ariya EVOLVE+ e-4ORCE · Nissan of Orange",
+      "dealer": "Nissan of Orange",
+      "price": 30707,
+      "vehiclePrice": 30585,
+      "miles": 25498,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.nissanorange.com/inventory/Used-2025-Nissan-ARIYA-EVOLVE%2B-JN8DF0BF6SM768888/",
+      "note": "Stock 261868A; exact detail and group inventory row identify Orange branch; $30,585 plus $85/$37 as advertised on recent inventory, confirm current price. No roster match. CPO advertised, specific EV warranty, title, exact VIN recall, actual stock and broker acceptance unverified.",
+      "modelYear": 2025,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing advertises heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller detail displays Nissan certified pre-owned; actual EV certification and warranty not verified."
+      },
+      "id": "JN8DF0BF6SM768888"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1N4CZ1CV4PC557461",
+      "name": "2023 Nissan LEAF SV Plus · Fontana Nissan",
+      "dealer": "Fontana Nissan",
+      "price": 16622,
+      "vehiclePrice": 16500,
+      "miles": 30381,
+      "drive": "FWD",
+      "route": "direct",
+      "href": "https://www.fontananissan.com/inventory/used/",
+      "note": "Stock P1790, exact VIN in current dealer inventory; $16,500 + $85 doc + $37 filing; roster Fontana Nissan. Dealer advertises CPO; heated seats also listed by seller-supplied Capital One listing, but confirm configuration. Stock, title, recall and DCAP approval separate.",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer inventory labels VIN certified used Nissan."
+      },
+      "id": "1N4CZ1CV4PC557461"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "KM8KRDAF9PU195426",
+      "name": "2023 Hyundai IONIQ 5 Limited · Capitol Ford San Jose",
+      "dealer": "Capitol Ford San Jose",
+      "price": 27762,
+      "vehiclePrice": 27640,
+      "miles": 26831,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.capitolford.com/inventory/used-2023-hyundai-ioniq-5-limited-awd-4-door-suv-km8krdaf9pu195426/",
+      "note": "ClearlyEV exact VIN discovery $27,822; recent seller inventory $27,762, prior exact detail $27,700 + $122. Confirm current price/fees; dealer not listed directly. Broker permission, title, physical stock and exact recall unverified.",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "id": "KM8KRDAF9PU195426"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "KM8KN4DE6RU292651",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Ford San Jose",
+      "dealer": "Capitol Ford San Jose",
+      "price": 22622,
+      "vehiclePrice": 22500,
+      "miles": 34570,
+      "drive": "RWD",
+      "route": "broker",
+      "href": "https://www.capitolford.com/inventory/used-2024-hyundai-ioniq-5-sel-rwd-4-door-suv-km8kn4de6ru292651/",
+      "note": "ClearlyEV exact VIN discovery; current first-party stock U16868, $22,500 + $122. Dealer not on DCAP roster; broker route provisional. Actual stock, title, price and recall unverified.",
+      "modelYear": 2024,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "id": "KM8KN4DE6RU292651"
+    },
+    {
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "KM8S7DA25PU091583",
+      "name": "2023 Hyundai Santa Fe Plug-In Hybrid Limited · Capitol Ford San Jose",
+      "dealer": "Capitol Ford San Jose",
+      "price": 25283,
+      "vehiclePrice": 25161,
+      "miles": 45183,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.capitolford.com/inventory/used-2023-hyundai-santa-fe-plug-in-hybrid-limited-awd-4-door-suv-km8s7da25pu091583/",
+      "note": "Stock U16722, $25,161 plus advertised $122. Exact seller listing and inventory agree. Dealer not roster-listed; provisional broker only, verify stock, title, recall, broker acceptance and fees.",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "id": "KM8S7DA25PU091583"
+    },
+    {
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "KM8S7DA2XPU091529",
+      "name": "2023 Hyundai Santa Fe Plug-In Hybrid Limited · Capitol Ford San Jose",
+      "dealer": "Capitol Ford San Jose",
+      "price": 27643,
+      "vehiclePrice": 27521,
+      "miles": 26343,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.capitolford.com/inventory/used-2023-hyundai-santa-fe-plug-in-hybrid-limited-awd-4-door-suv-km8s7da2xpu091529/",
+      "note": "Stock U16773, $27,521 plus advertised $122. Exact seller listing and inventory agree. Dealer not roster-listed; provisional broker only, verify stock, title, recall, broker acceptance and fees.",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN present in seller's indexed public listing or inventory row; physical stock not confirmed."
+      },
+      "id": "KM8S7DA2XPU091529"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "3FMTK3R41PMA84928",
+      "name": "2023 Ford Mustang Mach-E Premium · Sager Ford St. Helena",
+      "dealer": "Sager Ford St. Helena",
+      "price": 26937,
+      "miles": 45712,
+      "drive": "RWD",
+      "href": "https://www.sagerusedcars.com/details/used-2023-ford-mustang-mach-e/132712700",
+      "note": "Stock 26RM025, displayed $26,937 but description $25,800; confirm cash price and fees. Roster and seller match 707-963-2771. Current branches' alternate feeds not fully reconciled. Stock, recall, title and program approval unverified.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller vehicle listing advertises heated driver and passenger seats."
+      },
+      "id": "3FMTK3R41PMA84928"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "JM1DRADB8P0200692",
+      "name": "2023 Mazda MX-30 EV Premium Plus · Premier Car Source Orange",
+      "dealer": "Premier Car Source Orange",
+      "price": 13450,
+      "miles": 64543,
+      "drive": "FWD",
+      "href": "https://www.cars.com/vehicledetail/5f96ec8e-b887-4aa2-ab1f-d86cd8140a54/",
+      "note": "Cars.com exact VIN listing stock 200692; seller's older description differs ($13,950/62,543); current ad $13,450/64,543, no fee disclosure. Official dealer page at 1095 N Main Ste K matches roster phone 949-677-3222; first-party stock, recall, current price, title and approval unverified.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "inaccessible",
+        "checked": "2026-12-30",
+        "evidence": "Third-party exact VIN ad; seller's first-party inventory could not be read. Confirm current physical stock."
+      },
+      "id": "JM1DRADB8P0200692"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V2CMPE84PC057415",
+      "name": "2023 Volkswagen ID.4 Pro · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 17672,
+      "miles": 44325,
+      "drive": "RWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2023-volkswagen-id-4-pro-rwd-4d-sport-utility-1v2cmpe84pc057415/",
+      "note": "Stock 5217; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V2CMPE84PC057415"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V2CMPE80PC037761",
+      "name": "2023 Volkswagen ID.4 Pro · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 17772,
+      "miles": 33651,
+      "drive": "RWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2023-volkswagen-id-4-pro-rwd-4d-sport-utility-1v2cmpe80pc037761/",
+      "note": "Stock 5224; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V2CMPE80PC037761"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V2BMPE81PC054919",
+      "name": "2023 Volkswagen ID.4 Standard · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 18372,
+      "miles": 32189,
+      "drive": "RWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2023-volkswagen-id-4-standard-rwd-4d-sport-utility-1v2bmpe81pc054919/",
+      "note": "Stock 5246; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V2BMPE81PC054919"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V25MPE80PC030107",
+      "name": "2023 Volkswagen ID.4 S · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 18472,
+      "miles": 29989,
+      "drive": "RWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2023-volkswagen-id-4-s-rwd-4d-sport-utility-1v25mpe80pc030107/",
+      "note": "Stock 5247; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V25MPE80PC030107"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V2VMPE84PC036346",
+      "name": "2023 Volkswagen ID.4 Pro S · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 18872,
+      "miles": 35573,
+      "drive": "RWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rwd-4d-sport-utility-1v2vmpe84pc036346/",
+      "note": "Stock 5172; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V2VMPE84PC036346"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V2VMPE87PC028466",
+      "name": "2023 Volkswagen ID.4 Pro S · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 20072,
+      "miles": 53706,
+      "drive": "RWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-rwd-4d-sport-utility-1v2vmpe87pc028466/",
+      "note": "Stock 5209; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V2VMPE87PC028466"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V2WNPE81PC043417",
+      "name": "2023 Volkswagen ID.4 Pro S · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 21472,
+      "miles": 45417,
+      "drive": "AWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-awd-4d-sport-utility-1v2wnpe81pc043417/",
+      "note": "Stock 5181; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V2WNPE81PC043417"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V25MPE86RC012939",
+      "name": "2024 Volkswagen ID.4 S · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 22472,
+      "miles": 25015,
+      "drive": "RWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2024-volkswagen-id-4-s-rwd-4d-sport-utility-1v25mpe86rc012939/",
+      "note": "Stock 5239; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2024,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V25MPE86RC012939"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2026-12-30",
+      "vin": "1V2WNPE89PC038059",
+      "name": "2023 Volkswagen ID.4 Pro S · National City Volkswagen",
+      "dealer": "National City Volkswagen",
+      "price": 23072,
+      "miles": 34473,
+      "drive": "AWD",
+      "href": "https://www.nationalcityvolkswagen.com/inventory/certified-used-2023-volkswagen-id-4-pro-s-awd-4d-sport-utility-1v2wnpe89pc038059/",
+      "note": "Stock 5215; seller all-inventory feed advertises this total, fees included per dealer terms. Exact detail found with advertised CPO and heated front seats. Roster name/city match (telephone differs); physical branch, title, current price, stock, VIN recalls and DCAP transaction acceptance still need verification. Ordinary used-only feed omits CPO.",
+      "route": "direct",
+      "modelYear": 2023,
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact VIN shown in indexed public seller inventory or detail; physical stock unverified."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies Volkswagen Certified Pre-Owned."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated front seats."
+      },
+      "id": "1V2WNPE89PC038059"
     }
   ],
   "audit": [
@@ -11736,7 +12361,10 @@
     {
       "name": "Greenwood Ford, Hollister",
       "href": "https://www.teamgreenwoodford.com/used-inventory/index.htm",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-30",
+      "count": 11,
+      "evidence": "Official contact page confirms 300 Gateway Dr and exact roster phone (831) 271-1016. Cars.com public dealer inventory advertises 11 vehicles, but dealer's own dynamic used page and recent indexed used-filter count differ; no complete used/CPO reconciliation. https://www.teamgreenwoodford.com/contact.htm ; https://www.cars.com/dealers/5390576/greenwood-ford/"
     },
     {
       "name": "Car Vault Madera",
@@ -12404,7 +13032,10 @@
     {
       "name": "Sager Ford St. Helena",
       "href": "https://www.sagerford.com/used-inventory/index.htm",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-30",
+      "count": 15,
+      "evidence": "Exact official branch 21 S Main St, 707-963-2771 matches roster. Alternate official used-cars listing shows 15 first-page records of 46 or 47; Next returns page 1 and incorporates new stock. Exact Mach-E detail recovered but cannot reconcile entire used/CPO inventory. https://www.sagerford.com/contact.htm ; https://www.sagerusedcars.com/cars-for-sale"
     },
     {
       "name": "Hattar Motorcycles / Marin Speed Shop San Rafael",
@@ -12911,7 +13542,10 @@
     {
       "name": "Premier Car Source Orange",
       "href": "https://www.premiercarsource.com/inventory/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-30",
+      "count": 4,
+      "evidence": "Official contact at 1095 N Main St Ste K and roster phone (949) 677-3222 confirmed. Cars.com dealer profile lists four distinct advertised units including exact Mazda MX-30 EV. First-party dynamic inventory inaccessible; third-party partial only. https://www.premiercarsource.com/contact-us/ ; https://www.cars.com/dealers/6067680/premier-car-source/"
     },
     {
       "name": "Southern CA Preowned Orange",
@@ -13713,9 +14347,9 @@
     "total": 570,
     "logged": 570,
     "full": 161,
-    "partial": 339,
+    "partial": 342,
     "service": 2,
-    "unresolved": 63,
+    "unresolved": 60,
     "duplicates": 5,
     "date": "2026-12-30"
   },
