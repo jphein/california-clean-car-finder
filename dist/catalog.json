@@ -14260,6 +14260,140 @@
       },
       "note": "Dealer final advertised price includes $59 emissions testing, $85 doc and $37 electronic filing; verify itemized EV smog-exempt cash purchase order. Title, exact recalls and dealer transaction confirmation pending.",
       "id": "1V2CMPE8XPC012950"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "vin": "RLLV1AFAXPH003059",
+      "name": "2023 VinFast VF8 Plus AWD · Carster Huntington Beach",
+      "dealer": "Carster Huntington Beach",
+      "price": 26092,
+      "miles": 22664,
+      "drive": "AWD",
+      "modelYear": 2023,
+      "href": "https://www.carstercars.com/pre-owned-cars/detail/2023-VinFast-VF8-Plus-AWD-87-kWh/1211474",
+      "note": "Current advertised vehicle price excludes $85 doc, $33 filing and listed $50 smog plus $8 certificate (confirm EV smog exemption), optional accessories, taxes and other fees. Day-limited special; verify cash price, title, DCAP and exact recalls. Dealer range claims conflict (191 vs 227), not independently verified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current Carster inventory and exact VIN detail show this offer, stock PH003059, 17281 Beach Blvd; alternate official dealer site lists DCAP roster phone (951) 818-5078. Physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller VIN detail explicitly lists heated and ventilated front and rear seats."
+      },
+      "id": "RLLV1AFAXPH003059"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "vin": "3FMTK3SU3PMA01803",
+      "name": "2023 Ford Mustang Mach-E Premium AWD · Hilltop Ford Richmond",
+      "dealer": "Hilltop Ford Kia, Richmond",
+      "price": 29591,
+      "vehiclePrice": 29410,
+      "miles": 35960,
+      "drive": "AWD",
+      "modelYear": 2023,
+      "href": "https://www.hilltopford.com/certified/Ford/2023-Ford-Mustang-Mach-E-richmond-ca-431c9845ac1818ab06a348db1307b984.htm",
+      "note": "Dealer advertised total includes $181 fees over base; verify itemized EV smog-exempt purchase order, title and recall. Shared group may transfer cars; selling branch needs confirmation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hilltop Ford VIN 3FMTK3SU3PMA01803 stock 35383; current listing and branch roster sales number (510) 222-4444, 3280 Auto Plaza, Richmond. Verify physical stock."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller listing describes heated perforated ActiveX bucket seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller listing marks Certified vehicle and describes 139-point inspection and 3-month/4,000-mile warranty; verify actual program and MyFirstEV qualification."
+      },
+      "id": "3FMTK3SU3PMA01803"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "vin": "1G1FX6S05N4102411",
+      "name": "2022 Chevrolet Bolt EV 2LT · Hilltop Ford Richmond",
+      "dealer": "Hilltop Ford Kia, Richmond",
+      "price": 18681,
+      "vehiclePrice": 18500,
+      "miles": 46037,
+      "drive": "FWD",
+      "modelYear": 2022,
+      "href": "https://www.hilltopford.com/certified/Chevrolet/2022-Chevrolet-Bolt-EV-richmond-ca-5bf50996ac182539312bbe36737349c2.htm",
+      "note": "Dealer advertised total includes $181 difference above base; verify itemized EV smog-exempt order, title, recall and selling branch.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hilltop Ford VIN detail stock 35319 and roster sales number (510) 222-4444 match branch; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller VIN detail lists heated driver and front passenger seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Dealer advertises Certified vehicle; this is Ford dealer certification, not verified Chevrolet manufacturer certification."
+      },
+      "id": "1G1FX6S05N4102411"
+    },
+    {
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "vin": "KNDCR3L1XS5145433",
+      "name": "2025 Kia Niro EV Wind · Ford of Oakland",
+      "dealer": "Uptown Ford of Oakland (Ford of Oakland)",
+      "price": 21825,
+      "vehiclePrice": 21703,
+      "miles": 6874,
+      "drive": "FWD",
+      "modelYear": 2025,
+      "href": "https://www.fordofoakland.com/viewdetails/used/kndcr3l1xs5145433/2025-kia-niro-ev-sport-utility",
+      "note": "Advertised total $21,825 includes $85 document and $37 electronic fees; excludes any emission testing and taxes. Verify cash terms, clean title, recall and DCAP approval.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer inventory and VIN listing, stock U1018, advertised in stock. Official old Uptown domain redirects to Ford of Oakland; official seller matches roster (510) 588-1088 and 2560 Webster Street. Physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN detail lists heated front bucket seats, three settings."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Current Ford of Oakland used feed and exact page title advertise CPO; Kia manufacturer certification not established."
+      },
+      "id": "KNDCR3L1XS5145433"
     }
   ],
   "audit": [
@@ -14281,12 +14415,18 @@
     {
       "name": "Hilltop Chrysler Jeep Dodge Ram, Richmond",
       "href": "https://www.hilltopchryslerjeepdodge.com/used-inventory/index.htm",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 131,
+      "evidence": "Official contact and inventory header match 510-243-6100 and 3291 Auto Plaza. Capital One today shows 131 mixed new/used at exact seller; CARFAX earlier 137 mixed. Dealer page renders shell; no complete branch-isolated used/CPO or unique VIN reconciliation."
     },
     {
       "name": "Hilltop Ford Kia, Richmond",
       "href": "https://www.hilltopford.com/used-inventory/index.htm",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 28,
+      "evidence": "Official seller phone 510-222-4444 and 3280 Auto Plaza match printed roster. Indexed Spanish inventory 28 and certified page 31 differ; exact first-party Mach-E and Bolt VINs confirmed, group transfers and combined used/Kia/CPO branch stock not fully reconciled."
     },
     {
       "name": "Hanlees Hilltop Hyundai Nissan, Richmond",
@@ -15694,7 +15834,10 @@
     {
       "name": "Uptown Ford of Oakland",
       "href": "https://www.uptownford.com/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 35,
+      "evidence": "Old first-party URL redirects to Ford of Oakland; original seller confirms roster 510-588-1088, 2560 Webster. First-party readable used snapshots disagree 35 vs 36 today; 15 CPO, exact Niro EV. Mixed full-branch count not reconciled to one consistent snapshot, so no full credit."
     },
     {
       "name": "Winn Volkswagen of Fremont Newark",
@@ -16744,9 +16887,9 @@
     "total": 570,
     "logged": 570,
     "full": 161,
-    "partial": 351,
+    "partial": 354,
     "service": 2,
-    "unresolved": 51,
+    "unresolved": 48,
     "duplicates": 5,
     "date": "2026-12-31"
   },
