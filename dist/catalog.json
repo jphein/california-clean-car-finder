@@ -13028,6 +13028,1039 @@
         "evidence": "Exact dealer detail advertises Toyota Certified; confirm OEM certification documents and MyFirstEV seller eligibility."
       },
       "id": "JTMAAAAA3PA025882"
+    },
+    {
+      "vin": "KM8HB3A78SU028596",
+      "name": "2025 Hyundai Kona Electric SE · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 26721,
+      "miles": 4518,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2025,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2025-hyundai-kona-electric-se-fwd-4d-sport-utility-km8hb3a78su028596/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12425. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 4,518 miles; grid $23,120, detail total $26,721. Higher advertised figure used until dealer reconciles. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8HB3A78SU028596"
+    },
+    {
+      "vin": "KM8HA3A64SU029125",
+      "name": "2025 Hyundai Kona Electric N Line · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 33120,
+      "miles": 12732,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2025,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2025-hyundai-kona-electric-n-line-fwd-4d-sport-utility-km8ha3a64su029125/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12440. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 12,732 miles; grid $29,121, detail total $33,120. Higher advertised figure used until dealer reconciles. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8HA3A64SU029125"
+    },
+    {
+      "vin": "KM8KN4DE4RU315909",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 23921,
+      "miles": 20274,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de4ru315909/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12564. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 20,274 miles; grid $23,921, detail total $23,921. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE4RU315909"
+    },
+    {
+      "vin": "KM8KN4DE1RU325538",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 23721,
+      "miles": 22599,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de1ru325538/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12554. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 22,599 miles; grid $23,721, detail total $23,721. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE1RU325538"
+    },
+    {
+      "vin": "KM8KM4DB3RU301444",
+      "name": "2024 Hyundai IONIQ 5 SE Standard Range · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 24121,
+      "miles": 6040,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-se-standard-range-rwd-4d-sport-utility-km8km4db3ru301444/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12608. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 6,040 miles; grid $23,621, detail total $24,121. Higher advertised figure used until dealer reconciles. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KM4DB3RU301444"
+    },
+    {
+      "vin": "KM8KM4DB5RU339001",
+      "name": "2024 Hyundai IONIQ 5 SE Standard Range · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 23921,
+      "miles": 6571,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-se-standard-range-rwd-4d-sport-utility-km8km4db5ru339001/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12567. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 6,571 miles; grid $23,621, detail total $23,921. Higher advertised figure used until dealer reconciles. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KM4DB5RU339001"
+    },
+    {
+      "vin": "KMHM34AA5SA082954",
+      "name": "2025 Hyundai IONIQ 6 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 27120,
+      "miles": 19892,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2025,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2025-hyundai-ioniq-6-sel-rwd-4d-sedan-kmhm34aa5sa082954/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12532. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 19,892 miles; grid $27,120, detail total $27,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KMHM34AA5SA082954"
+    },
+    {
+      "vin": "KM8KN4DE5RU330550",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 24121,
+      "miles": 20928,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de5ru330550/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12587. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 20,928 miles; grid $24,121, detail total $24,121. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE5RU330550"
+    },
+    {
+      "vin": "KM8S7DA29PU096561",
+      "name": "2023 Hyundai Santa Fe Plug-in Hybrid Limited · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 29121,
+      "miles": 18100,
+      "drive": "AWD",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "modelYear": 2023,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2023-hyundai-santa-fe-plug-in-hybrid-limited-awd-4d-sport-utility-km8s7da29pu096561/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12568X. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 18,100 miles; grid $29,121, detail total $29,121. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8S7DA29PU096561"
+    },
+    {
+      "vin": "KM8KN4DE3RU325069",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 24120,
+      "miles": 21112,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de3ru325069/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12521. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 21,112 miles; grid $24,120, detail total $24,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE3RU325069"
+    },
+    {
+      "vin": "KMHM34AC1RA074233",
+      "name": "2024 Hyundai IONIQ 6 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 28621,
+      "miles": 2215,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-6-sel-awd-4d-sedan-kmhm34ac1ra074233/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12631. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 2,215 miles; grid $28,621, detail total $28,621. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KMHM34AC1RA074233"
+    },
+    {
+      "vin": "KM8S7DA28PU096681",
+      "name": "2023 Hyundai Santa Fe Plug-in Hybrid Limited · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 28121,
+      "miles": 29505,
+      "drive": "AWD",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "modelYear": 2023,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2023-hyundai-santa-fe-plug-in-hybrid-limited-awd-4d-sport-utility-km8s7da28pu096681/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12566. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 29,505 miles; grid $27,821, detail total $28,121. Higher advertised figure used until dealer reconciles. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8S7DA28PU096681"
+    },
+    {
+      "vin": "KM8KN4DE9RU335623",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 25120,
+      "miles": 14397,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de9ru335623/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12590. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 14,397 miles; grid $25,120, detail total $25,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE9RU335623"
+    },
+    {
+      "vin": "KM8KN4DEXRU335243",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 24810,
+      "miles": 19156,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4dexru335243/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12621. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 19,156 miles; grid $24,810, detail total $24,810. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DEXRU335243"
+    },
+    {
+      "vin": "KMHM34AA0SA091867",
+      "name": "2025 Hyundai IONIQ 6 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 29121,
+      "miles": 11688,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2025,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2025-hyundai-ioniq-6-sel-rwd-4d-sedan-kmhm34aa0sa091867/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12551. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 11,688 miles; grid $29,121, detail total $29,121. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KMHM34AA0SA091867"
+    },
+    {
+      "vin": "KM8KM4DB4RU278028",
+      "name": "2024 Hyundai IONIQ 5 SE Standard Range · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 22120,
+      "miles": 29951,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-se-standard-range-rwd-4d-sport-utility-km8km4db4ru278028/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12553. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 29,951 miles; grid $22,120, detail total $22,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KM4DB4RU278028"
+    },
+    {
+      "vin": "KM8KN4DE4RU341281",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 25921,
+      "miles": 11219,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de4ru341281/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12633. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 11,219 miles; grid $25,921, detail total $25,921. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE4RU341281"
+    },
+    {
+      "vin": "KM8KN4DE9RU327067",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 25120,
+      "miles": 20453,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de9ru327067/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12645. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 20,453 miles; grid $25,120, detail total $25,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE9RU327067"
+    },
+    {
+      "vin": "KM8KN4DEXRU320418",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 26120,
+      "miles": 12220,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4dexru320418/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12615. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 12,220 miles; grid $26,120, detail total $25,972. Higher advertised figure used until dealer reconciles. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DEXRU320418"
+    },
+    {
+      "vin": "KM8KN4DE7RU325897",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 26120,
+      "miles": 12623,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de7ru325897/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12632. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 12,623 miles; grid $26,120, detail total $26,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE7RU325897"
+    },
+    {
+      "vin": "KNDC44LA2R5215618",
+      "name": "2024 Kia EV6 GT-Line · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 27120,
+      "miles": 26905,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/used-2024-kia-ev6-gt-line-rwd-4d-sport-utility-kndc44la2r5215618/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12468. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 26,905 miles; grid $27,120, detail total $27,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route.",
+      "id": "KNDC44LA2R5215618"
+    },
+    {
+      "vin": "KM8KN4DE5RU336882",
+      "name": "2024 Hyundai IONIQ 5 SEL · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 26120,
+      "miles": 13066,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-sel-rwd-4d-sport-utility-km8kn4de5ru336882/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12639. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 13,066 miles; grid $26,120, detail total $26,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KN4DE5RU336882"
+    },
+    {
+      "vin": "KM8KM4DB1RU277712",
+      "name": "2024 Hyundai IONIQ 5 SE Standard Range · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 26120,
+      "miles": 4379,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2024-hyundai-ioniq-5-se-standard-range-rwd-4d-sport-utility-km8km4db1ru277712/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12579. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 4,379 miles; grid $25,120, detail total $26,120. Higher advertised figure used until dealer reconciles. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8KM4DB1RU277712"
+    },
+    {
+      "vin": "KM8S6DA21PU096895",
+      "name": "2023 Hyundai Santa Fe Plug-in Hybrid SEL Convenience · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 25120,
+      "miles": 39579,
+      "drive": "AWD",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "modelYear": 2023,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2023-hyundai-santa-fe-plug-in-hybrid-sel-convenience-awd-4d-sport-utility-km8s6da21pu096895/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12474. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 39,579 miles; grid $25,120, detail total $25,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8S6DA21PU096895"
+    },
+    {
+      "vin": "KM8S6DA24PU091559",
+      "name": "2023 Hyundai Santa Fe Plug-in Hybrid SEL Convenience · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 26120,
+      "miles": 33072,
+      "drive": "AWD",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "modelYear": 2023,
+      "href": "https://www.capitolhyundaisj.com/inventory/certified-used-2023-hyundai-santa-fe-plug-in-hybrid-sel-convenience-awd-4d-sport-utility-km8s6da24pu091559/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12519. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 33,072 miles; grid $26,120, detail total $26,120. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route, plus actual manufacturer certification paperwork/tier.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai franchise VIN ad says Certified Pre-Owned; manufacturer program/tier paperwork unverified."
+      },
+      "id": "KM8S6DA24PU091559"
+    },
+    {
+      "vin": "WVGTMPE2XNP068126",
+      "name": "2022 Volkswagen ID.4 Pro S · Capitol Hyundai San Jose",
+      "dealer": "Capitol Hyundai San Jose",
+      "price": 19121,
+      "miles": 22234,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2022,
+      "href": "https://www.capitolhyundaisj.com/inventory/used-2022-volkswagen-id-4-pro-s-rwd-4d-sport-utility-wvgtmpe2xnp068126/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current dealer public inventory gives exact VIN and matching seller detail; actual stock/sale not confirmed."
+      },
+      "note": "Stock U12462X. Roster branch name, city and phone 408-266-5200 match seller. Dealer exact VIN detail and current public inventory grid advertise 22,234 miles; grid $19,121, detail total $19,121. Listed total includes document/e-filing fees; dealer boilerplate mentions smog fee for used cars, EV smog exempt. Confirm cash itemization, current stock, title, exact recalls and grant route.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail advertises heated seats; verify operation."
+      },
+      "id": "WVGTMPE2XNP068126"
+    },
+    {
+      "vin": "KM8KR4DE3RU326100",
+      "name": "2024 Hyundai IONIQ 5 Limited · Hyundai of Vacaville",
+      "dealer": "Hyundai of Vacaville",
+      "price": 31517,
+      "miles": 17370,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.hyundaivacaville.com/viewdetails/used/km8kr4de3ru326100/2024-hyundai-ioniq-5-suv",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current branch inventory and exact seller detail advertise this VIN; physical stock and sale unconfirmed."
+      },
+      "note": "Stock PRU326100, roster name/city matches. Exact dealer VIN page advertises $31,167 total, current grid $31,517; higher figure retained pending reconciliation. Dealer total includes $85 doc and $37 electronic filing per detail. Verify unconditional cash terms, actual stock, title, recall and grant route.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer VIN detail lists heated front seats."
+      },
+      "id": "KM8KR4DE3RU326100"
+    },
+    {
+      "vin": "5YJ3E1EA7PF714452",
+      "name": "2023 Tesla Model 3 Base · Hyundai of Vacaville",
+      "dealer": "Hyundai of Vacaville",
+      "price": 27427,
+      "miles": 43041,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.hyundaivacaville.com/viewdetails/used/5yj3e1ea7pf714452/2023-tesla-model-3-sedan",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current branch inventory and exact seller detail advertise this VIN; physical stock and sale unconfirmed."
+      },
+      "note": "Stock PPF714452, roster name/city matches. Exact dealer VIN page advertises $27,427 total, current grid $27,427; Dealer total includes $85 doc and $37 electronic filing per detail. Verify unconditional cash terms, actual stock, title, recall and grant route.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer VIN detail lists heated front seats."
+      },
+      "id": "5YJ3E1EA7PF714452"
+    },
+    {
+      "vin": "KM8HC3A68RU012039",
+      "name": "2024 Hyundai Kona Electric SEL · Hyundai of Vacaville",
+      "dealer": "Hyundai of Vacaville",
+      "price": 20700,
+      "miles": 30271,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.hyundaivacaville.com/viewdetails/used/km8hc3a68ru012039/2024-hyundai-kona-electric-suv",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current branch inventory and exact seller detail advertise this VIN; physical stock and sale unconfirmed."
+      },
+      "note": "Stock PRU012039, roster name/city matches. Exact dealer VIN page advertises $20,350 total, current grid $20,700; higher figure retained pending reconciliation. Dealer total includes $85 doc and $37 electronic filing per detail. Verify unconditional cash terms, actual stock, title, recall and grant route. Dealer advertises CPO; manufacturer certification documents pending.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer VIN detail lists heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai dealer listing labels certified pre-owned; manufacturer certificate/tier unverified."
+      },
+      "id": "KM8HC3A68RU012039"
+    },
+    {
+      "vin": "KM8KNDDF6RU333806",
+      "name": "2024 Hyundai IONIQ 5 SEL · Hyundai of Vacaville",
+      "dealer": "Hyundai of Vacaville",
+      "price": 24268,
+      "miles": 31874,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.hyundaivacaville.com/viewdetails/used/km8knddf6ru333806/2024-hyundai-ioniq-5-suv",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current branch inventory and exact seller detail advertise this VIN; physical stock and sale unconfirmed."
+      },
+      "note": "Stock PRU333806, roster name/city matches. Exact dealer VIN page advertises $23,918 total, current grid $24,268; higher figure retained pending reconciliation. Dealer total includes $85 doc and $37 electronic filing per detail. Verify unconditional cash terms, actual stock, title, recall and grant route. Dealer advertises CPO; manufacturer certification documents pending.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer VIN detail lists heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai dealer listing labels certified pre-owned; manufacturer certificate/tier unverified."
+      },
+      "id": "KM8KNDDF6RU333806"
+    },
+    {
+      "vin": "KM8KRDAF8PU182618",
+      "name": "2023 Hyundai IONIQ 5 Limited · Hyundai of Vacaville",
+      "dealer": "Hyundai of Vacaville",
+      "price": 28414,
+      "miles": 27016,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.hyundaivacaville.com/viewdetails/used/km8krdaf8pu182618/2023-hyundai-ioniq-5-suv",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current branch inventory and exact seller detail advertise this VIN; physical stock and sale unconfirmed."
+      },
+      "note": "Stock PPU182618, roster name/city matches. Exact dealer VIN page advertises $28,414 total, current grid $28,414; Dealer total includes $85 doc and $37 electronic filing per detail. Verify unconditional cash terms, actual stock, title, recall and grant route. Dealer advertises CPO; manufacturer certification documents pending.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer VIN detail lists heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai dealer listing labels certified pre-owned; manufacturer certificate/tier unverified."
+      },
+      "id": "KM8KRDAF8PU182618"
+    },
+    {
+      "vin": "KM8KR4AE1PU209178",
+      "name": "2023 Hyundai IONIQ 5 Limited · Hyundai of Vacaville",
+      "dealer": "Hyundai of Vacaville",
+      "price": 26967,
+      "miles": 25716,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.hyundaivacaville.com/viewdetails/used/km8kr4ae1pu209178/2023-hyundai-ioniq-5-suv",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Current branch inventory and exact seller detail advertise this VIN; physical stock and sale unconfirmed."
+      },
+      "note": "Stock PPU209178, roster name/city matches. Exact dealer VIN page advertises $26,770 total, current grid $26,967; higher figure retained pending reconciliation. Dealer total includes $85 doc and $37 electronic filing per detail. Verify unconditional cash terms, actual stock, title, recall and grant route. Dealer advertises CPO; manufacturer certification documents pending.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer VIN detail lists heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact Hyundai dealer listing labels certified pre-owned; manufacturer certificate/tier unverified."
+      },
+      "id": "KM8KR4AE1PU209178"
     }
   ],
   "audit": [
@@ -14297,7 +15330,10 @@
     {
       "name": "California Auto Finance Group Fontana",
       "href": "https://www.californiaautofinancegroup.com/searchused.aspx",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 12,
+      "evidence": "Recent dealer inventory index https://www.californiaautofinancegroup.com/inventory/ (indexed three days ago) advertises 42 cars, with twelve sampled stock cards; original direct full inventory unavailable. Older official contact/specials list exact roster service/parts 909-359-6418 and 14674 Foothill Blvd, Fontana; current sales phone differs. Four EVs advertised; exact live price/stock not reconciled. Partial, not full."
     },
     {
       "name": "Tim Moran Chevrolet Hemet",
@@ -15497,11 +16533,11 @@
     "total": 570,
     "logged": 570,
     "full": 161,
-    "partial": 346,
+    "partial": 347,
     "service": 2,
-    "unresolved": 56,
+    "unresolved": 55,
     "duplicates": 5,
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   "methodUrl": "https://drivingcleanca.org/vehicles/dealership-network/",
   "sources": {
