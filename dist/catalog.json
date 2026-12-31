@@ -1970,11 +1970,11 @@
       "id": "JTMABABA2PA023164",
       "name": "2023 Solterra Premium AWD · Hansel Subaru (SU42662)",
       "vin": "JTMABABA2PA023164",
-      "href": "https://www.hanselsubaru.com/viewdetails/cpo/jtmababa2pa023164/2023-subaru-solterra-sport-utility",
+      "href": "https://www.gohansel.com/viewdetails/cpo/jtmababa2pa023164/2023-subaru-solterra-sport-utility?aid=61996&type=finance",
       "drive": "AWD",
       "route": "direct",
       "modelYear": 2023,
-      "price": 20899,
+      "price": 19910,
       "miles": 37160,
       "recall": "none-shown",
       "recallProof": "Dec. 28 NHTSA official exact VIN: zero unrepaired safety recalls; OEM non-safety campaigns unverified. https://www.nhtsa.gov/recalls",
@@ -1982,23 +1982,34 @@
       "powertrain": "EV",
       "dealer": "Hansel Subaru (SU42662)",
       "tow": 0,
-      "note": " Dec. 28 NHTSA official exact VIN: zero unrepaired safety recalls; OEM non-safety campaigns unverified.",
+      "note": "Dec. 30 group VIN detail identifies Hansel Subaru SU42662, 37,160 mi; $19,788 + $85 doc/$37 electronic, advertised CPO and heated seats. Confirm actual stock, purchase terms, title and EV certification. Dec. 28 exact NHTSA no unrepaired safety recalls; OEM campaigns unverified.",
       "availabilityAudit": {
         "checked": "2026-12-30",
-        "state": "inaccessible",
-        "crawl": "not available",
-        "evidence": "Original detail could not be read; seller-domain VIN search returned results but does not establish current stock or sale."
+        "state": "indexed",
+        "evidence": "Exact current dealer group VIN detail and price read; physical stock unconfirmed."
+      },
+      "vehiclePrice": 19788,
+      "checkedAt": "2026-12-30",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail specifications list heated front seating."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer group detail identifies CPO; verify manufacturer EV certification."
       }
     },
     {
       "id": "JTMABABA2PA030860",
       "name": "2023 Solterra Touring AWD · Hansel Subaru (SU42732)",
       "vin": "JTMABABA2PA030860",
-      "href": "https://www.hanselsubaru.com/viewdetails/used/jtmababa2pa030860/2023-subaru-solterra-sport-utility",
+      "href": "https://www.gohansel.com/viewdetails/cpo/jtmababa2pa030860/2023-subaru-solterra-sport-utility?aid=61996&type=finance",
       "drive": "AWD",
       "route": "direct",
       "modelYear": 2023,
-      "price": 21110,
+      "price": 21010,
       "miles": 48456,
       "recall": "none-shown",
       "recallProof": "Dec. 28 NHTSA official exact VIN: zero unrepaired safety recalls; OEM non-safety campaigns unverified. https://www.nhtsa.gov/recalls",
@@ -2006,12 +2017,23 @@
       "powertrain": "EV",
       "dealer": "Hansel Subaru (SU42732)",
       "tow": 0,
-      "note": " Dec. 28 NHTSA official exact VIN: zero unrepaired safety recalls; OEM non-safety campaigns unverified.",
+      "note": "Dec. 30 group VIN detail identifies Hansel Subaru SU42732, 48,456 mi; $20,888 + $85 doc/$37 electronic; advertised CPO and heated/ventilated seats. Confirm stock, title, sale terms and manufacturer certification. Dec. 28 exact NHTSA no unrepaired safety recalls; OEM campaigns unverified.",
       "availabilityAudit": {
         "checked": "2026-12-30",
         "state": "indexed",
-        "crawl": "today",
-        "evidence": "Dealer listing returned an indexed page; physical stock and sale status were not confirmed."
+        "evidence": "Exact current dealer group VIN detail and price read; physical stock unconfirmed."
+      },
+      "vehiclePrice": 20888,
+      "checkedAt": "2026-12-30",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail specifications list heated front seating."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer group detail identifies CPO; verify manufacturer EV certification."
       }
     },
     {
@@ -5089,7 +5111,7 @@
       "id": "JN1DF0BB1PM706463",
       "name": "2023 Nissan Ariya Evolve+ e-4ORCE AWD · Auburn Honda",
       "vin": "JN1DF0BB1PM706463",
-      "price": 24833,
+      "price": 23670,
       "miles": 28506,
       "drive": "AWD",
       "href": "https://www.auburnhonda.com/inventory/used-2023-nissan-ariya-evolve-e-4orce-awd-4d-sport-utility-jn1df0bb1pm706463/",
@@ -5100,7 +5122,7 @@
       "modelYear": 2023,
       "recall": "none-shown",
       "stage": "watch",
-      "note": "Dealer advertises 27,493 mi; dealer-linked history reports 28,506 mi on Dec. 2. Confirm the current odometer. Unlisted franchise may apply for DCAP approval before sale; it is not approved. Broker fallback unquoted; stock, cash contract and title unverified.",
+      "note": "Dec. 30 dealer total $23,670 (valid only December 30 Pacific; recheck price). Dealer advertises 27,493 mi; dealer-linked history 28,506 mi on Dec. 2 retained pending current odometer. Auburn Honda not on direct roster; provisional broker or separate enrollment. Stock, cash contract and title unverified. Earlier Dec. 14 exact Nissan VIN no open campaigns, recheck before sale.",
       "dealerEnrollmentPossible": true,
       "recallProof": "Nissan USA’s exact VIN lookup showed no open recalls or campaigns on Dec. 14, 2026. Check To Protect separately showed zero. This does not verify stock, title or the sale.",
       "availabilityAudit": {
@@ -5108,7 +5130,9 @@
         "state": "indexed",
         "crawl": "today",
         "evidence": "Dealer listing returned an indexed page; physical stock and sale status were not confirmed."
-      }
+      },
+      "vehiclePrice": 23548,
+      "checkedAt": "2026-12-30"
     },
     {
       "id": "KNDCC3LG8N5146655",
@@ -5303,7 +5327,7 @@
     {
       "id": "JN1DF0BB1PM704809",
       "name": "2023 Nissan Ariya Engage+ e-4ORCE AWD · Nissan of Elk Grove",
-      "price": 20010,
+      "price": 19022,
       "miles": 75012,
       "drive": "AWD",
       "href": "https://nissanofelkgrove.com/inventory/Used-2023-Nissan-ARIYA-ENGAGE_-JN1DF0BB1PM704809",
@@ -5314,13 +5338,25 @@
       "recall": "unverified",
       "stage": "watch",
       "mileageExcluded": true,
-      "note": "Seller's exact listing reports 75,012 miles, 12 over DCAP’s mileage limit. Tracked for reference; not a DCAP shopping lead.",
+      "note": "Exact Dec. 30 seller price $18,900 + $85 doc/$37 electronic. 75,012 miles, 12 over DCAP maximum; tracked, excluded from DCAP shopping leads unless authoritative correction. Nissan EV Certified and heated seats advertised. Stock/title/current terms and exact recall unverified.",
       "vin": "JN1DF0BB1PM704809",
       "availabilityAudit": {
         "checked": "2026-12-30",
         "state": "indexed",
         "crawl": "today",
         "evidence": "Dealer listing returned an indexed page; physical stock and sale status were not confirmed."
+      },
+      "vehiclePrice": 18900,
+      "checkedAt": "2026-12-30",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer index and detail list heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller exact VIN detail describes factory Nissan EV Certified."
       }
     },
     {
@@ -8802,15 +8838,15 @@
       "vin": "JN1DF0CD9PM705531",
       "name": "2023 Nissan Ariya Platinum+ e-4ORCE AWD · Elk Grove dealer group",
       "dealer": "Mazda of Elk Grove / Nissan of Elk Grove group",
-      "price": 23752,
-      "vehiclePrice": 23630,
+      "price": 24631,
+      "vehiclePrice": 24509,
       "miles": 43629,
       "drive": "AWD",
       "route": "direct",
       "href": "https://nissanofelkgrove.com/inventory/Used-2023-Nissan-ARIYA-PLATINUM__e-4ORCE_AWD_w_20_Wheels-JN1DF0CD9PM705531",
       "modelYear": 2023,
       "kind": "EV",
-      "note": "Stock 29610; group index identifies Mazda of Elk Grove while detail is on Nissan branch site. Both are roster entries, confirm actual contracting branch. $23,630 + $85 doc + $37 electronic; sister Mazda price differs. Detail says vehicle in process. Heated and cooled seats advertised; not confirmed ready for purchase.",
+      "note": "Stock 29610, updated Dec. 30 exact group index price $24,509 + $85 doc/$37 electronic. Group Nissan-hosted ad names Mazda in detailed row; both franchised branches on roster, confirm actual contract seller. Prior detail indicated in process; current exact detail inaccessible, not confirmed ready. 20-inch wheel version original EPA 257 mi. Heated/cooled seats advertised; stock, title, terms and recall pending.",
       "id": "JN1DF0CD9PM705531",
       "availabilityAudit": {
         "checked": "2026-12-30",
@@ -11890,6 +11926,933 @@
         "evidence": "Exact seller detail lists heated front seats."
       },
       "id": "1V2WNPE89PC038059"
+    },
+    {
+      "vin": "JN1DF0CDXRM730361",
+      "id": "JN1DF0CDXRM730361",
+      "name": "2024 Nissan Ariya Platinum+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 28687,
+      "miles": 23439,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://folsomlakenissan.com/inventory/Used-2024-Nissan-Ariya-Platinum__e-4ORCE-JN1DF0CDXRM730361",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LRM730361, $28,565 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 28565,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2024 US specification lists heated front seats as standard on seller-advertised Platinum+ e-4ORCE AWD trim (https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0CD5RM732793",
+      "id": "JN1DF0CD5RM732793",
+      "name": "2024 Nissan Ariya Platinum+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 28507,
+      "miles": 26015,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://folsomlakenissan.com/inventory/Used-2024-Nissan-Ariya-Platinum__e-4ORCE-JN1DF0CD5RM732793",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock ARM732793, $28,385 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 28385,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2024 US specification lists heated front seats as standard on seller-advertised Platinum+ e-4ORCE AWD trim (https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB4RM740092",
+      "id": "JN1DF0BB4RM740092",
+      "name": "2024 Nissan Ariya Evolve+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 24987,
+      "miles": 23932,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://folsomlakenissan.com/inventory/Used-2024-Nissan-Ariya-EVOLVE_-JN1DF0BB4RM740092",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock ARM740092, $24,865 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 24865,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2024 US specification lists heated front seats as standard on seller-advertised Evolve+ AWD trim (https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0CD1PM700632",
+      "id": "JN1DF0CD1PM700632",
+      "name": "2023 Nissan Ariya Platinum+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 24627,
+      "miles": 41611,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://folsomlakenissan.com/inventory/Used-2023-Nissan-Ariya-Platinum__e-4ORCE-JN1DF0CD1PM700632",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LPM700632, $24,505 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 24505,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2023 US specification lists heated front seats as standard on seller-advertised Platinum+ e-4ORCE AWD trim (https://usa.nissannews.com/en-US/releases/2023-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB1PM705961",
+      "id": "JN1DF0BB1PM705961",
+      "name": "2023 Nissan Ariya Evolve+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 24577,
+      "miles": 17694,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://folsomlakenissan.com/inventory/Used-2023-Nissan-Ariya-EVOLVE_-JN1DF0BB1PM705961",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LPM705961, $24,455 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 24455,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2023 US specification lists heated front seats as standard on seller-advertised Evolve+ AWD trim (https://usa.nissannews.com/en-US/releases/2023-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB8RM738247",
+      "id": "JN1DF0BB8RM738247",
+      "name": "2024 Nissan Ariya Evolve+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 24527,
+      "miles": 24078,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://folsomlakenissan.com/inventory/Used-2024-Nissan-Ariya-EVOLVE_-JN1DF0BB8RM738247",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LRM738247, $24,405 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 24405,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2024 US specification lists heated front seats as standard on seller-advertised Evolve+ AWD trim (https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB9PM709160",
+      "id": "JN1DF0BB9PM709160",
+      "name": "2023 Nissan Ariya Evolve+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 24497,
+      "miles": 14018,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://folsomlakenissan.com/inventory/Used-2023-Nissan-Ariya-EVOLVE_-JN1DF0BB9PM709160",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LPM709160, $24,375 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 24375,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2023 US specification lists heated front seats as standard on seller-advertised Evolve+ AWD trim (https://usa.nissannews.com/en-US/releases/2023-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1BF0BA0RM435803",
+      "id": "JN1BF0BA0RM435803",
+      "name": "2024 Nissan Ariya Evolve+ · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 24077,
+      "miles": 22779,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://folsomlakenissan.com/inventory/Used-2024-Nissan-Ariya-EVOLVE_-JN1BF0BA0RM435803",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock ARM435803, $23,955 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4x2 (no decode error); Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 23955,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2024 US specification lists heated front seats as standard on seller-advertised Evolve+ FWD trim (https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB2RM736932",
+      "id": "JN1DF0BB2RM736932",
+      "name": "2024 Nissan Ariya Engage+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 23757,
+      "miles": 14325,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://folsomlakenissan.com/inventory/Used-2024-Nissan-Ariya-ENGAGE_-JN1DF0BB2RM736932",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LRM736932, $23,635 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 23635,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2024 US specification lists heated front seats as standard on seller-advertised Engage+ AWD trim (https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB2PM707055",
+      "id": "JN1DF0BB2PM707055",
+      "name": "2023 Nissan Ariya Evolve+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 23717,
+      "miles": 24502,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://folsomlakenissan.com/inventory/Used-2023-Nissan-Ariya-EVOLVE_-JN1DF0BB2PM707055",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LPM707055, $23,595 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 23595,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2023 US specification lists heated front seats as standard on seller-advertised Evolve+ AWD trim (https://usa.nissannews.com/en-US/releases/2023-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB4RM732056",
+      "id": "JN1DF0BB4RM732056",
+      "name": "2024 Nissan Ariya Engage+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 23587,
+      "miles": 13981,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://folsomlakenissan.com/inventory/Used-2024-Nissan-Ariya-ENGAGE_-JN1DF0BB4RM732056",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LRM732056, $23,465 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 23465,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2024 US specification lists heated front seats as standard on seller-advertised Engage+ AWD trim (https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB5RM736097",
+      "id": "JN1DF0BB5RM736097",
+      "name": "2024 Nissan Ariya Engage+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 23547,
+      "miles": 18024,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://folsomlakenissan.com/inventory/Used-2024-Nissan-Ariya-ENGAGE_-JN1DF0BB5RM736097",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LRM736097, $23,425 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 23425,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2024 US specification lists heated front seats as standard on seller-advertised Engage+ AWD trim (https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB8PM705326",
+      "id": "JN1DF0BB8PM705326",
+      "name": "2023 Nissan Ariya Evolve+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 23157,
+      "miles": 30063,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://folsomlakenissan.com/inventory/Used-2023-Nissan-Ariya-EVOLVE_-JN1DF0BB8PM705326",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock APM705326, $23,035 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 23035,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2023 US specification lists heated front seats as standard on seller-advertised Evolve+ AWD trim (https://usa.nissannews.com/en-US/releases/2023-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1DF0BB9PM707683",
+      "id": "JN1DF0BB9PM707683",
+      "name": "2023 Nissan Ariya Engage+ e-4ORCE · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 22327,
+      "miles": 23753,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://folsomlakenissan.com/inventory/Used-2023-Nissan-Ariya-ENGAGE_-JN1DF0BB9PM707683",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LPM707683, $22,205 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4WD (no decode error); dealer erroneously describes FWD; verify physical AWD and trim against factory record. Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 22205,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2023 US specification lists heated front seats as standard on seller-advertised Engage+ AWD trim (https://usa.nissannews.com/en-US/releases/2023-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1BF0BA6PM411065",
+      "id": "JN1BF0BA6PM411065",
+      "name": "2023 Nissan Ariya Evolve+ · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 20237,
+      "miles": 63922,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://folsomlakenissan.com/inventory/Used-2023-Nissan-Ariya-EVOLVE_-JN1BF0BA6PM411065",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock LPM411065, $20,115 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4x2 (no decode error); Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Seller index advertises CPO; actual Nissan EV certification unverified. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 20115,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2023 US specification lists heated front seats as standard on seller-advertised Evolve+ FWD trim (https://usa.nissannews.com/en-US/releases/2023-nissan-ariya-press-kit); confirm equipment/operation."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Seller model-filtered inventory explicitly labels exact stock certified pre-owned; verify Nissan EV certification paperwork."
+      }
+    },
+    {
+      "vin": "JN1AF0BA9PM407393",
+      "id": "JN1AF0BA9PM407393",
+      "name": "2023 Nissan Ariya Engage · Folsom Lake Nissan",
+      "dealer": "Folsom Lake Nissan",
+      "price": 16517,
+      "miles": 60548,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://folsomlakenissan.com/inventory/Used-2023-Nissan-Ariya-Engage-JN1AF0BA9PM407393",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock TPM407393, $16,395 plus $85 document/$37 electronic filing fees. Exact listing at 12610 Auto Mall Cir. Official NHTSA vPIC VIN decode returned 4x2 (no decode error); Not on Nov. 24 DCAP roster; provisional broker or separate enrollment, not confirmed. Exact recall, title, physical stock and written cash terms pending.",
+      "vehiclePrice": 16395,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Nissan 2023 US specification lists heated front seats as standard on seller-advertised Engage FWD trim (https://usa.nissannews.com/en-US/releases/2023-nissan-ariya-press-kit); confirm equipment/operation."
+      }
+    },
+    {
+      "vin": "1FTVW1EL7NWG10074",
+      "id": "1FTVW1EL7NWG10074",
+      "name": "2022 Ford F-150 Lightning Lariat · Jim Burke Ford Downtown, Bakersfield",
+      "dealer": "Jim Burke Ford Downtown, Bakersfield",
+      "price": 42685,
+      "miles": 41036,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2022,
+      "href": "https://www.jimburkeford.com/vehicle/1FTVW1EL7NWG10074/Used--2022--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock T29982, $42,505 + $85 doc + $37 electronic + $58 emissions charge (dealer listed). Exact Ford window sticker: 510A, standard-range battery, original label 230 mi, Max Trailer Tow and Tow Technology packages, heated/ventilated front seats. 9.6 kW standard on 2022 Lariat per order guide; exact bed outlet not stated on sticker, verify. Dealer branch and roster phone 661-328-3600 match; recalls/title/current stock/terms pending.",
+      "vehiclePrice": 42505,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact Ford factory sticker and seller list heated/ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail identifies certified used; actual Ford EV certification terms unverified."
+      },
+      "towEquipment": "Exact Ford sticker confirms Max Trailer Tow and Tow Technology packages; standard-range 510A, verify actual rating and bed outlet. https://www.windowsticker.forddirect.com/windowsticker.pdf?cguid=%5Bt3website_cguid%5D&vin=1FTVW1EL7NWG10074"
+    },
+    {
+      "vin": "1FTVW1EL4PWG37865",
+      "id": "1FTVW1EL4PWG37865",
+      "name": "2023 Ford F-150 Lightning XLT · Jim Burke Ford Downtown, Bakersfield",
+      "dealer": "Jim Burke Ford Downtown, Bakersfield",
+      "price": 44050,
+      "miles": 29532,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "href": "https://www.jimburkeford.com/vehicle/1FTVW1EL4PWG37865/Used--2023--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock P22107, $44,570 - $700 discount + $85 doc/$37 electronic/$58 emissions charge. Exact factory sticker confirms 312A, standard-range and 240-mile original rating, 9.6 kW Pro Power Onboard; seller advertises heated front seats. No Max Trailer Tow option shown. Roster exact phone/branch match; confirm stock, recall, title, actual price and outlet operation.",
+      "vehiclePrice": 43870,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller listing lists heated front seats and 312A high equipment."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller advertises Ford Blue Certified benefits; confirm EV-specific certification terms."
+      },
+      "towEquipment": "Factory sticker explicitly shows 9.6 kW Pro Power Onboard / 240 V system; confirm actual outlet operation. https://www.windowsticker.forddirect.com/windowsticker.pdf?cguid=%5Bt3website_cguid%5D&vin=1FTVW1EL4PWG37865"
+    },
+    {
+      "vin": "JTMABABA9PA035974",
+      "id": "JTMABABA9PA035974",
+      "name": "2023 Subaru Solterra Premium · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 19300,
+      "miles": 36891,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/jtmababa9pa035974/2023-subaru-solterra-sport-utility?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock PA035974PL; dealer's current used-EV inventory lists $19,119 plus $59 emissions charge, $85 doc and $37 electronic. Exact VIN detail accessible. Other filtered index shows $19,520, reverify written price. Lithia Subaru not on roster (different Lithia Ford branch is listed); provisional broker/enrollment. Recall, actual cash terms, title and physical stock unverified.",
+      "vehiclePrice": 19119,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail specifications list heated front seating; confirm operation."
+      }
+    },
+    {
+      "vin": "7SAYGDEE9NF457962",
+      "id": "7SAYGDEE9NF457962",
+      "name": "2022 Tesla Model Y Long Range · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 32379,
+      "miles": 39675,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2022,
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/7saygdee9nf457962/2022-tesla-model-y-sport-utility?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock NF457962P; dealer's current used-EV inventory lists $32,198 plus $59 emissions charge, $85 doc and $37 electronic. Exact VIN detail accessible. Lithia Subaru not on roster (different Lithia Ford branch is listed); provisional broker/enrollment. Recall, actual cash terms, title and physical stock unverified.",
+      "vehiclePrice": 32198,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail specifications list heated front seating; confirm operation."
+      }
+    },
+    {
+      "vin": "7SAYGDEE6RA243496",
+      "id": "7SAYGDEE6RA243496",
+      "name": "2024 Tesla Model Y Long Range · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 35981,
+      "miles": 46685,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/7saygdee6ra243496/2024-tesla-model-y-sport-utility?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock RA243496P; dealer's current used-EV inventory lists $35,800 plus $59 emissions charge, $85 doc and $37 electronic. Exact VIN detail accessible. Lithia Subaru not on roster (different Lithia Ford branch is listed); provisional broker/enrollment. Recall, actual cash terms, title and physical stock unverified.",
+      "vehiclePrice": 35800,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail specifications list heated front seating; confirm operation."
+      }
+    },
+    {
+      "vin": "1G1FZ6S0XN4109008",
+      "id": "1G1FZ6S0XN4109008",
+      "name": "2022 Chevrolet Bolt EUV Premier · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 19530,
+      "miles": 22016,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2022,
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/1g1fz6s0xn4109008/2022-chevrolet-bolt-euv-sport-utility?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock N4109008T; dealer's current used-EV inventory lists $19,349 plus $59 emissions charge, $85 doc and $37 electronic. Exact VIN detail accessible. Lithia Subaru not on roster (different Lithia Ford branch is listed); provisional broker/enrollment. Recall, actual cash terms, title and physical stock unverified.",
+      "vehiclePrice": 19349
+    },
+    {
+      "vin": "KM8KR4DE8RU323497",
+      "id": "KM8KR4DE8RU323497",
+      "name": "2024 Hyundai IONIQ 5 Limited · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 31110,
+      "miles": 10205,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/km8kr4de8ru323497/2024-hyundai-ioniq-5-sport-utility?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock RU323497PL; dealer's current used-EV inventory lists $30,929 plus $59 emissions charge, $85 doc and $37 electronic. Exact VIN detail accessible. Lithia Subaru not on roster (different Lithia Ford branch is listed); provisional broker/enrollment. Recall, actual cash terms, title and physical stock unverified.",
+      "vehiclePrice": 30929,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail specifications list heated front seating; confirm operation."
+      }
+    },
+    {
+      "vin": "5YJ3E1EA6SF033403",
+      "id": "5YJ3E1EA6SF033403",
+      "name": "2025 Tesla Model 3 Long Range · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 39876,
+      "miles": 20666,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2025,
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/5yj3e1ea6sf033403/2025-tesla-model-3-4dr-car?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock SF033403PL; dealer's current used-EV inventory lists $39,695 plus $59 emissions charge, $85 doc and $37 electronic. Exact VIN detail accessible. Lithia Subaru not on roster (different Lithia Ford branch is listed); provisional broker/enrollment. Recall, actual cash terms, title and physical stock unverified.",
+      "vehiclePrice": 39695,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail specifications list heated front seating; confirm operation."
+      }
+    },
+    {
+      "vin": "5YJ3E1EA6SF056955",
+      "id": "5YJ3E1EA6SF056955",
+      "name": "2025 Tesla Model 3 Long Range · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 40530,
+      "miles": 15175,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2025,
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/5yj3e1ea6sf056955/2025-tesla-model-3-4dr-car?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock SF056955PR; dealer's current used-EV inventory lists $40,349 plus $59 emissions charge, $85 doc and $37 electronic. Exact VIN detail accessible. Lithia Subaru not on roster (different Lithia Ford branch is listed); provisional broker/enrollment. Recall, actual cash terms, title and physical stock unverified.",
+      "vehiclePrice": 40349,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail specifications list heated front seating; confirm operation."
+      }
+    },
+    {
+      "vin": "JTMABABA1PA032373",
+      "id": "JTMABABA1PA032373",
+      "name": "2023 Subaru Solterra Touring · Hansel Subaru Santa Rosa",
+      "dealer": "Hansel Subaru Santa Rosa",
+      "price": 24110,
+      "miles": 15286,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.gohansel.com/viewdetails/used/jtmababa1pa032373/2023-subaru-solterra-sport-utility?aid=61996&type=finance",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock SU42770, group inventory and exact detail identify Hansel Subaru, Santa Rosa. $23,988 + $85 doc + $37 electronic. Dealer detail lists heated/ventilated front seats; no OEM CPO claim found. Roster branch name/city matches; confirm contracting location, VIN recalls, cash terms, title and actual stock.",
+      "vehiclePrice": 23988,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact group dealer detail lists heated and ventilated front bucket seats."
+      }
+    },
+    {
+      "vin": "JN1DF0BBXPM704615",
+      "id": "JN1DF0BBXPM704615",
+      "name": "2023 Nissan Ariya Engage+ e-4ORCE · Dublin dealer group (Buick GMC / Nissan)",
+      "dealer": "Dublin dealer group (Buick GMC / Nissan)",
+      "price": 21396,
+      "miles": 35777,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.dublinbuickgmc.com/used-Dublin-2023-Nissan-Ariya-ENGAGE%2B%2Be%2B4ORCE%2BCertified-JN1DF0BBXPM704615",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Stock NPM704615P. Buick GMC site offers $21,224 + $85 doc/$37 electronic/$50 emissions. The listing's comments say Dublin Nissan/Infiniti (not on roster); Buick GMC roster name/phone match but actual seller contract ambiguous. Direct route only if rostered contracting branch confirmed, otherwise provisional broker. Special offer and mileage discrepancy (35,773 in description vs 35,777 header) require current written confirmation. Nissan certification advertised with mixed inspection wording; confirm EV plan. Exact recall, title and stock unverified.",
+      "vehiclePrice": 21224,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Dealer exact VIN listing explicitly lists heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Dealer describes Nissan Certified; EV program and contracting Nissan franchise not independently confirmed."
+      }
+    },
+    {
+      "vin": "JN1DF0CD3RM735613",
+      "id": "JN1DF0CD3RM735613",
+      "name": "2024 Nissan Ariya Platinum+ e-4ORCE · Ever San Francisco",
+      "dealer": "Ever San Francisco",
+      "price": 30999,
+      "miles": 19764,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.evercars.com/cars/JN1DF0CD3RM735613",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact public seller detail advertises VIN and price; actual stock and sale not verified."
+      },
+      "note": "Exact seller advertises $30,999 vehicle price, 19,764 mi, SF pickup, dealer inspection and limited warranty. Ever Certified is a seller inspection, not Nissan OEM CPO. Buyer fees/taxes separately estimated and must be confirmed. No direct roster match, provisional broker; exact recall, title and actual stock not cleared.",
+      "vehiclePrice": 30999,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact seller detail lists heated/ventilated front seats."
+      }
     }
   ],
   "audit": [
