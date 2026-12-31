@@ -12853,6 +12853,181 @@
         "checked": "2026-12-30",
         "evidence": "Exact seller detail lists heated/ventilated front seats."
       }
+    },
+    {
+      "vin": "JTMAAAAA1PA026254",
+      "name": "2023 Toyota bZ4X XLE · Longo Toyota El Monte",
+      "dealer": "Longo Toyota El Monte",
+      "price": 20860,
+      "vehiclePrice": 20688,
+      "miles": 40429,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.longotoyota.com/used-El%2BMonte-2023-Toyota-bZ4X-XLE-JTMAAAAA1PA026254",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertised this VIN, stock number, price and odometer; physical stock and sale not confirmed."
+      },
+      "note": "Stock 1PX3721. Exact Longo Toyota El Monte listing: $20,688 vehicle price plus $85 doc, $37 electronic and $50 emissions fee displayed by seller; ask for written itemization because battery EVs are smog exempt. Dealer advertises Toyota Certified and heated seats. Official roster matches Longo Toyota/El Monte; roster and advertised sales phone differ, so confirm contracting dealer participation. Exact recall, title, stock, certification paperwork and actual cash terms unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail lists heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertises Toyota Certified; confirm OEM certification documents and MyFirstEV seller eligibility."
+      },
+      "id": "JTMAAAAA1PA026254"
+    },
+    {
+      "vin": "JTMAAAAA2PA027722",
+      "name": "2023 Toyota bZ4X XLE · Longo Toyota El Monte",
+      "dealer": "Longo Toyota El Monte",
+      "price": 21060,
+      "vehiclePrice": 20888,
+      "miles": 36076,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.longotoyota.com/used-El%2BMonte-2023-Toyota-bZ4X-XLE-JTMAAAAA2PA027722",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertised this VIN, stock number, price and odometer; physical stock and sale not confirmed."
+      },
+      "note": "Stock 1A06483. Exact Longo Toyota El Monte listing: $20,888 vehicle price plus $85 doc, $37 electronic and $50 emissions fee displayed by seller; ask for written itemization because battery EVs are smog exempt. Dealer advertises Toyota Certified and heated seats. Official roster matches Longo Toyota/El Monte; roster and advertised sales phone differ, so confirm contracting dealer participation. Exact recall, title, stock, certification paperwork and actual cash terms unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail lists heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertises Toyota Certified; confirm OEM certification documents and MyFirstEV seller eligibility."
+      },
+      "id": "JTMAAAAA2PA027722"
+    },
+    {
+      "vin": "JTMAAAAA4PA025857",
+      "name": "2023 Toyota bZ4X XLE · Longo Toyota El Monte",
+      "dealer": "Longo Toyota El Monte",
+      "price": 22460,
+      "vehiclePrice": 22288,
+      "miles": 19506,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.longotoyota.com/used-El%2BMonte-2023-Toyota-bZ4X-XLE-JTMAAAAA4PA025857",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertised this VIN, stock number, price and odometer; physical stock and sale not confirmed."
+      },
+      "note": "Stock 1A06484. Exact Longo Toyota El Monte listing: $22,288 vehicle price plus $85 doc, $37 electronic and $50 emissions fee displayed by seller; ask for written itemization because battery EVs are smog exempt. Dealer advertises Toyota Certified and heated seats. Official roster matches Longo Toyota/El Monte; roster and advertised sales phone differ, so confirm contracting dealer participation. Exact recall, title, stock, certification paperwork and actual cash terms unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail lists heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertises Toyota Certified; confirm OEM certification documents and MyFirstEV seller eligibility."
+      },
+      "id": "JTMAAAAA4PA025857"
+    },
+    {
+      "vin": "JTMAAAAA7PA019695",
+      "name": "2023 Toyota bZ4X Limited · Longo Toyota El Monte",
+      "dealer": "Longo Toyota El Monte",
+      "price": 21660,
+      "vehiclePrice": 21488,
+      "miles": 49151,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.longotoyota.com/used-El%2BMonte-2023-Toyota-bZ4X-Limited-JTMAAAAA7PA019695",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertised this VIN, stock number, price and odometer; physical stock and sale not confirmed."
+      },
+      "note": "Stock 1A06478. Exact Longo Toyota El Monte listing: $21,488 vehicle price plus $85 doc, $37 electronic and $50 emissions fee displayed by seller; ask for written itemization because battery EVs are smog exempt. Dealer advertises Toyota Certified and heated seats. Official roster matches Longo Toyota/El Monte; roster and advertised sales phone differ, so confirm contracting dealer participation. Exact recall, title, stock, certification paperwork and actual cash terms unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail lists heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertises Toyota Certified; confirm OEM certification documents and MyFirstEV seller eligibility."
+      },
+      "id": "JTMAAAAA7PA019695"
+    },
+    {
+      "vin": "JTMAAAAA3PA025882",
+      "name": "2023 Toyota bZ4X XLE · Longo Toyota El Monte",
+      "dealer": "Longo Toyota El Monte",
+      "price": 21960,
+      "vehiclePrice": 21788,
+      "miles": 22724,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.longotoyota.com/used-El%2BMonte-2023-Toyota-bZ4X-XLE-JTMAAAAA3PA025882",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-30",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertised this VIN, stock number, price and odometer; physical stock and sale not confirmed."
+      },
+      "note": "Stock 1PS7685. Exact Longo Toyota El Monte listing: $21,788 vehicle price plus $85 doc, $37 electronic and $50 emissions fee displayed by seller; ask for written itemization because battery EVs are smog exempt. Dealer advertises Toyota Certified and heated seats. Official roster matches Longo Toyota/El Monte; roster and advertised sales phone differ, so confirm contracting dealer participation. Exact recall, title, stock, certification paperwork and actual cash terms unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail lists heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-30",
+        "evidence": "Exact dealer detail advertises Toyota Certified; confirm OEM certification documents and MyFirstEV seller eligibility."
+      },
+      "id": "JTMAAAAA3PA025882"
     }
   ],
   "audit": [
@@ -13409,7 +13584,10 @@
     {
       "name": "Longo Toyota, El Monte",
       "href": "https://www.longotoyota.com/searchused.aspx",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-30",
+      "count": 5,
+      "evidence": "Five exact live dealer VIN detail listings examined at Longo Toyota El Monte (five 2023 bZ4X EVs). Main used-inventory shell remains incomplete, and roster versus public sales phone differs. Exact branch-contract verification still required; no complete count claimed."
     },
     {
       "name": "Norm Reeves Hyundai Superstore, Cerritos",
@@ -14231,7 +14409,10 @@
     {
       "name": "Elite Motors Hayward",
       "href": "https://www.goelitemotors.com/inventory/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-30",
+      "count": 12,
+      "evidence": "Official contact matches roster 415-999-8265 and 21227 Mission Blvd. CARFAX Hybrid Auto Sales DBA Elite Motors advertises 32, with 12 first-page cards; official full inventory inaccessible. Partial secondary sample, not a full review."
     },
     {
       "name": "SF Moto San Francisco",
@@ -14480,7 +14661,10 @@
     {
       "name": "Nextcar Motor Rosemead",
       "href": "https://nextcarmotor.com/all-inventory",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-30",
+      "count": 12,
+      "evidence": "Dealer homepage at https://nextcarmotor.com/ displays 12 featured individual vehicles at 7524 Garvey Ave and matching roster phone 626-621-2066. Official all-inventory shell does not reconcile counts; secondary marketplaces differ (52/53 versus 63). Partial sample only."
     },
     {
       "name": "Anstar Auto Monterey Park",
@@ -15128,7 +15312,10 @@
     {
       "name": "Dapper Auto Sales Whittier roster",
       "href": "https://www.dappercarsales.com/contact-us",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-30",
+      "count": 0,
+      "evidence": "Official pre-owned inventory https://www.dappercarsales.com/pre-owned-cars displays 81 advertised vehicles, with dynamic further stock; roster phone 323-452-3909 matches current La Habra address (formerly Whittier). Branch location and direct eligibility require confirmation; zero reconciled VINs counted, not full."
     },
     {
       "name": "Tesla Inc. all California",
@@ -15310,9 +15497,9 @@
     "total": 570,
     "logged": 570,
     "full": 161,
-    "partial": 342,
+    "partial": 346,
     "service": 2,
-    "unresolved": 60,
+    "unresolved": 56,
     "duplicates": 5,
     "date": "2026-12-30"
   },
