@@ -14200,6 +14200,66 @@
       },
       "note": "Stock 848751, $18,977 + $122, offer expires Dec. 31; National City branch advertised, not verified on roster. Physical branch, actual price, title and stock must be confirmed.",
       "id": "JN1CF0BB6PM704784"
+    },
+    {
+      "vin": "1V2VMPE84PC031938",
+      "name": "2023 Volkswagen ID.4 Pro S · Audi Van Nuys",
+      "dealer": "Audi Van Nuys",
+      "price": 18879,
+      "vehiclePrice": 18698,
+      "miles": 35314,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.audivannuys.com/en/inventory/vehicle/?isdealer=&market=usuc&vehicleId=1V2VMPE84PC031938",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact Audi Van Nuys VIN detail advertises available now, roster sales phone 747-209-0662 matches; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller VIN detail lists heated front seats."
+      },
+      "note": "Dealer final advertised price includes $59 emissions testing, $85 doc and $37 electronic filing; verify itemized EV smog-exempt cash purchase order. Title, exact recalls and dealer transaction confirmation pending.",
+      "id": "1V2VMPE84PC031938"
+    },
+    {
+      "vin": "1V2CMPE8XPC012950",
+      "name": "2023 Volkswagen ID.4 Pro · Audi Van Nuys",
+      "dealer": "Audi Van Nuys",
+      "price": 19779,
+      "vehiclePrice": 19598,
+      "miles": 22109,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.audivannuys.com/en/inventory/vehicle/?isdealer=&market=usuc&vehicleId=1V2CMPE8XPC012950",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact Audi Van Nuys VIN detail advertises available now, roster sales phone 747-209-0662 matches; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller VIN detail lists heated front seats."
+      },
+      "note": "Dealer final advertised price includes $59 emissions testing, $85 doc and $37 electronic filing; verify itemized EV smog-exempt cash purchase order. Title, exact recalls and dealer transaction confirmation pending.",
+      "id": "1V2CMPE8XPC012950"
     }
   ],
   "audit": [
@@ -15200,7 +15260,10 @@
     {
       "name": "EZM Automotive Redwood City",
       "href": "https://www.ezmauto.com/inventory/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 3,
+      "evidence": "Official site 650-245-0233 and Redwood City address match roster; iSeeCars last-week profile identifies 3 ads, CarEdge older shows 5. First-party inventory inaccessible; no complete count."
     },
     {
       "name": "Redwood City Nissan",
@@ -15245,7 +15308,10 @@
     {
       "name": "XSELL Auto Newark",
       "href": "https://www.xsellauto.com/inventory/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 2,
+      "evidence": "Official site 510-214-7003 and 8407 Central Ave match roster and marketplace service phone/address. Last-month CarGurus page advertised 34 and gave two sampled exact VINs; current full inventory not verified."
     },
     {
       "name": "Blue Eagle Motors Fremont",
@@ -15610,7 +15676,10 @@
     {
       "name": "EZ Auto Sales LLC Fremont",
       "href": "https://ezautosalesllc.mycarsonline.com/inventory/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 1,
+      "evidence": "Official contact 510-945-5555 at 4241 Peralta Blvd matches roster and marketplace location. CarGurus last-week advertises 63 vehicles; sampled exact VIN 3GCUYAEF9MG110446. Full and current first-party inventory unverified."
     },
     {
       "name": "Enterprise Car Sales Fremont",
@@ -16076,7 +16145,10 @@
     {
       "name": "Paradise Auto Sales San Jose",
       "href": "https://www.paradiseautosales.in/inventory/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 13,
+      "evidence": "Official contact 408-609-6620 and 3710 Stevens Creek match roster. Current CarGurus branch page has 13 distinct VINs; earlier index 14, first-party inventory Cloudflare 403. No full inventory credit; all 13 sampled fail age/mileage or powertrain screening."
     },
     {
       "name": "McBay Auto San Jose",
@@ -16672,9 +16744,9 @@
     "total": 570,
     "logged": 570,
     "full": 161,
-    "partial": 347,
+    "partial": 351,
     "service": 2,
-    "unresolved": 55,
+    "unresolved": 51,
     "duplicates": 5,
     "date": "2026-12-31"
   },
