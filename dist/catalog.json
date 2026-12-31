@@ -5553,7 +5553,7 @@
       "id": "1FTVW1ELXNWG04849",
       "vin": "1FTVW1ELXNWG04849",
       "name": "2022 Ford F-150 Lightning Pro · Ford of Long Beach",
-      "price": 37830,
+      "price": 37159,
       "miles": 12834,
       "drive": "4WD",
       "powertrain": "EV",
@@ -5563,16 +5563,23 @@
       "recall": "unverified",
       "stage": "watch",
       "modelYear": 2022,
-      "note": "ClearlyEV discovery. $38,002 with stated fees. Dealer explicitly bars broker sales; not Caruso Ford. Hold unless the exact branch obtains direct approval. Stock, title, recall and 240 V unverified.",
+      "note": "ClearlyEV discovery. $36,987 + disclosed $172 fees = $37,159; seller explicitly bars dealer/broker/exporter sales. Not Caruso Ford. No confirmed DCAP route; direct approval would need separate confirmation. Stock, title, recalls and 240 V bed outlet unverified.",
       "kind": "truck",
       "dealerEnrollmentPossible": true,
       "towEquipment": "Exact 9.6 kW Pro Power Onboard / 240 V bed outlet not verified.",
       "availabilityAudit": {
-        "checked": "2026-12-30",
         "state": "indexed",
-        "crawl": "today",
-        "evidence": "Dealer listing returned an indexed page; physical stock and sale status were not confirmed."
-      }
+        "checked": "2026-12-31",
+        "evidence": "Exact original seller detail lists VIN, 12,834 mi and $37,159 advertised total; physical stock unconfirmed."
+      },
+      "vehiclePrice": 36987,
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2026-12-31",
+        "source": "https://www.bpfordoflongbeach.com/used/Ford/2022-Ford-F-150-Lightning-187110faac1815683e0f53886c60362c.htm",
+        "evidence": "Exact seller listing states no sales to dealers, brokers or exporters."
+      },
+      "checkedAt": "2026-12-31"
     },
     {
       "id": "1FTVW1EL1PWG33157",
@@ -14394,6 +14401,622 @@
         "evidence": "Current Ford of Oakland used feed and exact page title advertise CPO; Kia manufacturer certification not established."
       },
       "id": "KNDCR3L1XS5145433"
+    },
+    {
+      "vin": "JN1CF0BB8PM707704",
+      "name": "2023 Nissan Ariya ENGAGE e-4ORCE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 17890,
+      "vehiclePrice": 17709,
+      "miles": 40752,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1cf0bb8pm707704/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM707704PLC; $17,709 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1CF0BB8PM707704"
+    },
+    {
+      "vin": "JN1AF0BAXRM435061",
+      "name": "2024 Nissan Ariya ENGAGE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 19100,
+      "vehiclePrice": 18919,
+      "miles": 31929,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1af0baxrm435061/2024-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock RM435061PLC; $18,919 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1AF0BAXRM435061"
+    },
+    {
+      "vin": "JN1CF0BB1PM704529",
+      "name": "2023 Nissan Ariya ENGAGE e-4ORCE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 19111,
+      "vehiclePrice": 18930,
+      "miles": 26089,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1cf0bb1pm704529/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM704529PLC; $18,930 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1CF0BB1PM704529"
+    },
+    {
+      "vin": "JN1BF0AA6PM411519",
+      "name": "2023 Nissan Ariya VENTURE+ · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 19477,
+      "vehiclePrice": 19296,
+      "miles": 37597,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1bf0aa6pm411519/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM411519PLC; $19,296 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "id": "JN1BF0AA6PM411519"
+    },
+    {
+      "vin": "JN1BF0AA2PM408715",
+      "name": "2023 Nissan Ariya VENTURE+ · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 20076,
+      "vehiclePrice": 19895,
+      "miles": 34975,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1bf0aa2pm408715/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM408715PLC; $19,895 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "id": "JN1BF0AA2PM408715"
+    },
+    {
+      "vin": "JN1AF0BA3RM436035",
+      "name": "2024 Nissan Ariya ENGAGE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 20478,
+      "vehiclePrice": 20297,
+      "miles": 17945,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1af0ba3rm436035/2024-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock RM436035PLC; $20,297 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1AF0BA3RM436035"
+    },
+    {
+      "vin": "JN1AF0BA1RM435112",
+      "name": "2024 Nissan Ariya ENGAGE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 20803,
+      "vehiclePrice": 20622,
+      "miles": 10077,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1af0ba1rm435112/2024-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock RM435112PLC; $20,622 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1AF0BA1RM435112"
+    },
+    {
+      "vin": "JN1BF0BA6RM432632",
+      "name": "2024 Nissan Ariya EVOLVE+ · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 22677,
+      "vehiclePrice": 22496,
+      "miles": 32950,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1bf0ba6rm432632/2024-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock RM432632PLC; $22,496 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1BF0BA6RM432632"
+    },
+    {
+      "vin": "JN1BF0BA4RM435819",
+      "name": "2024 Nissan Ariya EVOLVE+ · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 22826,
+      "vehiclePrice": 22645,
+      "miles": 40501,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1bf0ba4rm435819/2024-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock RM435819PLC; $22,645 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1BF0BA4RM435819"
+    },
+    {
+      "vin": "JN1DF0BBXPM709474",
+      "name": "2023 Nissan Ariya EVOLVE+ e-4ORCE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 23384,
+      "vehiclePrice": 23203,
+      "miles": 23161,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/cpo/jn1df0bbxpm709474/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM709474PLC; $23,203 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN on Nissan of Clovis certified pre-owned Ariya inventory and exact CPO detail; confirm manufacturer certification and VIN-specific warranty."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1DF0BBXPM709474"
+    },
+    {
+      "vin": "JN1AF0BA8PM400970",
+      "name": "2023 Nissan Ariya ENGAGE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 15680,
+      "vehiclePrice": 15499,
+      "miles": 71291,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/used/jn1af0ba8pm400970/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM400970PL; $15,499 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1AF0BA8PM400970"
+    },
+    {
+      "vin": "JN1BF0AA9PM408677",
+      "name": "2023 Nissan Ariya VENTURE+ · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 17685,
+      "vehiclePrice": 17504,
+      "miles": 54160,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/used/jn1bf0aa9pm408677/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM408677PL; $17,504 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "id": "JN1BF0AA9PM408677"
+    },
+    {
+      "vin": "JN1CF0BB9PM705251",
+      "name": "2023 Nissan Ariya ENGAGE e-4ORCE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 18737,
+      "vehiclePrice": 18556,
+      "miles": 27288,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/used/jn1cf0bb9pm705251/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM705251PL; $18,556 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1CF0BB9PM705251"
+    },
+    {
+      "vin": "JN1CF0BB9PM706058",
+      "name": "2023 Nissan Ariya ENGAGE e-4ORCE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 19179,
+      "vehiclePrice": 18998,
+      "miles": 52585,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofclovis.com/viewdetails/used/jn1cf0bb9pm706058/2023-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock PM706058PL; $18,998 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1CF0BB9PM706058"
+    },
+    {
+      "vin": "JN1AF0BAXRM435335",
+      "name": "2024 Nissan Ariya ENGAGE · Nissan of Clovis",
+      "dealer": "Nissan of Clovis",
+      "price": 19454,
+      "vehiclePrice": 19273,
+      "miles": 20848,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.nissanofclovis.com/viewdetails/used/jn1af0baxrm435335/2024-nissan-ariya-sport-utility?type=cash",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN advertised in original dealer's current model inventory; separate exact VIN detail accessible; physical stock unconfirmed."
+      },
+      "note": "Stock RM435335PL; $19,273 plus $59 emissions testing, $85 doc, $37 electronic fee. Ask about EV smog exemption and unconditional itemized cash price. Clovis branch not in Nov. 24 DCAP roster; broker and seller acceptance unconfirmed. Actual title, stock, recalls and eligibility pending.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN original listing advertises heated front seats."
+      },
+      "id": "JN1AF0BAXRM435335"
+    },
+    {
+      "vin": "JTMABABA2PA011435",
+      "name": "2023 Subaru Solterra Limited · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 21110,
+      "vehiclePrice": 20929,
+      "miles": 34283,
+      "drive": "AWD",
+      "modelYear": 2023,
+      "powertrain": "EV",
+      "kind": "EV",
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/jtmababa2pa011435/2023-subaru-solterra-sport-utility?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Original seller VIN detail and dated published price verified; physical stock and title not verified."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller's exact VIN detail lists heated front seats."
+      },
+      "note": "Stock PA011435T. Total from current used Solterra inventory $20,929 + $59 emissions testing + $85 doc + $37 electronic. Exact VIN detail lists heated front and rear seats. Distinct from roster-listed Ford branch. Broker, cash terms, title, stock and recalls unverified.",
+      "id": "JTMABABA2PA011435"
+    },
+    {
+      "vin": "JN1BF0BA6PM411373",
+      "name": "2023 Nissan Ariya Empower+ · Lithia Ford Lincoln of Fresno",
+      "dealer": "Lithia Ford of Fresno",
+      "price": 21181,
+      "vehiclePrice": 21000,
+      "miles": 33112,
+      "drive": "FWD",
+      "modelYear": 2023,
+      "powertrain": "EV",
+      "kind": "EV",
+      "href": "https://www.lithia.com/certified/Nissan/2023-Nissan-ARIYA-2e200592ac18119335225975aaff8487.htm",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Original seller VIN detail and dated published price verified; physical stock and title not verified."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller's exact VIN detail lists heated front seats."
+      },
+      "note": "Stock PM411373PCL, group dealer detail locates Lithia Ford Lincoln of Fresno, sales note 559-777-6952 exact roster phone. $21,000 + $181 fees; optional accessories listed separately, verify they are optional and EV smog fee. Ford Blue Certified advertised, not Nissan manufacturer CPO; title, recall, physical stock and cash terms unverified.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller advertises Ford Blue Advantage Blue Certified, not Nissan manufacturer certification; do not infer MyFirstEV eligibility."
+      },
+      "id": "JN1BF0BA6PM411373"
+    },
+    {
+      "vin": "1FTVW1EL0PWG62505",
+      "name": "2023 Ford F-150 Lightning XLT 311A · Future Ford Sacramento (transfer listing)",
+      "dealer": "Future Ford Sacramento",
+      "price": 43953,
+      "vehiclePrice": 43780,
+      "miles": 41988,
+      "drive": "4WD",
+      "modelYear": 2023,
+      "powertrain": "EV",
+      "kind": "truck",
+      "href": "https://www.futurefordclovis.com/vehicle/1FTVW1EL0PWG62505/Certified--2023--Ford--F--150_Lightning--Sacramento--CA/",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Original group listing explicitly available for transfer; physical location and actual selling branch unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller's exact VIN detail lists heated front seats."
+      },
+      "note": "Stock P19787; listing explicitly available for transfer, no physical stock at Clovis established, Sacramento in exact detail URL/title; confirm selling branch. Detail $43,780 + $85 doc + $38 electronic + $50 emissions; inventory total $43,952 differs by $1. Original exact VIN window sticker shows XLT 311A standard-range, heated cloth front seats, Class IV hitch, mobile 120/240V charge cord (not bed outlet), 240-mile EPA and no 9.6kW option shown. Ford Blue Certified advertised; no exact roster branch; possible broker acceptance only. Verify stock, title, recall, transfer terms and power outlets.",
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer listing advertises Ford Blue Certified, not EV Certified."
+      },
+      "towEquipment": "Original Ford VIN sticker lists Class IV hitch, 311A standard range; 9.6 kW Pro Power Onboard not listed as option, actual outlet not tested.",
+      "id": "1FTVW1EL0PWG62505"
+    },
+    {
+      "vin": "JTMABABA4PA036689",
+      "name": "2023 Subaru Solterra Limited · Lithia Subaru of Fresno",
+      "dealer": "Lithia Subaru of Fresno",
+      "price": 21176,
+      "vehiclePrice": 20995,
+      "miles": 30222,
+      "drive": "AWD",
+      "modelYear": 2023,
+      "powertrain": "EV",
+      "kind": "EV",
+      "href": "https://www.lithiasubarufresno.com/viewdetails/used/jtmababa4pa036689/2023-subaru-solterra-sport-utility?type=finance",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "evidence": "Original seller VIN detail and dated published price verified; physical stock and title not verified."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller's exact VIN detail lists heated front seats."
+      },
+      "note": "Stock PA036689PLC. Original model inventory $20,995 plus $59 emissions testing, $85 doc, $37 electronic. Exact VIN detail advertises heated front and rear seats. Branch not on roster; potential broker acceptance only. Verify EV smog fee, title, recall and physical stock.",
+      "id": "JTMABABA4PA036689"
     }
   ],
   "audit": [

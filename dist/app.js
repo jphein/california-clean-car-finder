@@ -41,7 +41,8 @@ const price=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maxim
 const number=new Intl.NumberFormat('en-US');
 const recallLabel=x=>({'none-shown':'No open recalls shown','open':'Open recall','reported-open':'Reported open recall','unverified':'Recall not verified'})[x.recall]||'Recall not verified';
 const stageLabel=x=>isSold(x)?'Sold · dealer reported':x.availability==='unavailable'?'Unavailable at seller':x.availability==='reserved'?'Reserved / pending':isOpen(x)?'Excluded until repaired':isLinkUncertain(x)?'Availability needs recheck':x.mileageExcluded?'Excluded: over DCAP mileage limit':x.stage==='above'?'Above DCAP program price limit':x.stage==='watch'?'Needs verification':'Shopping lead';
-if(typeof module!=='undefined')module.exports={matches,incentiveMatch,order,isOpen,isSold,isUnavailable,isLinkUncertain,recallLabel,stageLabel};
+const routeLabel=x=>x.brokerRefusal?.state==='seller-declines'?'No confirmed DCAP route · seller declines brokers':x.route==='direct'?'Matched to the DCAP roster':x.route==='broker'?'Possible broker route':x.dealerEnrollmentPossible?'No confirmed DCAP route · dealer enrollment possible, not approved':'No confirmed DCAP route';
+if(typeof module!=='undefined')module.exports={matches,incentiveMatch,order,isOpen,isSold,isUnavailable,isLinkUncertain,recallLabel,stageLabel,routeLabel};
 if(typeof document!=='undefined'){
  const E=id=>document.getElementById(id);
  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
@@ -64,7 +65,7 @@ if(typeof document!=='undefined'){
       cell.append(el('b',null,name),el('span',null,value||'Not verified'));
       specRow.append(cell);
    }
-   const sub=el('p',null,(x.miles==null?'Mileage not verified':number.format(x.miles)+' mi')+' · '+(x.dealerEnrollmentPossible?'Dealer enrollment possible · not approved':x.route==='broker'?'Possible broker route':'Matched to the DCAP roster'));
+   const sub=el('p',null,(x.miles==null?'Mileage not verified':number.format(x.miles)+' mi')+' · '+routeLabel(x));
    const ds=el('details');ds.append(el('summary',null,'Show checks'));
    const vin=el('p');vin.append('VIN: ',el('code',null,x.vin||'Not published'));ds.append(vin);
    if(x.heatedSeats)ds.append(el('p',null,'Heated seats: '+x.heatedSeats.evidence+' Checked '+x.heatedSeats.checked+'.'));

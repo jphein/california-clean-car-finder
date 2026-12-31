@@ -28,6 +28,7 @@ function validate(d, baseline){
   assert(typeof x.id==='string'&&x.id&&!ids.has(x.id),'unique saved-card ID required '+vin);ids.add(x.id);
   assert(typeof x.name==='string'&&x.name.trim()&&typeof x.dealer==='string'&&x.dealer.trim(),'missing seller/model '+vin);
   if(x.heatedSeats){assert(['advertised','not-equipped'].includes(x.heatedSeats.state)&&date(x.heatedSeats.checked)&&typeof x.heatedSeats.evidence==='string'&&x.heatedSeats.evidence.length>12,'dated heated-seat evidence required '+vin);}
+  if(x.brokerRefusal){const b=x.brokerRefusal;assert(b.state==='seller-declines'&&date(b.checked)&&/^https:\/\//.test(b.source)&&typeof b.evidence==='string'&&b.evidence.length>12,'dated broker-refusal evidence required '+vin);}
   if(x.certification){assert(x.certification.state==='advertised'&&date(x.certification.checked)&&typeof x.certification.evidence==='string'&&x.certification.evidence.length>12,'dated certification evidence required '+vin);}
   assert(typeof x.price==='number'&&Number.isFinite(x.price)&&x.price>=0,'missing price '+vin);
   assert(x.miles===null||x.miles===undefined||Number.isFinite(x.miles)&&x.miles>=0,'invalid mileage '+vin);
