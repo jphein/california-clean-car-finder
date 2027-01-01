@@ -18234,6 +18234,181 @@
         "evidence": "Exact listing marked certified vehicle, program level/coverage not verified."
       },
       "id": "1FT6W1EV2PWG52208"
+    },
+    {
+      "vin": "3FMTK3R73PMA41461",
+      "name": "2023 Ford Mustang Mach-E Premium · Sedano Ford",
+      "dealer": "Sedano Ford",
+      "price": 30409,
+      "miles": 31449,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.sedanoford.com/inventory/certified-used-2023-ford-mustang-mach-e-premium-rwd-4-door-suv-3fmtk3r73pma41461/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "P105985; today seller $30,409 plus $85 doc/$50 smog (ask about EV exemption)/$37 filing = $30,581. Older $30,900 superseded. Exact roster name and La Mesa address; current phone differs; confirm contracting branch. Physical stock, title and VIN recall not verified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN seller detail with recent price and mileage; dealer inventory not completely reconciled, physical stock and approval unverified.",
+        "source": "https://www.sedanoford.com/inventory/certified-used-2023-ford-mustang-mach-e-premium-rwd-4-door-suv-3fmtk3r73pma41461/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail identifies heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller labels certified pre-owned; manufacturer program level not independently confirmed."
+      },
+      "vehiclePrice": 30409,
+      "id": "3FMTK3R73PMA41461"
+    },
+    {
+      "vin": "3FMTK3R41PMB03395",
+      "name": "2023 Ford Mustang Mach-E Premium · Sedano Ford",
+      "dealer": "Sedano Ford",
+      "price": 27922,
+      "miles": 40270,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.sedanoford.com/inventory/certified-used-2023-ford-mustang-mach-e-premium-rwd-4-door-suv-3fmtk3r41pmb03395/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "P106017; seller $27,922 plus $85 doc/$50 smog (ask about EV exemption)/$37 filing = $28,094. Roster name and La Mesa address match, phone differs; confirm contracting branch. Physical stock, title and VIN recall not verified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN seller detail with recent price and mileage; dealer inventory not completely reconciled, physical stock and approval unverified.",
+        "source": "https://www.sedanoford.com/inventory/certified-used-2023-ford-mustang-mach-e-premium-rwd-4-door-suv-3fmtk3r41pmb03395/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail identifies heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller specifically advertises Ford Blue Advantage Blue Certified."
+      },
+      "vehiclePrice": 27922,
+      "id": "3FMTK3R41PMB03395"
+    },
+    {
+      "vin": "3FMTK3R72SMA09111",
+      "name": "2025 Ford Mustang Mach-E Premium · Sedano Ford",
+      "dealer": "Sedano Ford",
+      "price": 34923,
+      "miles": 14013,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.sedanoford.com/inventory/used-2025-ford-mustang-mach-e-premium-rwd-4d-sport-utility-3fmtk3r72sma09111/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2025,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "T22337; seller $34,923 plus $85 doc/$50 smog (ask about EV exemption)/$37 filing = $35,095. Exact roster name and La Mesa address, current phone differs; confirm contracting branch. Physical stock, title and VIN recall not verified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN seller detail with recent price and mileage; dealer inventory not completely reconciled, physical stock and approval unverified.",
+        "source": "https://www.sedanoford.com/inventory/used-2025-ford-mustang-mach-e-premium-rwd-4d-sport-utility-3fmtk3r72sma09111/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail identifies heated seats."
+      },
+      "vehiclePrice": 34923,
+      "id": "3FMTK3R72SMA09111"
+    },
+    {
+      "vin": "KMUKB4SA3RU022108",
+      "name": "2024 Genesis GV60 Standard · Genesis of Escondido",
+      "dealer": "Genesis of Escondido",
+      "price": 27222,
+      "miles": 38988,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.genesisofescondido.com/inventory/certified-used-2024-genesis-gv60-standard-rwd-4d-sport-utility-kmukb4sa3ru022108/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "UE022108; first-party latest CPO page and specials $27,222 + $85 doc/$37 filing = $27,344. Price includes offers/incentives; confirm unconditional cash price. Exact roster name, phone 442-999-6001 and city. Physical stock, title and VIN recall not verified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN seller detail with recent price and mileage; dealer inventory not completely reconciled, physical stock and approval unverified.",
+        "source": "https://www.genesisofescondido.com/inventory/certified-used-2024-genesis-gv60-standard-rwd-4d-sport-utility-kmukb4sa3ru022108/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail identifies heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact listing Genesis Certified Used Vehicle."
+      },
+      "vehiclePrice": 27222,
+      "id": "KMUKB4SA3RU022108"
+    },
+    {
+      "vin": "KMUKB4SA1RU021927",
+      "name": "2024 Genesis GV60 Standard · Genesis of Escondido",
+      "dealer": "Genesis of Escondido",
+      "price": 29433,
+      "miles": 36126,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.genesisofescondido.com/inventory/certified-used-2024-genesis-gv60-standard-rwd-4d-sport-utility-kmukb4sa1ru021927/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "US021927; seller $29,433 + $85 doc/$37 filing = $29,555. Offer/incentive wording requires confirmation of unconditional cash price. Exact roster name/phone/city. Physical stock, title and VIN recall not verified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN seller detail with recent price and mileage; dealer inventory not completely reconciled, physical stock and approval unverified.",
+        "source": "https://www.genesisofescondido.com/inventory/certified-used-2024-genesis-gv60-standard-rwd-4d-sport-utility-kmukb4sa1ru021927/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail identifies heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact listing Genesis Certified Used Vehicle."
+      },
+      "vehiclePrice": 29433,
+      "id": "KMUKB4SA1RU021927"
     }
   ],
   "audit": [
