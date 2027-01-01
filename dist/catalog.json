@@ -18409,6 +18409,526 @@
       },
       "vehiclePrice": 29433,
       "id": "KMUKB4SA1RU021927"
+    },
+    {
+      "vin": "1FT6W3L75RWG13440",
+      "name": "2024 Ford F-150 Lightning Flash · Big Valley Ford Stockton",
+      "dealer": "Big Valley Ford Stockton",
+      "price": 50700,
+      "vehiclePrice": 50578,
+      "miles": 66266,
+      "drive": "AWD",
+      "kind": "truck",
+      "href": "https://www.bigvalleyford.biz/certified/Ford/2024-Ford-F-150-Lightning-4625c896ac184e8ee10f99eb645d2079.htm",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "F30389; $50,578 + $122 fees = $50,700. Above DCAP cap; 312A, trailer hitch, 9.6 kW bed outlet unverified. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.bigvalleyford.biz/certified/Ford/2024-Ford-F-150-Lightning-4625c896ac184e8ee10f99eb645d2079.htm"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Ford Blue Certified"
+      },
+      "id": "1FT6W3L75RWG13440"
+    },
+    {
+      "vin": "3FMTK3R46PMB03232",
+      "name": "2023 Ford Mustang Mach-E Premium · Big Valley Ford Stockton",
+      "dealer": "Big Valley Ford Stockton",
+      "price": 27096,
+      "vehiclePrice": 26974,
+      "miles": 45795,
+      "drive": "RWD",
+      "kind": "EV",
+      "href": "https://www.bigvalleyford.biz/certified/Ford/2023-Ford-Mustang-Mach-E-5fdef4d4ac180d667356789dc74014bc.htm",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "F30410; updated exact price $26,974 + $122 = $27,096. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.bigvalleyford.biz/certified/Ford/2023-Ford-Mustang-Mach-E-5fdef4d4ac180d667356789dc74014bc.htm"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Ford Blue Certified"
+      },
+      "id": "3FMTK3R46PMB03232"
+    },
+    {
+      "vin": "3FMTK3R74SMA12821",
+      "name": "2025 Ford Mustang Mach-E Premium · Big Valley Ford Stockton",
+      "dealer": "Big Valley Ford Stockton",
+      "price": 34729,
+      "vehiclePrice": 34607,
+      "miles": 12364,
+      "drive": "RWD",
+      "kind": "EV",
+      "href": "https://www.bigvalleyford.biz/certified/Ford/2025-Ford-Mustang-Mach-E-a9051397ac181939aa331b17e253a3b8.htm",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2025,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "F30364; $34,607 + $122 = $34,729. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.bigvalleyford.biz/certified/Ford/2025-Ford-Mustang-Mach-E-a9051397ac181939aa331b17e253a3b8.htm"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Ford Blue Certified"
+      },
+      "id": "3FMTK3R74SMA12821"
+    },
+    {
+      "vin": "3FMTK4SXXPMA92343",
+      "name": "2023 Ford Mustang Mach-E GT · Big Valley Ford Stockton",
+      "dealer": "Big Valley Ford Stockton",
+      "price": 32554,
+      "vehiclePrice": 32432,
+      "miles": 33117,
+      "drive": "AWD",
+      "kind": "EV",
+      "href": "https://www.bigvalleyford.biz/certified/Ford/2023-Ford-Mustang-Mach-E-36b3a8a0ac183e02992f4da68b2e62fb.htm",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "P6383S; GT Performance Edition; $32,432 + $122 = $32,554. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.bigvalleyford.biz/certified/Ford/2023-Ford-Mustang-Mach-E-36b3a8a0ac183e02992f4da68b2e62fb.htm"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer CPO, exact program unverified"
+      },
+      "id": "3FMTK4SXXPMA92343"
+    },
+    {
+      "vin": "1FTVW1EL4NWG16723",
+      "name": "2022 Ford F-150 Lightning Lariat · Sunnyvale Ford",
+      "dealer": "Sunnyvale Ford",
+      "price": 45869,
+      "vehiclePrice": 45747,
+      "miles": 31534,
+      "drive": "AWD",
+      "kind": "truck",
+      "href": "https://www.sunnyvaleford.com/used/Ford/2022-Ford-F-150-Lightning-for-sale-Sunnyvale-3481b29aac181099731b9f3a0ccb9925.htm",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2022,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "32463; $45,747 + $122 = $45,869; earlier same-day $45,847. Above DCAP cap; 510A Max Trailer Tow and Tow Technology advertised, exact 9.6 kW outlet unverified. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.sunnyvaleford.com/used/Ford/2022-Ford-F-150-Lightning-for-sale-Sunnyvale-3481b29aac181099731b9f3a0ccb9925.htm"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer certified, exact level unverified"
+      },
+      "id": "1FTVW1EL4NWG16723"
+    },
+    {
+      "vin": "JTMABABA8PA016817",
+      "name": "2023 Subaru Solterra Touring · Keller Used Cars Hanford",
+      "dealer": "Keller Used Cars Hanford",
+      "price": 21447,
+      "vehiclePrice": 21325,
+      "miles": 62223,
+      "drive": "AWD",
+      "kind": "EV",
+      "href": "https://www.kellerusedcar.com/used/hanford-2023-subaru-solterra-touring-jtmababa8pa016817",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "12087P; $21,325 + $122 = $21,447. Older Chevrolet-group grid showed $20,989 total; verify cash price and selling branch. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.kellerusedcar.com/used/hanford-2023-subaru-solterra-touring-jtmababa8pa016817"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "id": "JTMABABA8PA016817"
+    },
+    {
+      "vin": "KNDCT3L12P5059297",
+      "name": "2023 Kia Niro EV Wave · Keller Used Cars Hanford",
+      "dealer": "Keller Used Cars Hanford",
+      "price": 19989,
+      "vehiclePrice": 19867,
+      "miles": 36570,
+      "drive": "FWD",
+      "kind": "EV",
+      "href": "https://www.kellerusedcar.com/used/hanford-2023-kia-niro-ev-wave-kndct3l12p5059297",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "12108P; latest detail $19,867 + $122 = $19,989; earlier grid $20,667. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.kellerusedcar.com/used/hanford-2023-kia-niro-ev-wave-kndct3l12p5059297"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "id": "KNDCT3L12P5059297"
+    },
+    {
+      "vin": "3GN7DLRR2RS297338",
+      "name": "2024 Chevrolet Equinox EV LT · Keller Used Cars Hanford",
+      "dealer": "Keller Used Cars Hanford",
+      "price": 22589,
+      "vehiclePrice": 22467,
+      "miles": 51274,
+      "drive": "AWD",
+      "kind": "EV",
+      "href": "https://www.kellerusedcar.com/used/hanford-2024-chevrolet-equinox-ev-lt-3gn7dlrr2rs297338",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "12155P; $22,467 + $122 = $22,589. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.kellerusedcar.com/used/hanford-2024-chevrolet-equinox-ev-lt-3gn7dlrr2rs297338"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "CarBravo Certified (not a MyFirstEV determination)"
+      },
+      "id": "3GN7DLRR2RS297338"
+    },
+    {
+      "vin": "1C4RJXN62RW278676",
+      "name": "2024 Jeep Wrangler Willys 4xe · Keller Used Cars Hanford",
+      "dealer": "Keller Used Cars Hanford",
+      "price": 28640,
+      "vehiclePrice": 28555,
+      "miles": 31658,
+      "drive": "4WD",
+      "kind": "PHEV",
+      "href": "https://www.kellerusedcar.com/used/hanford-2024-jeep-wrangler-willys-4xe-1c4rjxn62rw278676",
+      "powertrain": "PHEV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "639042P; $28,555 plus $85 doc and other applicable fees. Confirm all VIN-specific recall remedies before use or purchase; Ford-group description, confirm seller branch. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.kellerusedcar.com/used/hanford-2024-jeep-wrangler-willys-4xe-1c4rjxn62rw278676"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "id": "1C4RJXN62RW278676"
+    },
+    {
+      "vin": "1GYKPMRK0RZ136258",
+      "name": "2024 Cadillac LYRIQ Tech · Keller Used Cars Hanford",
+      "dealer": "Keller Used Cars Hanford",
+      "price": 34689,
+      "vehiclePrice": 34567,
+      "miles": 19933,
+      "drive": "RWD",
+      "kind": "EV",
+      "href": "https://www.kellerusedcar.com/used/hanford-2024-cadillac-lyriq-tech-1gykpmrk0rz136258",
+      "powertrain": "EV",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "12147P; $34,567 + $122 = $34,689. Branch not on Nov. 24 roster; broker acceptance unverified. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.kellerusedcar.com/used/hanford-2024-cadillac-lyriq-tech-1gykpmrk0rz136258"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "CarBravo Certified (not a MyFirstEV determination)"
+      },
+      "id": "1GYKPMRK0RZ136258"
+    },
+    {
+      "vin": "KM8KR4DE3RU244528",
+      "name": "2024 Hyundai IONIQ 5 Limited · Hanford Hyundai",
+      "dealer": "Hanford Hyundai",
+      "price": 32972,
+      "vehiclePrice": 32800,
+      "miles": 35710,
+      "drive": "RWD",
+      "kind": "EV",
+      "href": "https://www.hanfordhyundai.com/used-Hanford-2024-Hyundai-IONIQ%2B5-Limited-KM8KR4DE3RU244528",
+      "powertrain": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "HH1910G; $32,800 + $85 doc/$37 filing/$50 smog = $32,972; verify EV smog exemption. Current detail mileage 35,710. Exact roster name/city, phone differs; verify contract. Preliminary direct route only. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.hanfordhyundai.com/used-Hanford-2024-Hyundai-IONIQ%2B5-Limited-KM8KR4DE3RU244528"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "id": "KM8KR4DE3RU244528"
+    },
+    {
+      "vin": "3GN7DNRP5RS227780",
+      "name": "2024 Chevrolet Equinox EV RS · Chase Chevrolet Stockton",
+      "dealer": "Chase Chevrolet Stockton",
+      "price": 25110,
+      "vehiclePrice": 24988,
+      "miles": 47775,
+      "drive": "FWD",
+      "kind": "EV",
+      "href": "https://www.chasechevrolet.com/inventory/certified-used-2024-chevrolet-equinox-ev-rs-front-wheel-drive-suv-3gn7dnrp5rs227780/",
+      "powertrain": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "T32955; $24,988 + $122 = $25,110. Exact roster name/city/phone 209-451-5340. Seller program recall claim is not a VIN-specific recall check. Preliminary direct route only. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.chasechevrolet.com/inventory/certified-used-2024-chevrolet-equinox-ev-rs-front-wheel-drive-suv-3gn7dnrp5rs227780/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "CarBravo Certified"
+      },
+      "id": "3GN7DNRP5RS227780"
+    },
+    {
+      "vin": "KM8KN4DE9RU288528",
+      "name": "2024 Hyundai IONIQ 5 SEL · Stockton Hyundai",
+      "dealer": "Stockton Hyundai",
+      "price": 24992,
+      "vehiclePrice": 24870,
+      "miles": 32216,
+      "drive": "RWD",
+      "kind": "EV",
+      "href": "https://www.stocktonhyundai.com/viewdetails/cpo/km8kn4de9ru288528/2024-hyundai-ioniq-5-sport-utility?type=finance",
+      "powertrain": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "B3638; model inventory $24,870 + $122 = $24,992; exact detail matches VIN and mileage. Roster name/city match, confirm branch contract. Preliminary direct route only. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.stocktonhyundai.com/viewdetails/cpo/km8kn4de9ru288528/2024-hyundai-ioniq-5-sport-utility?type=finance"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer CPO, exact program unverified"
+      },
+      "id": "KM8KN4DE9RU288528"
+    },
+    {
+      "vin": "KM8KNDAF2PU212899",
+      "name": "2023 Hyundai IONIQ 5 SEL · Stockton Hyundai",
+      "dealer": "Stockton Hyundai",
+      "price": 28992,
+      "vehiclePrice": 28870,
+      "miles": 6560,
+      "drive": "AWD",
+      "kind": "EV",
+      "href": "https://www.stocktonhyundai.com/viewdetails/cpo/km8kndaf2pu212899/2023-hyundai-ioniq-5-sport-utility?type=finance",
+      "powertrain": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "B3640; model inventory $28,870 + $122 = $28,992; exact detail matches VIN and mileage. Roster name/city match, confirm branch contract. Preliminary direct route only. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.stocktonhyundai.com/viewdetails/cpo/km8kndaf2pu212899/2023-hyundai-ioniq-5-sport-utility?type=finance"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer CPO, exact program unverified"
+      },
+      "id": "KM8KNDAF2PU212899"
+    },
+    {
+      "vin": "KM8KR4DE5RU254123",
+      "name": "2024 Hyundai IONIQ 5 Limited · Stockton Hyundai",
+      "dealer": "Stockton Hyundai",
+      "price": 30992,
+      "vehiclePrice": 30870,
+      "miles": 35999,
+      "drive": "RWD",
+      "kind": "EV",
+      "href": "https://www.stocktonhyundai.com/viewdetails/cpo/km8kr4de5ru254123/2024-hyundai-ioniq-5-sport-utility?type=finance",
+      "powertrain": "EV",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "B3639; model inventory $30,870 + $122 = $30,992; exact detail matches VIN and mileage. Roster name/city match, confirm branch contract. Preliminary direct route only. Physical stock, title, final price and VIN recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Public exact seller listing checked; physical stock, title and recall status unverified.",
+        "source": "https://www.stocktonhyundai.com/viewdetails/cpo/km8kr4de5ru254123/2024-hyundai-ioniq-5-sport-utility?type=finance"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer CPO, exact program unverified"
+      },
+      "id": "KM8KR4DE5RU254123"
     }
   ],
   "audit": [
