@@ -16689,6 +16689,430 @@
         "evidence": "Exact dealer detail advertises heated seats."
       },
       "id": "JHMZC5F12MC000225"
+    },
+    {
+      "vin": "7SAYGDEE6PA062010",
+      "name": "2023 Tesla Model Y Long Range · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 30499,
+      "vehiclePrice": 30499,
+      "miles": 58022,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/2427d3dc-3150-49ab-aaf8-e82fcc2377bf",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB617934; advertised price $30,499 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/2427d3dc-3150-49ab-aaf8-e82fcc2377bf",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated, Rear seat - heated. Verify operation."
+      },
+      "id": "7SAYGDEE6PA062010"
+    },
+    {
+      "vin": "5YJ3E1EA8PF694518",
+      "name": "2023 Tesla Model 3 Base · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 25999,
+      "vehiclePrice": 25999,
+      "miles": 44170,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/5f091236-db6f-48a6-ad46-a88ffb0ae511",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB635761; advertised price $25,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/5f091236-db6f-48a6-ad46-a88ffb0ae511",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated, Rear seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EA8PF694518"
+    },
+    {
+      "vin": "7SAYGDED1TA676822",
+      "name": "2026 Tesla Model Y Long Range · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 47999,
+      "vehiclePrice": 47999,
+      "miles": 12179,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2026,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/8b93b312-8131-4b93-848f-1dc377bb0e32",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB632017; advertised price $47,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified. Exceeds DCAP price cap; retained for other incentives.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/8b93b312-8131-4b93-848f-1dc377bb0e32",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Rear seat - heated. Verify operation."
+      },
+      "id": "7SAYGDED1TA676822"
+    },
+    {
+      "vin": "5YJ3E1EA2NF142963",
+      "name": "2022 Tesla Model 3 Base · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 20999,
+      "vehiclePrice": 20999,
+      "miles": 95385,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2022,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/48418888-7c1e-44fd-a2a2-be78825bea14",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB632019; advertised price $20,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified. Exceeds DCAP mileage cap; retained for other incentives.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/48418888-7c1e-44fd-a2a2-be78825bea14",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated, Rear seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EA2NF142963"
+    },
+    {
+      "vin": "5YJ3E1EA2PF545893",
+      "name": "2023 Tesla Model 3 Base · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 23499,
+      "vehiclePrice": 23499,
+      "miles": 70318,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/b1b2757e-d0bb-4040-8b94-cbb48d9c396d",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB631521; advertised price $23,499 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/b1b2757e-d0bb-4040-8b94-cbb48d9c396d",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated, Rear seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EA2PF545893"
+    },
+    {
+      "vin": "5YJ3E1EA0MF920126",
+      "name": "2021 Tesla Model 3 Standard Range Plus · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 21999,
+      "vehiclePrice": 21999,
+      "miles": 81933,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2021,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/74194e15-d326-4dd4-a66f-2d38c574eb2b",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB615977; advertised price $21,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified. Exceeds DCAP mileage cap; retained for other incentives.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/74194e15-d326-4dd4-a66f-2d38c574eb2b",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EA0MF920126"
+    },
+    {
+      "vin": "5YJ3E1EA8PF651247",
+      "name": "2023 Tesla Model 3 Base · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 22999,
+      "vehiclePrice": 22999,
+      "miles": 85978,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/aa0b83a4-4acb-4078-b71b-7cfeedad317f",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB626181; advertised price $22,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified. Exceeds DCAP mileage cap; retained for other incentives.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/aa0b83a4-4acb-4078-b71b-7cfeedad317f",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated, Rear seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EA8PF651247"
+    },
+    {
+      "vin": "5YJ3E1EAXNF358365",
+      "name": "2022 Tesla Model 3 Base · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 25999,
+      "vehiclePrice": 25999,
+      "miles": 44904,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2022,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/5a5c148f-7f9a-421c-b56c-082b37bf5af9",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB626179; advertised price $25,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/5a5c148f-7f9a-421c-b56c-082b37bf5af9",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated, Rear seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EAXNF358365"
+    },
+    {
+      "vin": "5YJ3E1EA3MF091682",
+      "name": "2021 Tesla Model 3 Standard Range Plus · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 19999,
+      "vehiclePrice": 19999,
+      "miles": 94070,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2021,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/a0f87746-bd87-474f-8bfd-48287ba35d2e",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB621608; advertised price $19,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified. Exceeds DCAP mileage cap; retained for other incentives.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/a0f87746-bd87-474f-8bfd-48287ba35d2e",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EA3MF091682"
+    },
+    {
+      "vin": "5YJ3E1EA1SF892205",
+      "name": "2025 Tesla Model 3 Long Range · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 37499,
+      "vehiclePrice": 37499,
+      "miles": 27208,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2025,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/54dabd0e-5941-477b-a815-afe61f7c95cd",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB616714; advertised price $37,499 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/54dabd0e-5941-477b-a815-afe61f7c95cd",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Rear seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EA1SF892205"
+    },
+    {
+      "vin": "5YJ3E1EAXLF630443",
+      "name": "2020 Tesla Model 3 Standard Range Plus · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 16999,
+      "vehiclePrice": 16999,
+      "miles": 106998,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2020,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/8765bfd1-4cc0-4c98-aa99-62f29cfb8244",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB597330; advertised price $16,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified. Exceeds DCAP mileage cap; retained for other incentives.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/8765bfd1-4cc0-4c98-aa99-62f29cfb8244",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated. Verify operation."
+      },
+      "id": "5YJ3E1EAXLF630443"
+    },
+    {
+      "vin": "5YJYGDEE9MF140775",
+      "name": "2021 Tesla Model Y Long Range · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 26999,
+      "vehiclePrice": 26999,
+      "miles": 72606,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2021,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/5fe629f8-0744-447f-b4b2-fb83e2a95acf",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB588771; advertised price $26,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/5fe629f8-0744-447f-b4b2-fb83e2a95acf",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer equipment lists Driver seat - heated, Passenger seat - heated, Rear seat - heated. Verify operation."
+      },
+      "id": "5YJYGDEE9MF140775"
+    },
+    {
+      "vin": "1C4JJXR6XNW272125",
+      "name": "2022 Jeep Wrangler Unlimited Rubicon 4xe · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 24999,
+      "vehiclePrice": 24999,
+      "miles": 38244,
+      "drive": "4WD",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "modelYear": 2022,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/18b911ce-d443-40d2-b8aa-88318192c7d7",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB587135; advertised price $24,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/18b911ce-d443-40d2-b8aa-88318192c7d7",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "id": "1C4JJXR6XNW272125"
+    },
+    {
+      "vin": "1N4AZ1BV4RC554863",
+      "name": "2024 Nissan LEAF S · AutoLink San Diego",
+      "dealer": "AutoLink San Diego",
+      "price": 12999,
+      "vehiclePrice": 12999,
+      "miles": 23090,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.autolinksandiego.com/Inventory/Details/114720c0-ec63-48c6-9809-31aba721ed86",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WEB573037; advertised price $12,999 from current dealer inventory; confirm itemized fees, tax and written cash terms. Exact VIN detail matches roster branch, 7171 Ronson Rd; legacy dealer contact 858-945-0143 matches roster. Physical stock, title, exact recalls and DCAP approval unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "source": "https://www.autolinksandiego.com/Inventory/Details/114720c0-ec63-48c6-9809-31aba721ed86",
+        "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
+      },
+      "id": "1N4AZ1BV4RC554863"
     }
   ],
   "audit": [
@@ -18794,7 +19218,10 @@
     {
       "name": "AutoLink San Diego",
       "href": "https://www.capitalone.com/cars/dealers/autolink-san-diego-ca-51197",
-      "status": "Partial review"
+      "status": "Full public inventory",
+      "checkedAt": "2027-01-01",
+      "count": 23,
+      "evidence": "Current first-party autolinksandiego.com/cars-for-sale unfiltered Used 23/23, one page, all 23 distinct detail IDs, stock numbers and VINs checked. Exact 7171 Ronson Rd confirmed by legacy seller contact at roster 858-945-0143; current CarGurus 23 same address and same sample VIN. Legacy older index mixes sold/pending entries (not additive); no separate current CPO/loaner stream for this used-only independent dealer. All 14 EV/PHEV rows captured. Public snapshot, not physical-stock guarantee."
     },
     {
       "name": "Miramar Car Center San Diego",
@@ -19187,12 +19614,12 @@
   "coverage": {
     "total": 570,
     "logged": 570,
-    "full": 161,
-    "partial": 356,
+    "full": 162,
+    "partial": 355,
     "service": 2,
     "unresolved": 46,
     "duplicates": 5,
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   "methodUrl": "https://drivingcleanca.org/vehicles/dealership-network/",
   "sources": {
