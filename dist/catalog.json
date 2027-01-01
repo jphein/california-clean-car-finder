@@ -17844,6 +17844,396 @@
         "evidence": "Exact seller description lists heated front and rear seats."
       },
       "id": "5YJYGDED7MF109483"
+    },
+    {
+      "vin": "JN1CF0BBXPM706246",
+      "name": "2023 Nissan Ariya Engage e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 18676,
+      "miles": 29447,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "other",
+      "href": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock 4010; current first-party model inventory, price includes $85 doc fee. Exact branch not on roster; seller explicitly declines broker sales. Stock, title and recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer model inventory shows heated seats for all 22 results, including exact VIN; confirm equipment."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN row says Certified Used and displays Nissan CPO logo."
+      },
+      "vehiclePrice": 18591,
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2027-01-01",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer model inventory terms explicitly prohibit sales to dealers, brokers or exporters; branch is absent from DCAP roster."
+      },
+      "id": "JN1CF0BBXPM706246"
+    },
+    {
+      "vin": "JN1CF0BBXPM709132",
+      "name": "2023 Nissan Ariya Engage e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 19876,
+      "miles": 33669,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "other",
+      "href": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock 4123; current first-party model inventory, price includes $85 doc fee. Exact branch not on roster; seller explicitly declines broker sales. Stock, title and recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer model inventory shows heated seats for all 22 results, including exact VIN; confirm equipment."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN row says Certified Used and displays Nissan CPO logo."
+      },
+      "vehiclePrice": 19791,
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2027-01-01",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer model inventory terms explicitly prohibit sales to dealers, brokers or exporters; branch is absent from DCAP roster."
+      },
+      "id": "JN1CF0BBXPM709132"
+    },
+    {
+      "vin": "JN1DF0CD6RM734715",
+      "name": "2024 Nissan Ariya Platinum+ e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 29076,
+      "miles": 22022,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "other",
+      "href": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock 4121; current first-party model inventory, price includes $85 doc fee. Exact branch not on roster; seller explicitly declines broker sales. Stock, title and recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer model inventory shows heated seats for all 22 results, including exact VIN; confirm equipment."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN row says Certified Used and displays Nissan CPO logo."
+      },
+      "vehiclePrice": 28991,
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2027-01-01",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer model inventory terms explicitly prohibit sales to dealers, brokers or exporters; branch is absent from DCAP roster."
+      },
+      "id": "JN1DF0CD6RM734715"
+    },
+    {
+      "vin": "JN1DF0CD1RM738039",
+      "name": "2024 Nissan Ariya Platinum+ e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 29976,
+      "miles": 19063,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "other",
+      "href": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock 4068; current first-party model inventory, price includes $85 doc fee. Exact branch not on roster; seller explicitly declines broker sales. Stock, title and recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer model inventory shows heated seats for all 22 results, including exact VIN; confirm equipment."
+      },
+      "vehiclePrice": 29891,
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2027-01-01",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer model inventory terms explicitly prohibit sales to dealers, brokers or exporters; branch is absent from DCAP roster."
+      },
+      "id": "JN1DF0CD1RM738039"
+    },
+    {
+      "vin": "JN1DF0CD3RM738642",
+      "name": "2024 Nissan Ariya Platinum+ e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 29976,
+      "miles": 20529,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "other",
+      "href": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock 4060; current first-party model inventory, price includes $85 doc fee. Exact branch not on roster; seller explicitly declines broker sales. Stock, title and recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer model inventory shows heated seats for all 22 results, including exact VIN; confirm equipment."
+      },
+      "vehiclePrice": 29891,
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2027-01-01",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer model inventory terms explicitly prohibit sales to dealers, brokers or exporters; branch is absent from DCAP roster."
+      },
+      "id": "JN1DF0CD3RM738642"
+    },
+    {
+      "vin": "JN1DF0BB3PM707663",
+      "name": "2023 Nissan Ariya Evolve+ e-4ORCE · LA Nissan/INFINITI shared dealer inventory",
+      "dealer": "LA Nissan/INFINITI shared dealer inventory",
+      "price": 23947,
+      "miles": 32906,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "broker",
+      "href": "https://www.infinitiofvannuys.com/inventory/used-nissan-ariya/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock U13493; current Van Nuys group inventory includes $85 doc and $37 filing. Multiple group branches advertise this VIN; original detail https://www.nissanofmissionhills.com/inventory/Used-2023-Nissan-ARIYA-EVOLVE%2B-JN1DF0BB3PM707663/. Physical selling branch, broker approval and certification must be confirmed. Older listings differ on price.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.infinitiofvannuys.com/inventory/used-nissan-ariya/"
+      },
+      "vehiclePrice": 23825,
+      "id": "JN1DF0BB3PM707663"
+    },
+    {
+      "vin": "JN1DF0BB7RM739941",
+      "name": "2024 Nissan Ariya Evolve+ e-4ORCE · LA Nissan/INFINITI shared dealer inventory",
+      "dealer": "LA Nissan/INFINITI shared dealer inventory",
+      "price": 26477,
+      "miles": 12603,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "broker",
+      "href": "https://www.infinitiofvannuys.com/inventory/used-nissan-ariya/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock 7P1612; current Van Nuys group inventory includes $85 doc and $37 filing. Multiple group branches advertise this VIN; original detail https://www.gardenanissan.com/inventory/Used-2024-Nissan-ARIYA-EVOLVE%2B-JN1DF0BB7RM739941/. Physical selling branch, broker approval and certification must be confirmed. Older listings differ on price. Older exact detail advertised certification but current shared inventory labels Used; certification not verified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.infinitiofvannuys.com/inventory/used-nissan-ariya/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Older exact VIN Nissan dealer detail advertises heated seats; confirm spec."
+      },
+      "vehiclePrice": 26355,
+      "id": "JN1DF0BB7RM739941"
+    },
+    {
+      "vin": "JN8CF0BFXSM769005",
+      "name": "2025 Nissan Ariya Engage e-4ORCE · LA Nissan/INFINITI shared dealer inventory",
+      "dealer": "LA Nissan/INFINITI shared dealer inventory",
+      "price": 25477,
+      "miles": 2742,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "broker",
+      "href": "https://www.infinitiofvannuys.com/inventory/used-nissan-ariya/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2025,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock P12492A; current Van Nuys group inventory includes $85 doc and $37 filing. Multiple group branches advertise this VIN; original detail https://www.nissanofmissionhills.com/inventory/Used-2025-Nissan-ARIYA-ENGAGE-JN8CF0BFXSM769005/. Physical selling branch, broker approval and certification must be confirmed. Older listings differ on price. Older exact detail advertised certification but current shared inventory labels Used; certification not verified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.infinitiofvannuys.com/inventory/used-nissan-ariya/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Older exact VIN Nissan dealer detail advertises heated seats; confirm spec."
+      },
+      "vehiclePrice": 25355,
+      "id": "JN8CF0BFXSM769005"
+    },
+    {
+      "vin": "JTMABABA0PA023437",
+      "name": "2023 Subaru Solterra Premium · Trust Antelope Valley Subaru Lancaster",
+      "dealer": "Trust Antelope Valley Subaru Lancaster",
+      "price": 18998,
+      "miles": 37496,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "broker",
+      "href": "https://www.trustsubaru.com/viewdetails/cpo/jtmababa0pa023437/2023-subaru-solterra-sport-utility",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock PA023437P; exact CPO detail and current model inventory agree $18,998 incl $85 doc fee. Branch not confirmed on roster; broker acceptance, stock, title and recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.trustsubaru.com/viewdetails/cpo/jtmababa0pa023437/2023-subaru-solterra-sport-utility"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN detail lists heated front bucket seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN CPO detail and current certified model inventory; confirm Subaru manufacturer certification."
+      },
+      "vehiclePrice": 18913,
+      "id": "JTMABABA0PA023437"
+    },
+    {
+      "vin": "1FT6W1EV7PWG27479",
+      "name": "2023 Ford F-150 Lightning Platinum · Premier Kia of Carlsbad",
+      "dealer": "Premier Kia of Carlsbad",
+      "price": 61349,
+      "miles": 28896,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "route": "direct",
+      "href": "https://www.premierkiaofcarlsbad.com/inventory/used-2023-ford-f-150-lightning-platinum-awd-4d-crew-cab-1ft6w1ev7pwg27479/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock BTG27479; exact roster-name dealer page $61,349 + $85 doc + $37 filing ($61,471 total). Also group Carlsbad listing; confirm actual branch. Over DCAP cap; 9.6 kW not confirmed for VIN.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.premierkiaofcarlsbad.com/inventory/used-2023-ford-f-150-lightning-platinum-awd-4d-crew-cab-1ft6w1ev7pwg27479/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail lists heated seats."
+      },
+      "vehiclePrice": 61349,
+      "id": "1FT6W1EV7PWG27479"
+    },
+    {
+      "vin": "1FT6W1EV2PWG52208",
+      "name": "2023 Ford F-150 Lightning Platinum · Envision Ford of Duarte",
+      "dealer": "Envision Ford of Duarte",
+      "price": 49746,
+      "miles": 83062,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "route": "broker",
+      "href": "https://www.fordofduarte.com/certified/Ford/2023-Ford-F-150-Lightning-for-sale-duarte-ca-4662dd23ac184713d1fc7905be3f989c.htm",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock WG52208P; site shows current discounted $49,746, excludes $85 doc, taxes, other fees. Over DCAP price and mileage, branch unlisted, no 9.6 kW VIN proof.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN in dated public seller listing or model inventory; physical stock, title, current terms and VIN recall status not verified.",
+        "source": "https://www.fordofduarte.com/certified/Ford/2023-Ford-F-150-Lightning-for-sale-duarte-ca-4662dd23ac184713d1fc7905be3f989c.htm"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail lists heated front/rear and cooled driver seat."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact listing marked certified vehicle, program level/coverage not verified."
+      },
+      "id": "1FT6W1EV2PWG52208"
     }
   ],
   "audit": [
