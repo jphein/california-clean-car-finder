@@ -2170,21 +2170,27 @@
       "route": "direct",
       "modelYear": 2023,
       "price": 18113,
-      "miles": 33390,
-      "recall": "unverified",
-      "recallProof": null,
+      "miles": 33416,
+      "recall": "none-shown",
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
       "stage": "watch",
       "powertrain": "EV",
       "dealer": "Premier Subaru of Fremont (PS3890)",
       "tow": 0,
-      "note": " Dec. 28 exact listing redirects to generic inventory, VIN not shown; mark unavailable/stale, not proven sold.",
-      "availability": "unavailable",
-      "checkedAt": "2026-12-28",
+      "note": "Stock PS3890; prior Dec 28 generic redirect, January 1 exact listing recovered. Current $17,991 + $122 advertised fees. Physical stock, title, written terms and DCAP approval remain unconfirmed.",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
       "availabilityAudit": {
-        "checked": "2026-12-30",
-        "state": "redirected",
-        "crawl": "today",
-        "evidence": "Original vehicle detail redirects to another page; exact stock and sale status are unverified."
+        "checked": "2027-01-01",
+        "state": "relisted",
+        "source": "https://www.premiersubaruoffremont.com/inventory/used-2023-subaru-solterra-premium-awd-4d-sport-utility-jtmababa3pa020113/",
+        "evidence": "Jan 1 recovered original exact VIN detail and current advertised listing; physical stock not guaranteed."
+      },
+      "vehiclePrice": 17991,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Front heated seats advertised on exact current dealer page."
       }
     },
     {
@@ -9449,7 +9455,7 @@
       "route": "direct",
       "href": "https://www.maitasubaru.com/certified/Subaru/2023-Subaru-Solterra-for-sale-Sacramento-CA-82bb4f63ac182cc477c25d1b49dd976a.htm",
       "note": "Stock S21928. Listed CPO, heated seats, 228 miles EPA when new; roster p12 phone exact. Exact VIN recall, title, physical stock and program acceptance remain unverified.",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "modelYear": 2023,
       "kind": "EV",
@@ -9471,7 +9477,8 @@
         "state": "advertised",
         "checked": "2026-12-30",
         "evidence": "Dealer listing or previously recorded equipment description advertises heated seats; confirm operation on exact car."
-      }
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "JTMABABA0PA044353",
@@ -9484,7 +9491,7 @@
       "route": "direct",
       "href": "https://www.fairfieldsubaru.com/viewdetails/cpo/jtmababa0pa044353/2023-subaru-solterra-sport-utility?type=cash",
       "note": "Stock SP95347, CPO advertised; roster p15. Exact VIN recall, title, physical stock and program acceptance remain unverified.",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "modelYear": 2023,
       "kind": "EV",
@@ -9501,7 +9508,8 @@
         "state": "indexed",
         "evidence": "Original dealer detail or inventory evidence; physical stock not independently confirmed."
       },
-      "id": "JTMABABA0PA044353"
+      "id": "JTMABABA0PA044353",
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "JN1CF0BB8PM709470",
@@ -9544,29 +9552,31 @@
       "dealer": "Stevens Creek Nissan Santa Clara",
       "price": 24022,
       "vehiclePrice": 23900,
-      "miles": 14668,
+      "miles": 14669,
       "drive": "AWD",
       "route": "direct",
       "href": "https://www.stevenscreeknissan.com/used-Santa%2BClara-2024-Nissan-Ariya-EVOLVE%2B%2Be%2B4ORCE-JN1DF0BBXRM743403",
-      "note": "Stock 57268P, dealer indexed last week; direct page inaccessible; CARFAX today confirms vehicle price. Heated seats advertised; roster p14. Exact VIN recall, title, physical stock and program acceptance remain unverified.",
-      "recall": "unverified",
+      "note": "Stock 57268P; Jan 1 exact dealer page recovered, $23,900 + $122 advertised fees. Title, physical stock and program approval still unverified.",
+      "recall": "none-shown",
       "stage": "watch",
       "modelYear": 2024,
       "kind": "EV",
       "powertrain": "EV",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-01",
       "availability": "advertised",
       "availabilityAudit": {
-        "checked": "2026-12-30",
-        "state": "inaccessible",
-        "evidence": "VIN indexed at seller; exact detail page not accessible or not located."
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.stevenscreeknissan.com/used-Santa%2BClara-2024-Nissan-Ariya-EVOLVE%2B%2Be%2B4ORCE-JN1DF0BBXRM743403",
+        "evidence": "Jan 1 recovered original exact VIN detail and current advertised listing; physical stock not guaranteed."
       },
       "id": "JN1DF0BBXRM743403",
       "heatedSeats": {
         "state": "advertised",
-        "checked": "2026-12-30",
-        "evidence": "Dealer listing or previously recorded equipment description advertises heated seats; confirm operation on exact car."
-      }
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer page advertises heated seats."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "JN1DF0BBXRM738489",
@@ -9669,24 +9679,31 @@
       "dealer": "Nissan of Serramonte Colma",
       "price": 26009,
       "vehiclePrice": 25887,
-      "miles": 24510,
+      "miles": 24520,
       "drive": "AWD",
       "route": "direct",
-      "href": "https://www.nissanofserramonte.com/inventory/used-nissan/",
-      "note": "Stock PPM701942 exact VIN on current dealer inventory index; no exact VIN-specific link found; roster p3. Exact VIN recall, title, physical stock and program acceptance remain unverified.",
-      "recall": "unverified",
+      "href": "https://www.nissanofserramonte.com/inventory/Used-2023-Nissan-ARIYA-EVOLVE%2B-JN1DF0BBXPM701942/",
+      "note": "Stock PPM701942; exact current VDP and model index recovered. $25,887 + $122 advertised fees; clear-shield and Recovr add-ons noted, confirm final terms. Title and physical stock unverified.",
+      "recall": "none-shown",
       "stage": "watch",
       "modelYear": 2023,
       "kind": "EV",
       "powertrain": "EV",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-01",
       "availability": "advertised",
       "availabilityAudit": {
-        "checked": "2026-12-30",
-        "state": "inaccessible",
-        "evidence": "VIN indexed at seller; exact detail page not accessible or not located."
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.nissanofserramonte.com/inventory/Used-2023-Nissan-ARIYA-EVOLVE%2B-JN1DF0BBXPM701942/",
+        "evidence": "Jan 1 recovered original exact VIN detail and current advertised listing; physical stock not guaranteed."
       },
-      "id": "JN1DF0BBXPM701942"
+      "id": "JN1DF0BBXPM701942",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller advertises heated front and rear seats."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "JN1DF0CD2RM733142",
@@ -10995,7 +11012,7 @@
         "evidence": "Seller detail advertises OEM CPO; terms and status not independently confirmed."
       },
       "id": "JN1DF0BB9RM735129",
-      "recallProof": "NHTSA official exact VIN bulk lookup, 2026-12-31: 0 unrepaired recalls. https://www.nhtsa.gov/recalls ; non-safety campaigns, stock, title and sale approval separate.",
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
       "heatedSeats": {
         "state": "advertised",
         "checked": "2026-12-31",
@@ -11244,24 +11261,31 @@
       "dealer": "Volvo Cars San Diego",
       "price": 20615,
       "vehiclePrice": 20493,
-      "miles": 31249,
+      "miles": 31255,
       "drive": "AWD",
-      "href": "https://www.volvocarssandiego.com/inventory/used/subaru/solterra",
-      "note": "Stock U11796, exact VIN on dealer index, individual detail not confirmed. Not matched to direct DCAP roster branch; possible broker, fees separate, no approval implied. Title, recall, current stock unverified.",
+      "href": "https://www.volvocarssandiego.com/viewdetails/used/jtmababa6pa036113/2023-subaru-solterra-sport-utility?type=cash",
+      "note": "Stock U11796; current exact dealer page recovered, $20,493 + $122 per dealer model index; possible broker only. Title, written cash terms, physical stock and program approval unconfirmed.",
       "route": "broker",
       "powertrain": "EV",
       "kind": "EV",
       "modelYear": 2023,
       "availability": "advertised",
       "stage": "watch",
-      "recall": "unverified",
-      "checkedAt": "2026-12-30",
+      "recall": "none-shown",
+      "checkedAt": "2027-01-01",
       "availabilityAudit": {
-        "state": "inaccessible",
-        "checked": "2026-12-30",
-        "evidence": "Original dealer index with exact VIN; individual detail not verified."
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.volvocarssandiego.com/viewdetails/used/jtmababa6pa036113/2023-subaru-solterra-sport-utility?type=cash",
+        "evidence": "Jan 1 recovered original exact VIN detail and current advertised listing; physical stock not guaranteed."
       },
-      "id": "JTMABABA6PA036113"
+      "id": "JTMABABA6PA036113",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises front and rear heated seats."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "JTMABABA9PA030841",
@@ -15980,7 +16004,7 @@
       "modelYear": 2023,
       "href": "https://www.iemotorsdirect.com/pre-owned-cars/detail/2023-Nissan-ARIYA/1589319",
       "route": "broker",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -15996,7 +16020,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact dealer detail advertises heated front and rear seats."
       },
-      "id": "JN1CF0BB2PM707195"
+      "id": "JN1CF0BB2PM707195",
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "JTMABABA0PA023518",
@@ -16010,7 +16035,7 @@
       "modelYear": 2023,
       "href": "https://www.westcoastauto.com/pre-owned-cars/detail/2023-Subaru-Solterra/1613007",
       "route": "broker",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -16026,7 +16051,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact dealer spec lists heated front and rear seats."
       },
-      "id": "JTMABABA0PA023518"
+      "id": "JTMABABA0PA023518",
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "JTMABABA7RA082567",
@@ -16041,7 +16067,7 @@
       "modelYear": 2024,
       "href": "https://www.spreenacura.com/inventory/used-2024-subaru-solterra-premium-awd-sport-utility-jtmababa7ra082567/",
       "route": "broker",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -16057,7 +16083,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact dealer lists heated driver and front passenger seats."
       },
-      "id": "JTMABABA7RA082567"
+      "id": "JTMABABA7RA082567",
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "JTMABABA4PA035459",
@@ -16072,7 +16099,7 @@
       "modelYear": 2023,
       "href": "https://www.dchsubaruofriverside.com/certified/Subaru/2023-Subaru-Solterra-riverside-ca-107e5922ac1847f9f6c36756dd8fc2b2.htm",
       "route": "broker",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2026-12-31",
@@ -16093,7 +16120,8 @@
         "checked": "2026-12-31",
         "evidence": "Exact dealer listing advertises Subaru Certified Pre-Owned with 152-point inspection and manufacturer warranty."
       },
-      "id": "JTMABABA4PA035459"
+      "id": "JTMABABA4PA035459",
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
     },
     {
       "vin": "1FTVW1EL2PWG23074",
@@ -17101,7 +17129,7 @@
       "modelYear": 2024,
       "href": "https://www.autolinksandiego.com/Inventory/Details/114720c0-ec63-48c6-9809-31aba721ed86",
       "route": "direct",
-      "recall": "unverified",
+      "recall": "none-shown",
       "stage": "watch",
       "availability": "advertised",
       "checkedAt": "2027-01-01",
@@ -17112,7 +17140,382 @@
         "source": "https://www.autolinksandiego.com/Inventory/Details/114720c0-ec63-48c6-9809-31aba721ed86",
         "evidence": "Current unfiltered dealer grid and exact VIN detail reconciled, physical stock not confirmed."
       },
-      "id": "1N4AZ1BV4RC554863"
+      "id": "1N4AZ1BV4RC554863",
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate."
+    },
+    {
+      "vin": "JTMABABA4PA015633",
+      "name": "2023 Subaru Solterra Limited · Stevens Creek Subaru / Bakhtiari San Jose",
+      "dealer": "Stevens Creek Subaru / Bakhtiari San Jose",
+      "price": 20064,
+      "vehiclePrice": 19942,
+      "miles": 29889,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.bakhtiariauto.com/used-San%2BJose-2023-Subaru-Solterra-Limited-JTMABABA4PA015633",
+      "note": "Stock 17301P; $19,942 vehicle plus $122 advertised fees. Current seller exact listing and CPO inventory, Subaru 152-point advertised. No exact roster match; possible broker only. Title, physical stock, written price and grant approval pending.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "none-shown",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.bakhtiariauto.com/used-San%2BJose-2023-Subaru-Solterra-Limited-JTMABABA4PA015633",
+        "evidence": "Exact VIN from publicly indexed seller listing; physical stock and price confirmation remain separate."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer listing advertises heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller advertises Subaru certified pre-owned, 152-point inspection."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
+      "id": "JTMABABA4PA015633"
+    },
+    {
+      "vin": "JTMABABA7PA039294",
+      "name": "2023 Subaru Solterra Limited · Stevens Creek Subaru / Bakhtiari Santa Clara",
+      "dealer": "Stevens Creek Subaru / Bakhtiari Santa Clara",
+      "price": 20347,
+      "vehiclePrice": 20225,
+      "miles": 26388,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.bakhtiariauto.com/used-Santa%2BClara-2023-Subaru-Solterra-Limited-JTMABABA7PA039294",
+      "note": "Stock 17313P; $20,225 vehicle plus $122 advertised fees. Exact seller group page; confirm contracting branch and current terms. No exact roster match, possible broker only; title/stock/approval pending.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "none-shown",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.bakhtiariauto.com/used-Santa%2BClara-2023-Subaru-Solterra-Limited-JTMABABA7PA039294",
+        "evidence": "Exact VIN from publicly indexed seller listing; physical stock and price confirmation remain separate."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer listing advertises heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller advertises Subaru certified pre-owned."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
+      "id": "JTMABABA7PA039294"
+    },
+    {
+      "vin": "JTMABABA3PA031807",
+      "name": "2023 Subaru Solterra Touring · Stevens Creek Subaru San Jose",
+      "dealer": "Stevens Creek Subaru San Jose",
+      "price": 22022,
+      "vehiclePrice": 21900,
+      "miles": 35182,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.stevenscreeksubaru.com/used-San%2BJose-2023-Subaru-Solterra-Touring-JTMABABA3PA031807",
+      "note": "Stock 17314P; $21,900 plus $122 advertised fees. Seller exact listing and CPO inventory, 152-point. Possible broker, not approved. Title, stock and purchase terms separate.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "none-shown",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.stevenscreeksubaru.com/used-San%2BJose-2023-Subaru-Solterra-Touring-JTMABABA3PA031807",
+        "evidence": "Exact VIN from publicly indexed seller listing; physical stock and price confirmation remain separate."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer advertises heated/ventilated front and heated rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller Subaru CPO 152-point inspection advertised."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
+      "id": "JTMABABA3PA031807"
+    },
+    {
+      "vin": "JTMABABA6PA032174",
+      "name": "2023 Subaru Solterra Touring · Stevens Creek Subaru / Bakhtiari Santa Clara",
+      "dealer": "Stevens Creek Subaru / Bakhtiari Santa Clara",
+      "price": 23060,
+      "vehiclePrice": 22938,
+      "miles": 30032,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.bakhtiariauto.com/used-Santa%2BClara-2023-Subaru-Solterra-Touring-JTMABABA6PA032174",
+      "note": "Stock 17312P; $22,938 plus $122 advertised fees. Exact dealer group detail and dealer-index/CARFAX certification claim; confirm contracting branch and certification. Possible broker only; no approval.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "none-shown",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.bakhtiariauto.com/used-Santa%2BClara-2023-Subaru-Solterra-Touring-JTMABABA6PA032174",
+        "evidence": "Exact VIN from publicly indexed seller listing; physical stock and price confirmation remain separate."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller advertises heated and ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer index/CARFAX lists CPO; confirm manufacturer certificate."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
+      "id": "JTMABABA6PA032174"
+    },
+    {
+      "vin": "JN1CF0BB9RM738298",
+      "name": "2024 Nissan Ariya Engage e-4ORCE · Stevens Creek Nissan Santa Clara",
+      "dealer": "Stevens Creek Nissan Santa Clara",
+      "price": 20022,
+      "vehiclePrice": 19900,
+      "miles": 14652,
+      "drive": "AWD",
+      "route": "direct",
+      "href": "https://www.stevenscreeknissan.com/used-Santa%2BClara-2024-Nissan-Ariya-ENGAGE%2Be%2B4ORCE-JN1CF0BB9RM738298",
+      "note": "Stock 57050P; $19,900 plus $122 advertised fees. Exact dealer detail indexed last month, not fresh stock or price assurance. Roster matches Santa Clara (printed line 458). Confirm current stock, cash terms, title and DCAP approval.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "none-shown",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "inaccessible",
+        "source": "https://www.stevenscreeknissan.com/used-Santa%2BClara-2024-Nissan-Ariya-ENGAGE%2Be%2B4ORCE-JN1CF0BB9RM738298",
+        "evidence": "Exact seller model grid identifies this VIN and advertised terms; individual current detail not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Indexed exact dealer description advertises heated front and rear seats."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
+      "id": "JN1CF0BB9RM738298"
+    },
+    {
+      "vin": "1FTVW1EL8PWG11821",
+      "name": "2023 Ford F-150 Lightning Lariat · Future Ford of Roseville",
+      "dealer": "Future Ford of Roseville",
+      "price": 52171,
+      "vehiclePrice": 51998,
+      "miles": 13791,
+      "drive": "AWD",
+      "route": "direct",
+      "href": "https://www.futureford.com/vehicle/1FTVW1EL8PWG11821/Used--2023--Ford--F--150_Lightning--Truck_Electric----Roseville--CA/",
+      "note": "Stock P101457; advertised $51,998 plus $173 listed fees including $50 emissions; ask for explanation and itemized buyer order, no guaranteed deduction. Ford Blue Certified, not EV Certified. Above DCAP cap; exact 9.6 kW configuration/working outlet and title unverified.",
+      "kind": "truck",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "open",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.futureford.com/vehicle/1FTVW1EL8PWG11821/Used--2023--Ford--F--150_Lightning--Truck_Electric----Roseville--CA/",
+        "evidence": "Exact VIN from publicly indexed seller listing; physical stock and price confirmation remain separate."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller advertises Ford Blue Certified; not Ford EV Certified."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup 2027-01-01: 2 unrepaired recalls. https://www.nhtsa.gov/recalls?vymm=1FTVW1EL8PWG11821 ; excluded from shopping until remedied and confirmed.",
+      "id": "1FTVW1EL8PWG11821"
+    },
+    {
+      "vin": "1FTVW1EL5PWG26504",
+      "name": "2023 Ford F-150 Lightning XLT · Galpin Ford Used North Hills",
+      "dealer": "Galpin Ford Used North Hills",
+      "price": 47899,
+      "vehiclePrice": 47777,
+      "miles": 12373,
+      "drive": "AWD",
+      "route": "broker",
+      "href": "https://www.galpin.com/vehicle/1FTVW1EL5PWG26504/Used-2023-Ford-F--150_Lightning-XLT-North_Hills-CA/",
+      "note": "Stock 264266A; $47,777 plus $122 advertised fees; over DCAP cap, seller at North Hills not matched. Mobile 120/240 V charge cord not proof of onboard inverter. Confirm certification tier, exact cash price, title and equipment.",
+      "kind": "truck",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "above",
+      "recall": "none-shown",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.galpin.com/vehicle/1FTVW1EL5PWG26504/Used-2023-Ford-F--150_Lightning-XLT-North_Hills-CA/",
+        "evidence": "Exact VIN from publicly indexed seller listing; physical stock and price confirmation remain separate."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller listing advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer advertises CPO/Blue Certified terms; confirm exact tier."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
+      "id": "1FTVW1EL5PWG26504"
+    },
+    {
+      "vin": "JN1BF0AAXRM433767",
+      "name": "2024 Nissan Ariya Venture+ · Fontana Nissan",
+      "dealer": "Fontana Nissan",
+      "price": 23000,
+      "vehiclePrice": 22878,
+      "miles": 30528,
+      "drive": "FWD",
+      "route": "direct",
+      "href": "https://www.fontananissan.com/inventory/used-2024-nissan-ariya-venture%2B-jn1bf0aaxrm433767/",
+      "note": "Stock P1796; $22,878 plus $122 advertised fees, exact original dealer detail. Roster-matched branch, actual title/stock/terms and DCAP approval pending.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "none-shown",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.fontananissan.com/inventory/used-2024-nissan-ariya-venture%2B-jn1bf0aaxrm433767/",
+        "evidence": "Exact VIN from publicly indexed seller listing; physical stock and price confirmation remain separate."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller listing advertises Nissan CPO."
+      },
+      "recallProof": "NHTSA official exact VIN bulk lookup on 2027-01-01: 0 unrepaired recalls shown. https://www.nhtsa.gov/recalls ; future recalls, non-safety campaigns, title, physical stock and sale approval separate.",
+      "id": "JN1BF0AAXRM433767"
+    },
+    {
+      "vin": "JN1BF0BA0RM431394",
+      "name": "2024 Nissan Ariya Evolve+ · Fontana Nissan",
+      "dealer": "Fontana Nissan",
+      "price": 26000,
+      "vehiclePrice": 25878,
+      "miles": 13594,
+      "drive": "FWD",
+      "route": "direct",
+      "href": "https://www.fontananissan.com/inventory/used-nissan-ariya/",
+      "note": "Stock P1815; $25,878 plus $122 advertised fees; current dealer model grid identifies VIN, individual detail inaccessible. Roster-matched branch. Title/stock/terms/recall and approval unverified.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "inaccessible",
+        "source": "https://www.fontananissan.com/inventory/used-nissan-ariya/",
+        "evidence": "Exact seller model grid identifies this VIN and advertised terms; individual current detail not confirmed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller model grid advertises CPO."
+      },
+      "id": "JN1BF0BA0RM431394"
+    },
+    {
+      "vin": "JN1DF0BB9RM737138",
+      "name": "2024 Nissan Ariya Evolve+ e-4ORCE · Fontana Nissan",
+      "dealer": "Fontana Nissan",
+      "price": 27000,
+      "vehiclePrice": 26878,
+      "miles": 25818,
+      "drive": "AWD",
+      "route": "direct",
+      "href": "https://www.fontananissan.com/inventory/used-nissan-ariya/",
+      "note": "Stock P1817; $26,878 plus $122 advertised fees; current dealer model grid identifies VIN, individual detail inaccessible. Roster-matched branch. Title/stock/terms/recall and approval unverified.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "inaccessible",
+        "source": "https://www.fontananissan.com/inventory/used-nissan-ariya/",
+        "evidence": "Exact seller model grid identifies this VIN and advertised terms; individual current detail not confirmed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller model grid advertises CPO."
+      },
+      "id": "JN1DF0BB9RM737138"
+    },
+    {
+      "vin": "3FMTK3R7XPMA55213",
+      "name": "2023 Ford Mustang Mach-E Premium · Ducky's Auto Sales San Bernardino",
+      "dealer": "Ducky's Auto Sales San Bernardino",
+      "price": 20489,
+      "vehiclePrice": 20489,
+      "miles": 73442,
+      "drive": "RWD",
+      "route": "direct",
+      "href": "https://www.duckysautosales.net/Inventory/Details/2654540e-beaf-4f79-9b5e-6bf87378a1ff",
+      "note": "Stock A55213; exact original dealer detail. Seller says price excludes tax/license/doc/smog and $199 tint package. Ask itemized cash terms; mileage close to limit. Exact roster phone 840-587-0782. Title/stock/recall/approval unverified.",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "stage": "watch",
+      "recall": "unverified",
+      "checkedAt": "2027-01-01",
+      "availabilityAudit": {
+        "checked": "2027-01-01",
+        "state": "indexed",
+        "source": "https://www.duckysautosales.net/Inventory/Details/2654540e-beaf-4f79-9b5e-6bf87378a1ff",
+        "evidence": "Exact VIN from publicly indexed seller listing; physical stock and price confirmation remain separate."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer listing advertises heated driver/passenger seats."
+      },
+      "id": "3FMTK3R7XPMA55213"
     }
   ],
   "audit": [
