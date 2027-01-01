@@ -17516,6 +17516,334 @@
         "evidence": "Exact dealer listing advertises heated driver/passenger seats."
       },
       "id": "3FMTK3R7XPMA55213"
+    },
+    {
+      "vin": "KMUKEDTB4PU011744",
+      "name": "2023 Genesis GV60 Performance · Norm Reeves Genesis of Irvine",
+      "dealer": "Norm Reeves Genesis of Irvine",
+      "price": 33330,
+      "miles": 44349,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.genesisofirvine.com/inventory/certified-used-2023-genesis-gv60-performance-awd-4d-sport-utility-kmukedtb4pu011744/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2023,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Current seller total includes $85 documentation and $37 electronic filing; excludes taxes/government and finance charges. Offer expires end of business day. Exact VIN, roster branch phone matched in prior audit; stock/title/recall and final cash terms not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "vehiclePrice": 33208,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller detail explicitly lists heated/ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact first-party retail detail advertises Genesis Certified Pre-Owned; program participation, warranty terms and stock to confirm."
+      },
+      "id": "KMUKEDTB4PU011744"
+    },
+    {
+      "vin": "KMUKCDSC7RU020280",
+      "name": "2024 Genesis GV60 Advanced · Norm Reeves Genesis of Irvine",
+      "dealer": "Norm Reeves Genesis of Irvine",
+      "price": 35930,
+      "miles": 19829,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.genesisofirvine.com/inventory/certified-used-2024-genesis-gv60-advanced-awd-4d-sport-utility-kmukcdsc7ru020280/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Current seller total includes $85 documentation and $37 electronic filing; excludes taxes/government and finance charges. Offer expires end of business day. Exact VIN, roster branch phone matched in prior audit; stock/title/recall and final cash terms not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "vehiclePrice": 35808,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller detail lists Heated Seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact first-party retail detail advertises Genesis Certified Pre-Owned; program participation, warranty terms and stock to confirm."
+      },
+      "id": "KMUKCDSC7RU020280"
+    },
+    {
+      "vin": "5NMMCET16RH002732",
+      "name": "2024 Genesis Electrified GV70 Advanced · Norm Reeves Genesis of Irvine",
+      "dealer": "Norm Reeves Genesis of Irvine",
+      "price": 38530,
+      "miles": 28642,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.genesisofirvine.com/inventory/certified-used-2024-genesis-electrified-gv70-advanced-awd-4d-sport-utility-5nmmcet16rh002732/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2024,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Current seller total includes $85 documentation and $37 electronic filing; excludes taxes/government and finance charges. Offer expires end of business day. Exact VIN, roster branch phone matched in prior audit; stock/title/recall and final cash terms not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "vehiclePrice": 38408,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller detail lists heated and ventilated front bucket seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact first-party retail detail advertises Genesis Certified Pre-Owned; program participation, warranty terms and stock to confirm."
+      },
+      "id": "5NMMCET16RH002732"
+    },
+    {
+      "vin": "5NMMCET18SH004228",
+      "name": "2025 Genesis Electrified GV70 Advanced · Norm Reeves Genesis of Irvine",
+      "dealer": "Norm Reeves Genesis of Irvine",
+      "price": 45830,
+      "miles": 10007,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.genesisofirvine.com/inventory/certified-used-2025-genesis-electrified-gv70-advanced-awd-4d-sport-utility-5nmmcet18sh004228/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2025,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Current seller total includes $85 documentation and $37 electronic filing; excludes taxes/government and finance charges. Offer expires end of business day. Above DCAP cap; retained for other routes. Exact VIN, roster branch phone matched in prior audit; stock/title/recall and final cash terms not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "vehiclePrice": 45708,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller lists heated/ventilated front and heated second-row seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact first-party retail detail advertises Genesis Certified Pre-Owned; program participation, warranty terms and stock to confirm."
+      },
+      "id": "5NMMCET18SH004228"
+    },
+    {
+      "vin": "5NMMCET18TH006434",
+      "name": "2026 Genesis Electrified GV70 19 · Norm Reeves Genesis of Irvine",
+      "dealer": "Norm Reeves Genesis of Irvine",
+      "price": 47430,
+      "miles": 6062,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.genesisofirvine.com/inventory/certified-used-2026-genesis-electrified-gv70-19-awd-4d-sport-utility-5nmmcet18th006434/",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2026,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Current seller total includes $85 documentation and $37 electronic filing; excludes taxes/government and finance charges. Offer expires end of business day. Above DCAP cap; retained for other routes. Exact VIN, roster branch phone matched in prior audit; stock/title/recall and final cash terms not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "vehiclePrice": 47308,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller detail explicitly lists heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact first-party retail detail advertises Genesis Certified Pre-Owned; program participation, warranty terms and stock to confirm."
+      },
+      "id": "5NMMCET18TH006434"
+    },
+    {
+      "vin": "WBY33HD02SFU88153",
+      "name": "2025 BMW i4 M50 · Carster Huntington Beach",
+      "dealer": "Carster Huntington Beach",
+      "price": 52998,
+      "miles": 6791,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.carstercars.com/pre-owned-cars/detail/2025-BMW-i4/1541632",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2025,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock SFU88153; exceeds DCAP price cap. Daily special excludes $85 doc, $33 filing and other listed fees/options/tax; confirm EV smog exemption and final cash price. Seller detail and current roster branch inventory matched.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail lists heated front seat(s)."
+      },
+      "id": "WBY33HD02SFU88153"
+    },
+    {
+      "vin": "1C4JJXP65NW279454",
+      "name": "2022 Jeep Wrangler 4xe Unlimited Sahara · Carster Huntington Beach",
+      "dealer": "Carster Huntington Beach",
+      "price": 19008,
+      "miles": 105309,
+      "drive": "4WD",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "route": "direct",
+      "href": "https://www.carstercars.com/pre-owned-cars/detail/2022-Jeep-Wrangler-4xe/1616140",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2022,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock NW279454. Conservative dealer mileage 105,309 (third-party lower), above DCAP limit. Day-limited special excludes doc, filing, potential smog and other fees/tax; verify recall and title.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "mileageExcluded": true,
+      "id": "1C4JJXP65NW279454"
+    },
+    {
+      "vin": "WBAJA9C04LCD33306",
+      "name": "2020 BMW 530e iPerformance · EpikSun Motors La Mesa",
+      "dealer": "EpikSun Motors La Mesa",
+      "price": 19130,
+      "miles": 76350,
+      "drive": "RWD",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "route": "direct",
+      "href": "https://www.epiksunmotors.com/pre-owned-cars/detail/2020-BMW-5-Series/1599424",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2020,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock D33306, dealer total includes $85 doc and $50 smog; current 76,350 miles exceeds DCAP cap. Certain external lenders incur $995 processing fee, bank/card transactions 3% per seller. Exact roster phone 858-222-2223; stock/title/recall and cash terms unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "vehiclePrice": 18995,
+      "mileageExcluded": true,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated front seats."
+      },
+      "id": "WBAJA9C04LCD33306"
+    },
+    {
+      "vin": "5YJSA1E6XNF460428",
+      "name": "2022 Tesla Model S Plaid · Feel Good Motors Hawthorne",
+      "dealer": "Feel Good Motors Hawthorne",
+      "price": 54995,
+      "miles": 51859,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.feelgoodmotors.com/details/used-2022-tesla-model-s/135366061",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2022,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock NF460428, current seller detail and same-day marketplace match mileage/branch. Over DCAP cap; listing includes broader options. Dealer lists 257 archive records vs CarGurus 26; physical stock unconfirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller description lists heated front/rear seats, ventilated front."
+      },
+      "id": "5YJSA1E6XNF460428"
+    },
+    {
+      "vin": "5YJYGDED7MF109483",
+      "name": "2021 Tesla Model Y Standard Range · Feel Good Motors Hawthorne",
+      "dealer": "Feel Good Motors Hawthorne",
+      "price": 21495,
+      "miles": 73567,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "route": "direct",
+      "href": "https://www.feelgoodmotors.com/details/used-2021-tesla-model-y/123353319",
+      "recall": "unverified",
+      "stage": "watch",
+      "modelYear": 2021,
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "note": "Stock MF109483, first-party detail plus same-day CarGurus exact VIN, mileage and price. Dealer site 257 archive records vs 26 marketplace; physical stock/title/recall/terms unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "crawl": "today",
+        "evidence": "Exact VIN on current first-party listing and public inventory; physical stock, title and program approval not verified."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller description lists heated front and rear seats."
+      },
+      "id": "5YJYGDED7MF109483"
     }
   ],
   "audit": [
