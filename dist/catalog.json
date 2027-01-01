@@ -16483,6 +16483,212 @@
       },
       "towEquipment": "Max Trailer Tow Package; Pro Power Onboard 9.6kw advertised; verify functioning outlet/tow rating.",
       "id": "1FTVW3LKXRWG20173"
+    },
+    {
+      "vin": "KM8KM4DE9RU335401",
+      "name": "2024 Hyundai IONIQ 5 SE · Pedder Hyundai of Moreno Valley",
+      "dealer": "Pedder Hyundai of Moreno Valley",
+      "price": 19888,
+      "vehiclePrice": 19766,
+      "miles": 49507,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "suv",
+      "modelYear": 2024,
+      "href": "https://hyundaiofmorenovalley.com/inventory/Used-2024-Hyundai-IONIQ_5-SE-KM8KM4DE9RU335401",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock P1646; group inventory $19,888 vs exact detail $19,882, higher provisional price; original Premier Hyundai location confirmed 27500 Eucalyptus Ave, dealership sold to Pedder; current DCAP contract must be confirmed, provisional route. Price expires end of day, $85 doc and $37 filing included. Actual stock, title and exact recall status unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://hyundaiofmorenovalley.com/inventory/Used-2024-Hyundai-IONIQ_5-SE-KM8KM4DE9RU335401",
+        "evidence": "Exact public seller detail and current inventory evidence; physical stock and sale not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer detail advertises heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Current inventory labels certified; exact detail describes Hyundai Certified Used Vehicles benefits."
+      },
+      "id": "KM8KM4DE9RU335401"
+    },
+    {
+      "vin": "KM8KM4DBXRU277823",
+      "name": "2024 Hyundai IONIQ 5 SE Standard Range · Pedder Hyundai of Moreno Valley",
+      "dealer": "Pedder Hyundai of Moreno Valley",
+      "price": 21828,
+      "vehiclePrice": 21706,
+      "miles": 23354,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "suv",
+      "modelYear": 2024,
+      "href": "https://hyundaiofmorenovalley.com/inventory/Used-2024-Hyundai-IONIQ_5-SE_Standard_Range-KM8KM4DBXRU277823",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock P1598; exact detail $21,828; original Premier Hyundai location confirmed 27500 Eucalyptus Ave, dealership sold to Pedder; current DCAP contract must be confirmed, provisional route. Price expires end of day, $85 doc and $37 filing included. Actual stock, title and exact recall status unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://hyundaiofmorenovalley.com/inventory/Used-2024-Hyundai-IONIQ_5-SE_Standard_Range-KM8KM4DBXRU277823",
+        "evidence": "Exact public seller detail and current inventory evidence; physical stock and sale not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer detail advertises heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact detail advertises Hyundai Certified Used Vehicles."
+      },
+      "id": "KM8KM4DBXRU277823"
+    },
+    {
+      "vin": "KM8HB3A74RU014494",
+      "name": "2024 Hyundai Kona Electric SE · Pedder Hyundai of Moreno Valley",
+      "dealer": "Pedder Hyundai of Moreno Valley",
+      "price": 19660,
+      "vehiclePrice": 19538,
+      "miles": 29893,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "suv",
+      "modelYear": 2024,
+      "href": "https://hyundaiofmorenovalley.com/inventory/Used-2024-Hyundai-Kona_Electric-SE-KM8HB3A74RU014494",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock P1655; exact detail $19,660; original Premier Hyundai location confirmed 27500 Eucalyptus Ave, dealership sold to Pedder; current DCAP contract must be confirmed, provisional route. Price expires end of day, $85 doc and $37 filing included. Actual stock, title and exact recall status unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://hyundaiofmorenovalley.com/inventory/Used-2024-Hyundai-Kona_Electric-SE-KM8HB3A74RU014494",
+        "evidence": "Exact public seller detail and current inventory evidence; physical stock and sale not confirmed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact detail advertises Hyundai Certified Used Vehicles."
+      },
+      "id": "KM8HB3A74RU014494"
+    },
+    {
+      "vin": "KM8HC3A63SU018742",
+      "name": "2025 Hyundai Kona Electric SEL · Pedder Hyundai of Moreno Valley",
+      "dealer": "Pedder Hyundai of Moreno Valley",
+      "price": 24826,
+      "vehiclePrice": 24704,
+      "miles": 11304,
+      "drive": "FWD",
+      "powertrain": "EV",
+      "kind": "suv",
+      "modelYear": 2025,
+      "href": "https://hyundaiofmorenovalley.com/inventory/Used-2025-Hyundai-Kona_Electric-SEL-KM8HC3A63SU018742",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock P1658; exact detail $24,826; original Premier Hyundai location confirmed 27500 Eucalyptus Ave, dealership sold to Pedder; current DCAP contract must be confirmed, provisional route. Price expires end of day, $85 doc and $37 filing included. Actual stock, title and exact recall status unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://hyundaiofmorenovalley.com/inventory/Used-2025-Hyundai-Kona_Electric-SEL-KM8HC3A63SU018742",
+        "evidence": "Exact public seller detail and current inventory evidence; physical stock and sale not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer detail advertises heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact detail advertises Hyundai Certified Used Vehicles."
+      },
+      "id": "KM8HC3A63SU018742"
+    },
+    {
+      "vin": "1V2HMPE8XPC016101",
+      "name": "2023 Volkswagen ID.4 Pro S Plus · Hansel Volkswagen Santa Rosa",
+      "dealer": "Hansel Volkswagen Santa Rosa",
+      "price": 23010,
+      "vehiclePrice": 22888,
+      "miles": 40633,
+      "drive": "RWD",
+      "powertrain": "EV",
+      "kind": "suv",
+      "modelYear": 2023,
+      "href": "https://www.hanselvolkswagen.com/viewdetails/cpo/1v2hmpe8xpc016101/2023-volkswagen-id-4-sport-utility?type=finance",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock VU42764; seller current inventory 40,633mi vs detail 40,628mi; $22,888 + $85 document/$37 filing. Manufacturer CPO advertised. Actual stock, title and exact recall status unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.hanselvolkswagen.com/viewdetails/cpo/1v2hmpe8xpc016101/2023-volkswagen-id-4-sport-utility?type=finance",
+        "evidence": "Exact public seller detail and current inventory evidence; physical stock and sale not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer detail advertises heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail states Volkswagen Certified; stock VU42764."
+      },
+      "id": "1V2HMPE8XPC016101"
+    },
+    {
+      "vin": "JHMZC5F12MC000225",
+      "name": "2021 Honda Clarity Plug-in Hybrid · 209 Motors Stockton",
+      "dealer": "209 Motors Stockton",
+      "price": 25139,
+      "vehiclePrice": 25069,
+      "miles": 47742,
+      "drive": "FWD",
+      "powertrain": "PHEV",
+      "kind": "PHEV",
+      "modelYear": 2021,
+      "href": "https://www.asncars.com/VehDetail.aspx?dlr1=153&radius=50&stk1=51914&wsid=0&zip=95240",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock 51914; dealer-controlled ASN inventory confirms 438 N Wilson Way and roster phone. $25,069 advertised with unclear fee inclusion plus $70 doc disclaimer; conservative provisional total $25,139, emission fee may apply. Internet price expires Dec 31, recheck before purchase. Actual stock, title and exact recall status unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.asncars.com/VehDetail.aspx?dlr1=153&radius=50&stk1=51914&wsid=0&zip=95240",
+        "evidence": "Exact public seller detail and current inventory evidence; physical stock and sale not confirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer detail advertises heated seats."
+      },
+      "id": "JHMZC5F12MC000225"
     }
   ],
   "audit": [
@@ -18550,7 +18756,10 @@
     {
       "name": "Premier Hyundai Moreno Valley",
       "href": "https://hyundaiofmorenovalley.com/collections/used-inventory",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2026-12-31",
+      "count": 4,
+      "evidence": "Former Premier Hyundai branch roster phone 909-316-0101 tied to 27500 Eucalyptus Ave; seller's current Pedder Hyundai site lists same address and seller transaction announcement confirms change of ownership. Four exact current branch EV VINs verified, but 546-result group grid includes multiple locations. Current DCAP contract, branch-only inventory count and pagination unconfirmed."
     },
     {
       "name": "Event Motoring San Diego",
@@ -18979,9 +19188,9 @@
     "total": 570,
     "logged": 570,
     "full": 161,
-    "partial": 355,
+    "partial": 356,
     "service": 2,
-    "unresolved": 47,
+    "unresolved": 46,
     "duplicates": 5,
     "date": "2026-12-31"
   },
