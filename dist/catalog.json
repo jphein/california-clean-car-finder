@@ -11035,12 +11035,12 @@
       "vin": "JN1CF0BB4RM737866",
       "name": "2024 Nissan Ariya Engage e-4ORCE · Mossy Toyota San Diego",
       "dealer": "Mossy Toyota San Diego",
-      "price": 20047,
-      "vehiclePrice": 19925,
+      "price": 19957,
+      "vehiclePrice": 19835,
       "miles": 38945,
       "drive": "AWD",
-      "href": "https://www.mossynissan.com/inventory/used/nissan/ariya/used-2024-nissan-ariya-engage-e-4orce-in-san-diego-ca-jn1cf0bb4rm737866",
-      "note": "Stock T3993U, actual Mossy Toyota branch on group detail. Price expiry Dec29 so confirm current cash. Heated seats/rears advertised. Exact recall/title/stock/program acceptance remain unverified.",
+      "href": "https://www.mossytoyota.com/inventory/used/nissan/ariya/used-2024-nissan-ariya-engage-e-4orce-in-san-diego-jn1cf0bb4rm737866",
+      "note": "Stock T3993U, exact Mossy Toyota San Diego branch on group and direct seller pages. Dec31 exact direct price $19,835 + $85 doc + $37 filing, expires Dec31. Heated front/rear advertised. Prior Dec31 NHTSA exact VIN zero unrepaired recalls; title, stock, price and transaction approval unverified.",
       "route": "direct",
       "powertrain": "EV",
       "kind": "EV",
@@ -11048,11 +11048,12 @@
       "availability": "advertised",
       "stage": "watch",
       "recall": "none-shown",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "availabilityAudit": {
         "state": "indexed",
-        "checked": "2026-12-30",
-        "evidence": "Dealer index/detail evidence; confirm current price and physical stock."
+        "checked": "2026-12-31",
+        "source": "https://www.mossytoyota.com/inventory/used/nissan/ariya/used-2024-nissan-ariya-engage-e-4orce-in-san-diego-jn1cf0bb4rm737866",
+        "evidence": "Dec31 direct seller detail exact VIN and current advertised price; not physical stock confirmation."
       },
       "heatedSeats": {
         "state": "advertised",
@@ -15017,6 +15018,496 @@
       },
       "note": "Stock PA036689PLC. Original model inventory $20,995 plus $59 emissions testing, $85 doc, $37 electronic. Exact VIN detail advertises heated front and rear seats. Branch not on roster; potential broker acceptance only. Verify EV smog fee, title, recall and physical stock.",
       "id": "JTMABABA4PA036689"
+    },
+    {
+      "vin": "JTMABABA6PA027895",
+      "name": "2023 Subaru Solterra Premium · Kearny Mesa Subaru San Diego",
+      "dealer": "Kearny Mesa Subaru San Diego",
+      "price": 16121,
+      "vehiclePrice": 15999,
+      "miles": 40054,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.kearnymesasubaru.com/inventory/used-2023-subaru-solterra-premium-awd-4d-sport-utility-jtmababa6pa027895/",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.kearnymesasubaru.com/inventory/used-2023-subaru-solterra-premium-awd-4d-sport-utility-jtmababa6pa027895/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock LR48128X; fresh exact detail and public inventory agree. Exact branch 4797 Convoy St, not on printed DCAP roster; provisional broker or dealer enrollment only. $85 doc + $37 filing included in displayed total; day-limited. Confirm physical stock, fees, title and recalls. Heated seats not established by this VIN detail.",
+      "id": "JTMABABA6PA027895"
+    },
+    {
+      "vin": "JTMABABA2PA034021",
+      "name": "2023 Subaru Solterra Premium · Kearny Mesa Subaru San Diego",
+      "dealer": "Kearny Mesa Subaru San Diego",
+      "price": 16121,
+      "vehiclePrice": 15999,
+      "miles": 52386,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.kearnymesasubaru.com/inventory/used-2023-subaru-solterra-premium-awd-4d-sport-utility-jtmababa2pa034021/",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.kearnymesasubaru.com/inventory/used-2023-subaru-solterra-premium-awd-4d-sport-utility-jtmababa2pa034021/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock LR48137; fresh exact detail and public inventory agree. Exact branch 4797 Convoy St, not on printed DCAP roster; provisional broker or dealer enrollment only. $85 doc + $37 filing included in displayed total; day-limited. Confirm physical stock, fees, title and recalls. Heated seats not established by this VIN detail.",
+      "id": "JTMABABA2PA034021"
+    },
+    {
+      "vin": "JTMABABA2PA031796",
+      "name": "2023 Subaru Solterra Touring · Kearny Mesa Subaru San Diego",
+      "dealer": "Kearny Mesa Subaru San Diego",
+      "price": 21961,
+      "vehiclePrice": 21839,
+      "miles": 42002,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.kearnymesasubaru.com/inventory/used-2023-subaru-solterra-touring-awd-4d-sport-utility-jtmababa2pa031796/",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.kearnymesasubaru.com/inventory/used-2023-subaru-solterra-touring-awd-4d-sport-utility-jtmababa2pa031796/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock PA031796; exact used inventory and detail agree. Exact branch 4797 Convoy St, not on printed DCAP roster; provisional broker or dealer enrollment only. $85 doc + $37 filing included in displayed total; day-limited. Confirm physical stock, fees, title and recalls.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer detail advertises heated/ventilated front seats and heated rear seats."
+      },
+      "id": "JTMABABA2PA031796"
+    },
+    {
+      "vin": "JTMABABA0PA035474",
+      "name": "2023 Subaru Solterra Limited · Kearny Mesa Subaru San Diego",
+      "dealer": "Kearny Mesa Subaru San Diego",
+      "price": 20226,
+      "vehiclePrice": 20104,
+      "miles": 39363,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.kearnymesasubaru.com/inventory/certified-used-2023-subaru-solterra-limited-awd-4d-sport-utility-jtmababa0pa035474/",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.kearnymesasubaru.com/inventory/certified-used-2023-subaru-solterra-limited-awd-4d-sport-utility-jtmababa0pa035474/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock LR48148X; current detail and combined inventory identify Subaru CPO. Exact branch 4797 Convoy St, not on printed DCAP roster; provisional broker or dealer enrollment only. $85 doc + $37 filing included in displayed total; day-limited. Confirm physical stock, fees, title and recalls.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Dealer exact detail lists heated seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Dealer exact detail and combined inventory advertise Subaru certified pre-owned; verify manufacturer warranty."
+      },
+      "id": "JTMABABA0PA035474"
+    },
+    {
+      "vin": "JTMABABA0PA031148",
+      "name": "2023 Subaru Solterra Touring · Kearny Mesa Subaru San Diego",
+      "dealer": "Kearny Mesa Subaru San Diego",
+      "price": 22376,
+      "vehiclePrice": 22254,
+      "miles": 27321,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.kearnymesasubaru.com/inventory/used-2023-subaru-solterra-touring-awd-4d-sport-utility-jtmababa0pa031148/",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.kearnymesasubaru.com/inventory/used-2023-subaru-solterra-touring-awd-4d-sport-utility-jtmababa0pa031148/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock LRA031148; combined inventory and exact detail advertise CPO. Exact branch 4797 Convoy St, not on printed DCAP roster; provisional broker or dealer enrollment only. $85 doc + $37 filing included in displayed total; day-limited. Confirm physical stock, fees, title and recalls.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Dealer VIN-specific description advertises heated and ventilated front seats and heated rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Dealer exact detail and inventory advertise certified pre-owned; verify manufacturer warranty."
+      },
+      "id": "JTMABABA0PA031148"
+    },
+    {
+      "vin": "JTMABABA8PA016624",
+      "name": "2023 Subaru Solterra Premium · Dalton Subaru National City",
+      "dealer": "Dalton Subaru National City",
+      "price": 18891,
+      "vehiclePrice": 18769,
+      "miles": 40662,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://subarudalton.com/inventory/Used-2023-Subaru-Solterra-Premium-JTMABABA8PA016624",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://subarudalton.com/inventory/Used-2023-Subaru-Solterra-Premium-JTMABABA8PA016624",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock S3572P; exact dealer 2829 National City Blvd; $19,878 less $1,109 discount + $85 doc + $37 filing. Unlisted branch; broker or enrollment provisional. Verify actual stock, title, warranty, recall and current price.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller lists heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Seller describes this VIN as certified pre-owned; manufacturer certification scope and warranty need confirmation."
+      },
+      "id": "JTMABABA8PA016624"
+    },
+    {
+      "vin": "JN1CF0BB7RM737702",
+      "name": "2024 Nissan Ariya Engage e-4ORCE · Mossy Nissan Kearny Mesa San Diego",
+      "dealer": "Mossy Nissan Kearny Mesa San Diego",
+      "price": 21998,
+      "vehiclePrice": 21876,
+      "miles": 19071,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.mossy.com/inventory/2024-nissan-ariya-engage-e-4orce-JN1CF0BB7RM737702",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.mossy.com/inventory/2024-nissan-ariya-engage-e-4orce-JN1CF0BB7RM737702",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock 850654; group exact detail identifies Mossy Nissan Kearny Mesa, 8104 Clairemont Mesa Blvd, roster-listed; current branded inventory $21,876 + $85 doc + $37 filing, group price expiry Dec. 30; refresh before purchase. Confirm branch, VIN recalls, title and program acceptance.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact group detail advertises heated front and rear seats."
+      },
+      "id": "JN1CF0BB7RM737702"
+    },
+    {
+      "vin": "JN1CF0BB6RM736878",
+      "name": "2024 Nissan Ariya Engage e-4ORCE · Mossy Nissan Chula Vista",
+      "dealer": "Mossy Nissan Chula Vista",
+      "price": 21099,
+      "vehiclePrice": 20977,
+      "miles": 26384,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.mossynissan.com/inventory/used/nissan/ariya/certified-2024-nissan-ariya-engage-e-4orce-in-san-diego-ca-jn1cf0bb6rm736878",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.mossynissan.com/inventory/used/nissan/ariya/certified-2024-nissan-ariya-engage-e-4orce-in-san-diego-ca-jn1cf0bb6rm736878",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock 851376; group exact detail names Chula Vista (1885 Auto Park Place), not Kearny Mesa or other group branches. Unlisted; broker or dealer enrollment provisional. $20,977 plus $122 fees expires Dec31. Nissan certified claimed, confirm EV warranty, title and recalls.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact listing advertises heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact group detail advertises Nissan Certified; verify specific EV warranty terms."
+      },
+      "id": "JN1CF0BB6RM736878"
+    },
+    {
+      "vin": "JN1CF0BB7PM705233",
+      "name": "2023 Nissan Ariya Engage e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 20076,
+      "vehiclePrice": 19991,
+      "miles": 19480,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofirvine.com/inventory/Used-2023-Nissan-ARIYA-ENGAGE-JN1CF0BB7PM705233/",
+      "route": "other",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.nissanofirvine.com/inventory/Used-2023-Nissan-ARIYA-ENGAGE-JN1CF0BB7PM705233/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock 4124; current first-party model inventory advertises price, mileage and Nissan CPO, exact detail may use generic Used heading. Confirm certification and current price (includes $85 doc). No confirmed DCAP route: seller explicitly declines brokers and branch is unlisted. Physical stock, title and recalls unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN detail lists heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Current Nissan of Irvine model inventory advertises Certified Used with Nissan CPO graphic; exact detail uses generic Used heading; confirm certification."
+      },
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2026-12-31",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer public price terms explicitly state no sales to dealers, brokers, or exporters; exact Irvine Nissan branch is absent from DCAP roster."
+      },
+      "id": "JN1CF0BB7PM705233"
+    },
+    {
+      "vin": "JN1CF0BB2PM708217",
+      "name": "2023 Nissan Ariya Engage e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 21076,
+      "vehiclePrice": 20991,
+      "miles": 24338,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofirvine.com/inventory/Used-2023-Nissan-ARIYA-ENGAGE-JN1CF0BB2PM708217/",
+      "route": "other",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.nissanofirvine.com/inventory/Used-2023-Nissan-ARIYA-ENGAGE-JN1CF0BB2PM708217/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock 4131; current first-party model inventory advertises price, mileage and Nissan CPO, exact detail may use generic Used heading. Confirm certification and current price (includes $85 doc). No confirmed DCAP route: seller explicitly declines brokers and branch is unlisted. Physical stock, title and recalls unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN detail lists heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Current Nissan of Irvine model inventory advertises Certified Used with Nissan CPO graphic; exact detail uses generic Used heading; confirm certification."
+      },
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2026-12-31",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer public price terms explicitly state no sales to dealers, brokers, or exporters; exact Irvine Nissan branch is absent from DCAP roster."
+      },
+      "id": "JN1CF0BB2PM708217"
+    },
+    {
+      "vin": "JN1CF0BB0PM710113",
+      "name": "2023 Nissan Ariya Engage e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 21076,
+      "vehiclePrice": 20991,
+      "miles": 28280,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.nissanofirvine.com/inventory/Used-2023-Nissan-ARIYA-ENGAGE-JN1CF0BB0PM710113/",
+      "route": "other",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.nissanofirvine.com/inventory/Used-2023-Nissan-ARIYA-ENGAGE-JN1CF0BB0PM710113/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock 4133; current first-party model inventory advertises price, mileage and Nissan CPO, exact detail may use generic Used heading. Confirm certification and current price (includes $85 doc). No confirmed DCAP route: seller explicitly declines brokers and branch is unlisted. Physical stock, title and recalls unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN detail lists heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Current Nissan of Irvine model inventory advertises Certified Used with Nissan CPO graphic; exact detail uses generic Used heading; confirm certification."
+      },
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2026-12-31",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer public price terms explicitly state no sales to dealers, brokers, or exporters; exact Irvine Nissan branch is absent from DCAP roster."
+      },
+      "id": "JN1CF0BB0PM710113"
+    },
+    {
+      "vin": "JN1DF0BB6RM737498",
+      "name": "2024 Nissan Ariya Evolve+ e-4ORCE · Nissan of Irvine",
+      "dealer": "Nissan of Irvine",
+      "price": 26076,
+      "vehiclePrice": 25991,
+      "miles": 19959,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.nissanofirvine.com/inventory/Used-2024-Nissan-ARIYA-EVOLVE%2B-JN1DF0BB6RM737498/",
+      "route": "other",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.nissanofirvine.com/inventory/Used-2024-Nissan-ARIYA-EVOLVE%2B-JN1DF0BB6RM737498/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock 4101; current first-party model inventory advertises price, mileage and Nissan CPO, exact detail may use generic Used heading. Confirm certification and current price (includes $85 doc). No confirmed DCAP route: seller explicitly declines brokers and branch is unlisted. Physical stock, title and recalls unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN detail lists heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Current Nissan of Irvine model inventory advertises Certified Used with Nissan CPO graphic; exact detail uses generic Used heading; confirm certification."
+      },
+      "brokerRefusal": {
+        "state": "seller-declines",
+        "checked": "2026-12-31",
+        "source": "https://www.nissanofirvine.com/inventory/used-nissan-ariya/",
+        "evidence": "Dealer public price terms explicitly state no sales to dealers, brokers, or exporters; exact Irvine Nissan branch is absent from DCAP roster."
+      },
+      "id": "JN1DF0BB6RM737498"
+    },
+    {
+      "vin": "1FTVW1EL8PWG19014",
+      "name": "2023 Ford F-150 Lightning Lariat · Aaron Ford of Lake Elsinore",
+      "dealer": "Aaron Ford of Lake Elsinore",
+      "price": 48176,
+      "vehiclePrice": 48054,
+      "miles": 29598,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "href": "https://www.aaronfordoflakeelsinore.com/used/Ford/2023-Ford-F-150-Lightning-42b1ef0eac183e02992f4da660657d2f.htm",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.aaronfordoflakeelsinore.com/used/Ford/2023-Ford-F-150-Lightning-42b1ef0eac183e02992f4da660657d2f.htm",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock 602450B; $48,054 + $85 doc + $37 filing, exceeds $45k DCAP vehicle-price screen; retain for other incentive comparison. Unlisted seller; personal-use price terms, confirm any broker acceptance. Max Trailer Tow and Tow Technology Package advertised, not exact tow rating or operating 240V outlet. Title, physical stock and recalls unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer spec lists heated driver and passenger seats."
+      },
+      "towEquipment": "Dealer lists Max Trailer Tow and Tow Technology Package; 9.6 kW/240 V outlet and actual towing rating require VIN-specific confirmation.",
+      "id": "1FTVW1EL8PWG19014"
+    },
+    {
+      "vin": "1FTVW1EL8NWG15946",
+      "name": "2022 Ford F-150 Lightning Lariat · Capistrano Ford (Tuttle-Click group)",
+      "dealer": "Capistrano Ford (Tuttle-Click group)",
+      "price": 45060,
+      "vehiclePrice": 44888,
+      "miles": 56839,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2022,
+      "href": "https://www.tuttleclickford.com/inventory/used-2022-ford-f-150-lightning-lariat-awd-4-door-crew-cab-short-bed-truck-1ftvw1el8nwg15946/",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.tuttleclickford.com/inventory/used-2022-ford-f-150-lightning-lariat-awd-4-door-crew-cab-short-bed-truck-1ftvw1el8nwg15946/",
+        "evidence": "Exact VIN in seller's public detail or inventory; advertised listing only. Stock, title, current price, recall and transaction not confirmed."
+      },
+      "note": "Stock SP308035. Group detailed description identifies Capistrano Ford, San Juan Capistrano, not roster-listed Irvine branch. Standard 98 kWh battery advertised. $44,888 + $172 advertised fees including smog line; EV fee applicability and DCAP total limit require confirmation. Transfer, title, recalls and sale unverified.",
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact VIN listing advertises heated/cooled leather seats."
+      },
+      "towEquipment": "Hitch and tow package advertised; 2022 Lariat 9.6 kW standard by model specs; confirm original sticker and actual 240 V outlet.",
+      "id": "1FTVW1EL8NWG15946"
     }
   ],
   "audit": [
