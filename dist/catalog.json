@@ -15966,6 +15966,523 @@
         "evidence": "Exact VIN present in dealer public inventory and matching detail; physical stock not confirmed."
       },
       "id": "1G1FZ6S06P4110868"
+    },
+    {
+      "vin": "JN1CF0BB2PM707195",
+      "name": "2023 Nissan Ariya Engage e-4ORCE AWD · IE Motors Direct, Montclair",
+      "dealer": "IE Motors Direct, Montclair",
+      "price": 16984,
+      "vehiclePrice": 16899,
+      "miles": 28605,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.iemotorsdirect.com/pre-owned-cars/detail/2023-Nissan-ARIYA/1589319",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock PM707195; $16,899 plus $85 document fee, other filing/emissions included per seller; no roster match for exact branch. Broker acceptance, stock, title and recall unverified. Actual sale, title and exact recall status not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.iemotorsdirect.com/pre-owned-cars/detail/2023-Nissan-ARIYA/1589319",
+        "evidence": "Exact VIN dealer detail provides advertised price and mileage; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer detail advertises heated front and rear seats."
+      },
+      "id": "JN1CF0BB2PM707195"
+    },
+    {
+      "vin": "JTMABABA0PA023518",
+      "name": "2023 Subaru Solterra Limited · Westcoast Auto Sales, Montclair",
+      "dealer": "Westcoast Auto Sales, Montclair",
+      "price": 19184,
+      "miles": 31060,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.westcoastauto.com/pre-owned-cars/detail/2023-Subaru-Solterra/1613007",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock 24611; WCA advertised total $19,184 includes doc fee, discount and applicable emission charge; tax and DMV fees excluded. Dealer not roster-listed; broker acceptance, stock, title and recall unverified. Actual sale, title and exact recall status not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.westcoastauto.com/pre-owned-cars/detail/2023-Subaru-Solterra/1613007",
+        "evidence": "Exact VIN dealer detail provides advertised price and mileage; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer spec lists heated front and rear seats."
+      },
+      "id": "JTMABABA0PA023518"
+    },
+    {
+      "vin": "JTMABABA7RA082567",
+      "name": "2024 Subaru Solterra Premium · Spreen Acura (Riverside listing)",
+      "dealer": "Spreen Acura (Riverside listing)",
+      "price": 26578,
+      "vehiclePrice": 26456,
+      "miles": 14232,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2024,
+      "href": "https://www.spreenacura.com/inventory/used-2024-subaru-solterra-premium-awd-sport-utility-jtmababa7ra082567/",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock 260631-1; $26,456 + $85 doc and $37 filing. Dealer site says Riverside while description refers to San Bernardino; confirm physical branch, seller and DCAP route. No exact roster match for Spreen Acura; not grant approved. Stock/title/recalls unverified. Actual sale, title and exact recall status not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.spreenacura.com/inventory/used-2024-subaru-solterra-premium-awd-sport-utility-jtmababa7ra082567/",
+        "evidence": "Exact VIN dealer detail provides advertised price and mileage; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer lists heated driver and front passenger seats."
+      },
+      "id": "JTMABABA7RA082567"
+    },
+    {
+      "vin": "JTMABABA4PA035459",
+      "name": "2023 Subaru Solterra Limited · DCH Subaru of Riverside",
+      "dealer": "DCH Subaru of Riverside",
+      "price": 20451,
+      "vehiclePrice": 20329,
+      "miles": 29115,
+      "drive": "AWD",
+      "powertrain": "EV",
+      "kind": "EV",
+      "modelYear": 2023,
+      "href": "https://www.dchsubaruofriverside.com/certified/Subaru/2023-Subaru-Solterra-riverside-ca-107e5922ac1847f9f6c36756dd8fc2b2.htm",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock PA035459P; KBB retail $21,340 less $1,011 discount + $85 doc/$37 filing = $20,451. This exact Riverside branch is absent from DCAP roster (DCH Thousand Oaks is separate). Actual stock, broker acceptance, title and recall unverified. Actual sale, title and exact recall status not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.dchsubaruofriverside.com/certified/Subaru/2023-Subaru-Solterra-riverside-ca-107e5922ac1847f9f6c36756dd8fc2b2.htm",
+        "evidence": "Exact VIN dealer detail provides advertised price and mileage; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer lists heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer listing advertises Subaru Certified Pre-Owned with 152-point inspection and manufacturer warranty."
+      },
+      "id": "JTMABABA4PA035459"
+    },
+    {
+      "vin": "1FTVW1EL2PWG23074",
+      "name": "2023 Ford F-150 Lightning Lariat · Jim Burke Ford Downtown, Bakersfield",
+      "dealer": "Jim Burke Ford Downtown, Bakersfield",
+      "price": 50651,
+      "vehiclePrice": 50470,
+      "miles": 37068,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "href": "https://www.jimburkeford.com/vehicle/1FTVW1EL2PWG23074/Used--2023--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock P22375; $50,470 + $85 doc/$38 filing/$58 emissions fee advertised; verify EV charge applicability. 510A standard-range, 240-mile original EPA and Class IV hitch per seller. Over $45k DCAP cap; retained for other incentives. Actual sale, title and exact recall status not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.jimburkeford.com/vehicle/1FTVW1EL2PWG23074/Used--2023--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
+        "evidence": "Exact VIN dealer detail provides advertised price and mileage; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer description advertises heated/ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Dealer exact VIN heading says Certified Used; manufacturer certification program not independently verified."
+      },
+      "towEquipment": "Class IV trailer hitch and locking rear axle advertised; 9.6kW standard on Lariat by trim; confirm original sticker/outlet function.",
+      "id": "1FTVW1EL2PWG23074"
+    },
+    {
+      "vin": "1FTVW3LKXRWG09948",
+      "name": "2024 Ford F-150 Lightning XLT · Jim Burke Ford Downtown, Bakersfield",
+      "dealer": "Jim Burke Ford Downtown, Bakersfield",
+      "price": 51090,
+      "vehiclePrice": 50910,
+      "miles": 11478,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2024,
+      "href": "https://www.jimburkeford.com/vehicle/1FTVW3LKXRWG09948/Used--2024--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock P22299; $50,910 + $85 doc/$37 filing/$58 emissions fee advertised; verify EV fee applicability. Exceeds $45k DCAP cap; retained for other incentives. Actual sale, title and exact recall status not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.jimburkeford.com/vehicle/1FTVW3LKXRWG09948/Used--2024--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
+        "evidence": "Exact VIN dealer detail provides advertised price and mileage; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer description advertises heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer listing advertises Ford Blue Advantage Blue Certified."
+      },
+      "id": "1FTVW3LKXRWG09948"
+    },
+    {
+      "vin": "1FT6W3L79RWG28720",
+      "name": "2024 Ford F-150 Lightning Flash · Jim Burke Ford Downtown, Bakersfield",
+      "dealer": "Jim Burke Ford Downtown, Bakersfield",
+      "price": 54085,
+      "vehiclePrice": 53905,
+      "miles": 23798,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2024,
+      "href": "https://www.jimburkeford.com/vehicle/1FT6W3L79RWG28720/Used--2024--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Stock T29985; $53,905 + $85 doc/$37 filing/$58 emissions fee advertised; verify EV fee applicability. Exceeds $45k DCAP cap; retained for other incentives. Actual sale, title and exact recall status not confirmed.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.jimburkeford.com/vehicle/1FT6W3L79RWG28720/Used--2024--Ford--F--150_Lightning--Truck_Electric----Bakersfield--CA/",
+        "evidence": "Exact VIN dealer detail provides advertised price and mileage; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact detail lists cloth heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact dealer listing advertises Ford Blue Advantage Blue Certified."
+      },
+      "id": "1FT6W3L79RWG28720"
+    },
+    {
+      "vin": "1FT6W1EV5PWG58262",
+      "name": "2023 Ford F-150 Lightning Pro · Ever Costa Mesa",
+      "dealer": "Ever Costa Mesa",
+      "price": 45999,
+      "miles": 10276,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "href": "https://www.evercars.com/cars/1FT6W1EV5PWG58262",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (today) and current inventory. Advertised detail $45,999. Extended Range Battery; Front Row Heated Seats. Seller's Ever certification is not manufacturer CPO. Above DCAP vehicle price limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FT6W1EV5PWG58262",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail: Front Row Heated Seats."
+      },
+      "id": "1FT6W1EV5PWG58262"
+    },
+    {
+      "vin": "1FTVW1EV2PWG17387",
+      "name": "2023 Ford F-150 Lightning Lariat · Ever Costa Mesa",
+      "dealer": "Ever Costa Mesa",
+      "price": 48999,
+      "miles": 54257,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "href": "https://www.evercars.com/cars/1FTVW1EV2PWG17387",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (2 days ago) and current inventory. Advertised detail $48,999, current list $48,299; higher figure shown pending reconciliation. Dual E-Motor Extended Range Battery; Heated Front and Rear Seats; Tow Technology Package. Seller's Ever certification is not manufacturer CPO. Above DCAP vehicle price limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW1EV2PWG17387",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail: Heated Front and Rear Seats."
+      },
+      "towEquipment": "Tow Technology Package advertised; verify functioning outlet/tow rating.",
+      "id": "1FTVW1EV2PWG17387"
+    },
+    {
+      "vin": "1FTVW1EV0PWG01382",
+      "name": "2023 Ford F-150 Lightning Lariat · Ever San Diego",
+      "dealer": "Ever San Diego",
+      "price": 46699,
+      "miles": 62742,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "href": "https://www.evercars.com/cars/1FTVW1EV0PWG01382",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (2 days ago) and current inventory. Advertised detail $46,699. Extended Range Battery. Seller's Ever certification is not manufacturer CPO. Above DCAP vehicle price limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW1EV0PWG01382",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "id": "1FTVW1EV0PWG01382"
+    },
+    {
+      "vin": "1FTVW3LK2RWG27957",
+      "name": "2024 Ford F-150 Lightning XLT · Ever Costa Mesa",
+      "dealer": "Ever Costa Mesa",
+      "price": 48999,
+      "miles": 12953,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2024,
+      "href": "https://www.evercars.com/cars/1FTVW3LK2RWG27957",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (2 weeks ago) and current inventory. Advertised detail $48,999, current list $48,799; higher figure shown pending reconciliation. Standard Range Battery; Heated Front Seats. Seller's Ever certification is not manufacturer CPO. Above DCAP vehicle price limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW3LK2RWG27957",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail: Heated Front Seats."
+      },
+      "id": "1FTVW3LK2RWG27957"
+    },
+    {
+      "vin": "1FTVW3LK3RWG28941",
+      "name": "2024 Ford F-150 Lightning XLT · Ever Costa Mesa",
+      "dealer": "Ever Costa Mesa",
+      "price": 47999,
+      "miles": 24798,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2024,
+      "href": "https://www.evercars.com/cars/1FTVW3LK3RWG28941",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (yesterday) and current inventory. Advertised detail $47,999. 9.6 kW Pro Power Onboard; Max Trailer Tow Package. Seller's Ever certification is not manufacturer CPO. Above DCAP vehicle price limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW3LK3RWG28941",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "towEquipment": "9.6 kW Pro Power Onboard; Max Trailer Tow Package advertised; verify functioning outlet/tow rating.",
+      "id": "1FTVW3LK3RWG28941"
+    },
+    {
+      "vin": "1FTVW3LK6RWG09137",
+      "name": "2024 Ford F-150 Lightning XLT · Ever San Francisco",
+      "dealer": "Ever San Francisco",
+      "price": 45299,
+      "miles": 22190,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2024,
+      "href": "https://www.evercars.com/cars/1FTVW3LK6RWG09137",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (today) and current inventory. Advertised detail $45,299. Standard Range Battery; Pro Power Onboard - 9.6 KW; Max Trailer Tow Package. Seller's Ever certification is not manufacturer CPO. Above DCAP vehicle price limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW3LK6RWG09137",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "towEquipment": "Pro Power Onboard - 9.6 KW; Max Trailer Tow Package advertised; verify functioning outlet/tow rating.",
+      "id": "1FTVW3LK6RWG09137"
+    },
+    {
+      "vin": "1FTVW3LK0RWG23583",
+      "name": "2024 Ford F-150 Lightning XLT · Ever San Francisco",
+      "dealer": "Ever San Francisco",
+      "price": 44999,
+      "miles": 42391,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2024,
+      "href": "https://www.evercars.com/cars/1FTVW3LK0RWG23583",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (3 weeks ago) and current inventory. Advertised detail $44,999, current list $42,999; higher figure shown pending reconciliation. Standard Range Battery; Heated Front Seats. Seller's Ever certification is not manufacturer CPO. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW3LK0RWG23583",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail: Heated Front Seats."
+      },
+      "id": "1FTVW3LK0RWG23583"
+    },
+    {
+      "vin": "1FTVW3LK1RWG08364",
+      "name": "2024 Ford F-150 Lightning XLT · Ever San Francisco",
+      "dealer": "Ever San Francisco",
+      "price": 48699,
+      "miles": 29255,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2024,
+      "href": "https://www.evercars.com/cars/1FTVW3LK1RWG08364",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "unavailable",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (3 weeks ago) and current inventory. Advertised detail $48,699, current list $46,999; higher figure shown pending reconciliation. Standard Range Battery; Heated Front Seats. Seller's Ever certification is not manufacturer CPO. Pre-order only; seller says vehicle is nearly ready, not confirmed ready for purchase. Above DCAP vehicle price limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "unavailable",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW3LK1RWG08364",
+        "evidence": "Exact dealer says vehicle is almost ready, pre-order only; current purchase availability unconfirmed. Not sold."
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2026-12-31",
+        "evidence": "Exact seller detail: Heated Front Seats."
+      },
+      "id": "1FTVW3LK1RWG08364"
+    },
+    {
+      "vin": "1FTVW1EL1PWG05620",
+      "name": "2023 Ford F-150 Lightning Lariat · Ever San Diego",
+      "dealer": "Ever San Diego",
+      "price": 40799,
+      "miles": 94620,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2023,
+      "href": "https://www.evercars.com/cars/1FTVW1EL1PWG05620",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (yesterday) and current inventory. Advertised detail $40,799. Max Trailer Tow Package. Seller's Ever certification is not manufacturer CPO. Above DCAP mileage limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW1EL1PWG05620",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "towEquipment": "Max Trailer Tow Package advertised; verify functioning outlet/tow rating.",
+      "id": "1FTVW1EL1PWG05620"
+    },
+    {
+      "vin": "1FTVW3LKXRWG20173",
+      "name": "2024 Ford F-150 Lightning XLT · Ever San Francisco",
+      "dealer": "Ever San Francisco",
+      "price": 47999,
+      "miles": 20870,
+      "drive": "4WD",
+      "powertrain": "EV",
+      "kind": "truck",
+      "modelYear": 2024,
+      "href": "https://www.evercars.com/cars/1FTVW3LKXRWG20173",
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2026-12-31",
+      "note": "Ever exact VIN detail (2 weeks ago) and current inventory. Advertised detail $47,999, current list $46,999; higher figure shown pending reconciliation. Standard Range Battery; Max Trailer Tow Package; Pro Power Onboard 9.6kw. Seller's Ever certification is not manufacturer CPO. Above DCAP vehicle price limit. Exact branch absent from roster; broker acceptance, fees, physical stock, title and recalls unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2026-12-31",
+        "source": "https://www.evercars.com/cars/1FTVW3LKXRWG20173",
+        "evidence": "Exact VIN seller detail and current model inventory; physical stock unconfirmed."
+      },
+      "towEquipment": "Max Trailer Tow Package; Pro Power Onboard 9.6kw advertised; verify functioning outlet/tow rating.",
+      "id": "1FTVW3LKXRWG20173"
     }
   ],
   "audit": [
