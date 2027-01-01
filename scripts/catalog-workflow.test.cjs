@@ -30,6 +30,10 @@ assert(incentiveMatch(base,'first',2026));assert(!incentiveMatch({...base,certif
 assert(incentiveMatch({...base,modelYear:2019},'dcap',2026));
 assert(!incentiveMatch({...base,modelYear:2019},'dcap',2027));
 assert(incentiveMatch({...base,modelYear:2020},'dcap',2027));
+// Exactly 75,000 is a preliminary match only; the guide directs buyers to confirm contract terms.
+assert(incentiveMatch({...base,miles:75000,vehiclePrice:45000},'dcap',2027));
+assert(!incentiveMatch({...base,miles:75001},'dcap',2027));
+assert(!incentiveMatch({...base,vehiclePrice:45001},'dcap',2027));
 assert.equal(routeLabel({route:'direct'}),'Matched to the DCAP roster');
 assert.equal(routeLabel({route:'broker'}),'Possible broker route');
 assert.equal(routeLabel({route:'other'}),'No confirmed DCAP route');
