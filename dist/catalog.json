@@ -18929,6 +18929,279 @@
         "evidence": "Dealer CPO, exact program unverified"
       },
       "id": "KM8KR4DE5RU254123"
+    },
+    {
+      "vin": "JN1DF0CD9RM732389",
+      "name": "2024 Nissan Ariya Platinum+ e-4ORCE AWD · Nissan of Vacaville",
+      "dealer": "Nissan of Vacaville",
+      "vehiclePrice": 29408,
+      "price": 29408,
+      "miles": 17384,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.vacavillenissan.com/viewdetails/used/jn1df0cd9rm732389/2024-nissan-ariya-sport-utility",
+      "note": "PRM732389; current branch used inventory $29,408, VIN-specific detail confirms mileage and location; fees not shown. Not on November 24 roster; broker route provisional; verify broker acceptance. Stock, title, final out-the-door price and VIN-specific recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Current branch inventory and exact VIN detail checked; physical stock, title and recall unverified.",
+        "source": "https://www.vacavillenissan.com/viewdetails/used/jn1df0cd9rm732389/2024-nissan-ariya-sport-utility"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Heated and cooled front bucket seats and heated rear seats listed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer CPO; specific certification program unverified"
+      },
+      "id": "JN1DF0CD9RM732389"
+    },
+    {
+      "vin": "JN1BF0BA1RM433803",
+      "name": "2024 Nissan Ariya Evolve+ · Nissan of Vacaville",
+      "dealer": "Nissan of Vacaville",
+      "vehiclePrice": 22585,
+      "price": 22585,
+      "miles": 41593,
+      "drive": "FWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.vacavillenissan.com/viewdetails/used/jn1bf0ba1rm433803/2024-nissan-ariya-sport-utility",
+      "note": "PRM433803; current branch used inventory $22,585, exact detail matches 41,593 miles; fees not shown. Not on November 24 roster; broker route provisional; verify broker acceptance. Stock, title, final out-the-door price and VIN-specific recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Current branch inventory and exact VIN detail checked; physical stock, title and recall unverified.",
+        "source": "https://www.vacavillenissan.com/viewdetails/used/jn1bf0ba1rm433803/2024-nissan-ariya-sport-utility"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Heated front bucket seats and heated rear seats listed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer CPO; specific certification program unverified"
+      },
+      "id": "JN1BF0BA1RM433803"
+    },
+    {
+      "vin": "JN1DF0BB9PM706209",
+      "name": "2023 Nissan Ariya Evolve+ e-4ORCE AWD · Nissan of Vacaville",
+      "dealer": "Nissan of Vacaville",
+      "vehiclePrice": 22070,
+      "price": 22070,
+      "miles": 35936,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.vacavillenissan.com/viewdetails/used/jn1df0bb9pm706209/2023-nissan-ariya-sport-utility",
+      "note": "PPM706209; branch grid and group detail $22,070; branch VDP 35,855 vs current grid 35,936, use higher figure pending reconciliation; fees not shown. Not on November 24 roster; broker route provisional; verify broker acceptance. Stock, title, final out-the-door price and VIN-specific recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Current branch inventory and exact VIN detail checked; physical stock, title and recall unverified.",
+        "source": "https://www.vacavillenissan.com/viewdetails/used/jn1df0bb9pm706209/2023-nissan-ariya-sport-utility"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Heated front bucket seats and heated rear seats listed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer CPO; specific certification program unverified"
+      },
+      "id": "JN1DF0BB9PM706209"
+    },
+    {
+      "vin": "1N4CZ1CV9PC561568",
+      "name": "2023 Nissan LEAF SV PLUS · Nissan of Vacaville",
+      "dealer": "Nissan of Vacaville",
+      "vehiclePrice": 16756,
+      "price": 16756,
+      "miles": 31631,
+      "drive": "FWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.vacavillenissan.com/viewdetails/used/1n4cz1cv9pc561568/2023-nissan-leaf-hatchback",
+      "note": "PPC561568; current branch grid $16,756, exact detail confirms mileage; fees not shown. Not on November 24 roster; broker route provisional; verify broker acceptance. Stock, title, final out-the-door price and VIN-specific recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Current branch inventory and exact VIN detail checked; physical stock, title and recall unverified.",
+        "source": "https://www.vacavillenissan.com/viewdetails/used/1n4cz1cv9pc561568/2023-nissan-leaf-hatchback"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Heated front bucket seats listed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Dealer CPO; specific certification program unverified"
+      },
+      "id": "1N4CZ1CV9PC561568"
+    },
+    {
+      "vin": "KM8KNDDF1RU303550",
+      "name": "2024 Hyundai IONIQ 5 SEL AWD · Hyundai of San Luis Obispo",
+      "dealer": "Hyundai of San Luis Obispo",
+      "vehiclePrice": 28876,
+      "price": 28998,
+      "miles": 13532,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.hyundaislo.com/auto/used-2024-hyundai-ioniq-5-sel/127642238/",
+      "note": "P303550CPO; current dealer inventory $28,876 plus $122; exact detail matches. Roster name/city match; published sales number differs from roster phone; confirm contract. Preliminary direct lane only. Stock, title, final out-the-door price and VIN-specific recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Current branch inventory and exact VIN detail checked; physical stock, title and recall unverified.",
+        "source": "https://www.hyundaislo.com/auto/used-2024-hyundai-ioniq-5-sel/127642238/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Heated front bucket seats listed."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller advertises Hyundai certified; confirm program"
+      },
+      "id": "KM8KNDDF1RU303550"
+    },
+    {
+      "vin": "KM8KNDAF8PU189970",
+      "name": "2023 Hyundai IONIQ 5 SEL AWD · Hyundai of San Luis Obispo",
+      "dealer": "Hyundai of San Luis Obispo",
+      "vehiclePrice": 25763,
+      "price": 25885,
+      "miles": 38566,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.hyundaislo.com/auto/used-2023-hyundai-ioniq-5-sel/127719228/",
+      "note": "P189970CPO; current dealer inventory $25,763 plus $122; exact detail matches. Stock suffix CPO is not proof of certification; listed as used. Roster name/city match; published sales number differs from roster phone; confirm contract. Preliminary direct lane only. Stock, title, final out-the-door price and VIN-specific recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Current branch inventory and exact VIN detail checked; physical stock, title and recall unverified.",
+        "source": "https://www.hyundaislo.com/auto/used-2023-hyundai-ioniq-5-sel/127719228/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Heated front bucket seats listed."
+      },
+      "id": "KM8KNDAF8PU189970"
+    },
+    {
+      "vin": "KM8KN4DE6RU251873",
+      "name": "2024 Hyundai IONIQ 5 SEL · Hyundai of San Luis Obispo",
+      "dealer": "Hyundai of San Luis Obispo",
+      "vehiclePrice": 26666,
+      "price": 26788,
+      "miles": 12804,
+      "drive": "RWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.hyundaislo.com/auto/used-2024-hyundai-ioniq-5-sel/127719227/",
+      "note": "P251873CPO; current dealer inventory $26,666 plus $122; exact detail matches. Stock suffix CPO is not proof of certification; listed as used. Roster name/city match; published sales number differs from roster phone; confirm contract. Preliminary direct lane only. Stock, title, final out-the-door price and VIN-specific recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Current branch inventory and exact VIN detail checked; physical stock, title and recall unverified.",
+        "source": "https://www.hyundaislo.com/auto/used-2024-hyundai-ioniq-5-sel/127719227/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Heated front bucket seats listed."
+      },
+      "id": "KM8KN4DE6RU251873"
+    },
+    {
+      "vin": "KM8KRDAF9PU182689",
+      "name": "2023 Hyundai IONIQ 5 Limited AWD · Hyundai of San Luis Obispo",
+      "dealer": "Hyundai of San Luis Obispo",
+      "vehiclePrice": 26666,
+      "price": 26788,
+      "miles": 48229,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.hyundaislo.com/auto/used-2023-hyundai-ioniq-5-limited/127814891/",
+      "note": "H079439A; current dealer inventory $26,666 plus $122; exact detail matches. Heated seat not individually confirmed. Roster name/city match; published sales number differs from roster phone; confirm contract. Preliminary direct lane only. Stock, title, final out-the-door price and VIN-specific recall unverified.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Current branch inventory and exact VIN detail checked; physical stock, title and recall unverified.",
+        "source": "https://www.hyundaislo.com/auto/used-2023-hyundai-ioniq-5-limited/127814891/"
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller advertises Hyundai certified; confirm program"
+      },
+      "id": "KM8KRDAF9PU182689"
     }
   ],
   "audit": [
