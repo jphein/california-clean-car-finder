@@ -19202,6 +19202,795 @@
         "evidence": "Seller advertises Hyundai certified; confirm program"
       },
       "id": "KM8KRDAF9PU182689"
+    },
+    {
+      "vin": "JN1BF0BA3PM411461",
+      "name": "2023 Nissan Ariya EMPOWER+ FWD · Concord Nissan, Concord",
+      "dealer": "Concord Nissan, Concord",
+      "price": 22870,
+      "miles": 26860,
+      "drive": "FWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.concord-nissan.com/used-Concord-2023-Nissan-Ariya-EMPOWER%2B-JN1BF0BA3PM411461",
+      "note": "PM411461P. Current Concord Nissan sitemap and exact seller detail match; $173 listed charges. Group affiliates advertise same VIN; confirm transaction branch. Seller history claims not independently verified. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.concord-nissan.com/used-Concord-2023-Nissan-Ariya-EMPOWER%2B-JN1BF0BA3PM411461"
+      },
+      "vehiclePrice": 22697,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail lists heated front and rear seats."
+      },
+      "id": "JN1BF0BA3PM411461"
+    },
+    {
+      "vin": "JN1BF0BAXPM411571",
+      "name": "2023 Nissan Ariya EVOLVE+ FWD · Concord Nissan, Concord",
+      "dealer": "Concord Nissan, Concord",
+      "price": 19857,
+      "miles": 36143,
+      "drive": "FWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.concord-nissan.com/used-Concord-2023-Nissan-Ariya-EVOLVE%2B-JN1BF0BAXPM411571",
+      "note": "PM411571P. Current Concord Nissan sitemap and exact seller detail match; $173 listed charges. Group affiliates advertise same VIN; confirm transaction branch. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.concord-nissan.com/used-Concord-2023-Nissan-Ariya-EVOLVE%2B-JN1BF0BAXPM411571"
+      },
+      "vehiclePrice": 19684,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail lists heated front and rear seats."
+      },
+      "id": "JN1BF0BAXPM411571"
+    },
+    {
+      "vin": "JN1DF0BBXPM704565",
+      "name": "2023 Nissan Ariya EVOLVE+ e-4ORCE AWD · Concord Nissan, Concord",
+      "dealer": "Concord Nissan, Concord",
+      "price": 24461,
+      "miles": 10408,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.concord-nissan.com/used-Concord-2023-Nissan-Ariya-EVOLVE%2B%2Be%2B4ORCE-JN1DF0BBXPM704565",
+      "note": "PM704565P; current sitemap and exact listing match, $173 charges. Low mileage; prior recall clearance not inferred. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.concord-nissan.com/used-Concord-2023-Nissan-Ariya-EVOLVE%2B%2Be%2B4ORCE-JN1DF0BBXPM704565"
+      },
+      "vehiclePrice": 24288,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail lists heated front and rear seats."
+      },
+      "id": "JN1DF0BBXPM704565"
+    },
+    {
+      "vin": "KM8KR4AE9PU200132",
+      "name": "2023 Hyundai IONIQ 5 Limited RWD · Concord Nissan, Concord",
+      "dealer": "Concord Nissan, Concord",
+      "price": 27163,
+      "miles": 22562,
+      "drive": "RWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.concord-nissan.com/used-Concord-2023-Hyundai-IONIQ%2B5-Limited-KM8KR4AE9PU200132",
+      "note": "PU200132P; current sitemap and exact seller detail match, $173 charges. Group affiliate Concord Chevrolet also advertises this VIN; confirm contracting branch. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.concord-nissan.com/used-Concord-2023-Hyundai-IONIQ%2B5-Limited-KM8KR4AE9PU200132"
+      },
+      "vehiclePrice": 26990,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller description: heated and ventilated front seats."
+      },
+      "id": "KM8KR4AE9PU200132"
+    },
+    {
+      "vin": "KMHM54AAXPA028096",
+      "name": "2023 Hyundai IONIQ 6 Limited RWD · Concord Nissan, Concord",
+      "dealer": "Concord Nissan, Concord",
+      "price": 24972,
+      "miles": 27490,
+      "drive": "RWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.concord-nissan.com/used-Concord-2023-Hyundai-IONIQ%2B6-Limited-KMHM54AAXPA028096",
+      "note": "PA028096P; current sitemap and exact seller detail match, $173 charges. Group Acura listing had expired Dec. 28 terms; use current Concord Nissan listing. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.concord-nissan.com/used-Concord-2023-Hyundai-IONIQ%2B6-Limited-KMHM54AAXPA028096"
+      },
+      "vehiclePrice": 24799,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller detail advertises heated and ventilated front bucket seats."
+      },
+      "id": "KMHM54AAXPA028096"
+    },
+    {
+      "vin": "1FT6W3L71RWG11250",
+      "name": "2024 Ford F-150 Lightning Flash AWD · Galpin Ford 101, Woodland Hills",
+      "dealer": "Galpin Ford 101, Woodland Hills",
+      "price": 51828,
+      "miles": 41839,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.galpinford.com/vehicle/1FT6W3L71RWG11250/Used-2024-Ford-F--150_Lightning-Woodland_Hills-CA/",
+      "note": "WHP050; dealer exact listing, $37 filing fee. Original VIN-matched Ford window sticker linked on seller page confirms Flash 312A and 131 kWh extended-range battery, 320 EPA miles new. 9.6 kW outlet not individually verified. Above DCAP price cap; retained as other-incentive lead. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Unlisted or branch identity uncertain; broker route requires independent confirmation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.galpinford.com/vehicle/1FT6W3L71RWG11250/Used-2024-Ford-F--150_Lightning-Woodland_Hills-CA/"
+      },
+      "vehiclePrice": 51791,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller exact listing advertises cloth heated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Ford Blue Advantage Blue Certified advertised, confirm current program."
+      },
+      "id": "1FT6W3L71RWG11250"
+    },
+    {
+      "vin": "JN1DF0CDXPM701696",
+      "name": "2023 Nissan Ariya PLATINUM+ e-4ORCE AWD · BMW & MINI of San Francisco",
+      "dealer": "BMW & MINI of San Francisco",
+      "price": 23713,
+      "miles": 49616,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.bmwsf.com/inventory/used-2023-nissan-ariya-platinum-awd-sport-utility-jn1df0cdxpm701696/",
+      "note": "PM701696P; direct listing itemizes $85 doc and $37 electronic fee; generic disclaimer lists emissions fee separately, confirm total. Seller lists 87 kWh battery and AWD. Same dealer BMW/MINI group, not exact roster branch. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Unlisted or branch identity uncertain; broker route requires independent confirmation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.bmwsf.com/inventory/used-2023-nissan-ariya-platinum-awd-sport-utility-jn1df0cdxpm701696/"
+      },
+      "vehiclePrice": 23591,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Seller VIN-specific description advertises heated/ventilated front and heated rear seats."
+      },
+      "id": "JN1DF0CDXPM701696"
+    },
+    {
+      "vin": "JN1DF0BB4RM734616",
+      "name": "2024 Nissan Ariya EVOLVE+ e-4ORCE AWD · Dublin Nissan/INFINITI, Dublin",
+      "dealer": "Dublin Nissan/INFINITI, Dublin",
+      "price": 24816,
+      "miles": 30575,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.californiacaronline.com/used-Concord-2024-Nissan-Ariya-EVOLVE%2B%2Be%2B4ORCE-JN1DF0BB4RM734616",
+      "note": "NRM734616P; exact current group detail names Dublin Nissan/INFINITI, 3800B Kaiser Road Dublin despite Concord URL. Listed $172 fees. Not Dublin Kia/Chevrolet roster branches. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Unlisted or branch identity uncertain; broker route requires independent confirmation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.californiacaronline.com/used-Concord-2024-Nissan-Ariya-EVOLVE%2B%2Be%2B4ORCE-JN1DF0BB4RM734616"
+      },
+      "vehiclePrice": 24644,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact dealer comments advertise heated front and rear seats."
+      },
+      "id": "JN1DF0BB4RM734616"
+    },
+    {
+      "vin": "JN1AF0BA6RM436434",
+      "name": "2024 Nissan Ariya ENGAGE FWD · Stevens Creek Nissan Santa Clara",
+      "dealer": "Stevens Creek Nissan Santa Clara",
+      "price": 20022,
+      "miles": 14838,
+      "drive": "FWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.stevenscreeknissan.com/used-Santa%2BClara-2024-Nissan-Ariya-ENGAGE-JN1AF0BA6RM436434",
+      "note": "57276P; exact seller detail reconciles same VIN/price/miles from Bakhtiari Auto Group, $122 fees. Roster phone aligns with group listing, postal city differs; confirm selling branch. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.stevenscreeknissan.com/used-Santa%2BClara-2024-Nissan-Ariya-ENGAGE-JN1AF0BA6RM436434"
+      },
+      "vehiclePrice": 19900,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact seller feature list advertises heated seats; verify final configuration."
+      },
+      "id": "JN1AF0BA6RM436434"
+    },
+    {
+      "vin": "JTMABABA0PA036575",
+      "name": "2023 Subaru Solterra Limited AWD · AutoNation Subaru Roseville",
+      "dealer": "AutoNation Subaru Roseville",
+      "price": 24595,
+      "miles": 27714,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.autonationsubaruroseville.com/certified/Subaru/2023-Subaru-Solterra-for-sale-roseville-ca-90acfe6eac181015f549c1f4f9ec8e16.htm",
+      "note": "PA036575; current certified original detail gives exact VIN and 27,714 mi, 222 EPA. Latest indexed TrueCar lead $21,770 conflicts with older BMW of Roseville group $24,473 plus $122; use higher last dealer-published total until current price verified. Subaru branch, not roster BMW of Roseville. Price not a quote. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Unlisted or branch identity uncertain; broker route requires independent confirmation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.autonationsubaruroseville.com/certified/Subaru/2023-Subaru-Solterra-for-sale-roseville-ca-90acfe6eac181015f549c1f4f9ec8e16.htm"
+      },
+      "vehiclePrice": 24473,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact current seller detail lists heated front and rear seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "AutoNation Subaru advertises certified pre-owned; confirm manufacturer program."
+      },
+      "id": "JTMABABA0PA036575"
+    },
+    {
+      "vin": "1V2BMPE84PC055868",
+      "name": "2023 Volkswagen ID.4 Standard RWD · CardinaleWay Volkswagen Corona",
+      "dealer": "CardinaleWay Volkswagen Corona",
+      "price": 17904,
+      "miles": 27648,
+      "drive": "RWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.cardinalewayvw.com/viewdetails/used/1v2bmpe84pc055868/2023-volkswagen-id-4-sport-utility?type=cash",
+      "note": "VP6800; current original inventory and exact vehicle detail agree. Listed total includes $85 document, $37 filing charges. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.cardinalewayvw.com/inventory/used"
+      },
+      "vehiclePrice": 17782,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN detail lists heated front seats."
+      },
+      "id": "1V2BMPE84PC055868"
+    },
+    {
+      "vin": "1V2JNPE80PC041846",
+      "name": "2023 Volkswagen ID.4 Pro S Plus AWD · CardinaleWay Volkswagen Corona",
+      "dealer": "CardinaleWay Volkswagen Corona",
+      "price": 21654,
+      "miles": 56557,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.cardinalewayvw.com/viewdetails/used/1v2jnpe80pc041846/2023-volkswagen-id-4-sport-utility?type=cash",
+      "note": "VS6814; current original inventory and exact vehicle detail agree. Listed total includes $85 document, $37 filing charges. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.cardinalewayvw.com/inventory/used"
+      },
+      "vehiclePrice": 21532,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN detail lists heated front and rear seats."
+      },
+      "id": "1V2JNPE80PC041846"
+    },
+    {
+      "vin": "1GYKPTRKXRZ116206",
+      "name": "2024 Cadillac LYRIQ Sport RWD · CardinaleWay Volkswagen Corona",
+      "dealer": "CardinaleWay Volkswagen Corona",
+      "price": 38017,
+      "miles": 16824,
+      "drive": "RWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.cardinalewayvw.com/viewdetails/used/1gykptrkxrz116206/2024-cadillac-lyriq-sport-utility?type=cash",
+      "note": "VP6060; current original inventory and exact vehicle detail agree. Listed total includes $85 document, $37 filing charges. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.cardinalewayvw.com/inventory/used"
+      },
+      "vehiclePrice": 37895,
+      "id": "1GYKPTRKXRZ116206"
+    },
+    {
+      "vin": "WB523CF07RCN42583",
+      "name": "2024 BMW iX xDrive50 AWD · CardinaleWay Volkswagen Corona",
+      "dealer": "CardinaleWay Volkswagen Corona",
+      "price": 41117,
+      "miles": 48900,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.cardinalewayvw.com/viewdetails/used/wb523cf07rcn42583/2024-bmw-ix-sport-utility?type=cash",
+      "note": "VP6050; current original inventory and exact vehicle detail agree. Listed total includes $85 document, $37 filing charges. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.cardinalewayvw.com/inventory/used"
+      },
+      "vehiclePrice": 40995,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN detail lists heated front seats."
+      },
+      "id": "WB523CF07RCN42583"
+    },
+    {
+      "vin": "4JGFB4GB5RB242203",
+      "name": "2024 Mercedes-Benz GLE 450e PHEV AWD · CardinaleWay Volkswagen Corona",
+      "dealer": "CardinaleWay Volkswagen Corona",
+      "price": 35771,
+      "miles": 51159,
+      "drive": "AWD",
+      "kind": "PHEV",
+      "powertrain": "PHEV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.cardinalewayvw.com/viewdetails/used/4jgfb4gb5rb242203/2024-mercedes-benz-gle-sport-utility?type=cash",
+      "note": "VS6157; current original inventory and exact vehicle detail agree. Listed total includes $85 document, $37 filing, $50 smog if applicable charges. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.cardinalewayvw.com/inventory/used"
+      },
+      "vehiclePrice": 35599,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN detail lists heated power front seats."
+      },
+      "id": "4JGFB4GB5RB242203"
+    },
+    {
+      "vin": "1G1FX6S06P4207557",
+      "name": "2023 Chevrolet Bolt EV 2LT FWD · All Star Hyundai, Pittsburg",
+      "dealer": "All Star Hyundai, Pittsburg",
+      "price": 21933,
+      "miles": 26563,
+      "drive": "FWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.allstarhyundai.net/viewdetails/used/1g1fx6s06p4207557/2023-chevrolet-bolt-ev-station-wagon?type=finance",
+      "note": "UH44113; current branch-labelled inventory confirms exact VIN, price and mileage. Listed $1,495 dealer accessories, $85 doc, $37 electronic and $20 emissions charge; confirm actual EV charges and final out-the-door price. Earlier same-day exact detail was reviewed; current direct detail access was unavailable. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.allstarhyundai.net/inventory/used"
+      },
+      "vehiclePrice": 20296,
+      "id": "1G1FX6S06P4207557"
+    },
+    {
+      "vin": "KM8KRDAF9PU186533",
+      "name": "2023 Hyundai IONIQ 5 Limited AWD · All Star Hyundai, Pittsburg",
+      "dealer": "All Star Hyundai, Pittsburg",
+      "price": 31234,
+      "miles": 24770,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.allstarhyundai.net/viewdetails/cpo/km8krdaf9pu186533/2023-hyundai-ioniq-5-sport-utility?type=finance",
+      "note": "UH44139; current branch-labelled inventory confirms exact VIN, price and mileage and separate CPO grid. Listed $1,495 dealer accessories, $85 doc, $37 electronic and $20 emissions charge; confirm actual EV charges and final out-the-door price. Earlier same-day exact detail was reviewed; current direct detail access was unavailable. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.allstarhyundai.net/inventory/cpo"
+      },
+      "vehiclePrice": 29597,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Earlier same-day exact VIN detail advertised heated/ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Current separate seller CPO inventory lists this VIN; manufacturer certification not yet independently confirmed."
+      },
+      "id": "KM8KRDAF9PU186533"
+    },
+    {
+      "vin": "KM8KR4DE7RU289603",
+      "name": "2024 Hyundai IONIQ 5 Limited RWD · All Star Hyundai, Pittsburg",
+      "dealer": "All Star Hyundai, Pittsburg",
+      "price": 31752,
+      "miles": 20001,
+      "drive": "RWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.allstarhyundai.net/viewdetails/cpo/km8kr4de7ru289603/2024-hyundai-ioniq-5-sport-utility?type=finance",
+      "note": "UH44183; current branch-labelled inventory confirms exact VIN, price and mileage and separate CPO grid. Listed $1,495 dealer accessories, $85 doc, $37 electronic and $20 emissions charge; confirm actual EV charges and final out-the-door price. Earlier same-day exact detail was reviewed; current direct detail access was unavailable. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.allstarhyundai.net/inventory/cpo"
+      },
+      "vehiclePrice": 30115,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Earlier same-day exact VIN detail advertised heated/ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Current separate seller CPO inventory lists this VIN; manufacturer certification not yet independently confirmed."
+      },
+      "id": "KM8KR4DE7RU289603"
+    },
+    {
+      "vin": "KM8KRDAF7PU183291",
+      "name": "2023 Hyundai IONIQ 5 Limited AWD · All Star Hyundai, Pittsburg",
+      "dealer": "All Star Hyundai, Pittsburg",
+      "price": 32177,
+      "miles": 28940,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.allstarhyundai.net/viewdetails/cpo/km8krdaf7pu183291/2023-hyundai-ioniq-5-sport-utility?type=finance",
+      "note": "UH44160; current branch-labelled inventory confirms exact VIN, price and mileage and separate CPO grid. Listed $1,495 dealer accessories, $85 doc, $37 electronic and $20 emissions charge; confirm actual EV charges and final out-the-door price. Earlier same-day exact detail was reviewed; current direct detail access was unavailable. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.allstarhyundai.net/inventory/cpo"
+      },
+      "vehiclePrice": 30540,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Earlier same-day exact VIN detail advertised heated/ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Current separate seller CPO inventory lists this VIN; manufacturer certification not yet independently confirmed."
+      },
+      "id": "KM8KRDAF7PU183291"
+    },
+    {
+      "vin": "KM8KRDAF1PU208590",
+      "name": "2023 Hyundai IONIQ 5 Limited AWD · All Star Hyundai, Pittsburg",
+      "dealer": "All Star Hyundai, Pittsburg",
+      "price": 33632,
+      "miles": 26592,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.allstarhyundai.net/viewdetails/cpo/km8krdaf1pu208590/2023-hyundai-ioniq-5-sport-utility?type=finance",
+      "note": "UH44192; current branch-labelled inventory confirms exact VIN, price and mileage and separate CPO grid. Listed $1,495 dealer accessories, $85 doc, $37 electronic and $20 emissions charge; confirm actual EV charges and final out-the-door price. Earlier same-day exact detail was reviewed; current direct detail access was unavailable. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.allstarhyundai.net/inventory/cpo"
+      },
+      "vehiclePrice": 31995,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Earlier same-day exact VIN detail advertised heated/ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Current separate seller CPO inventory lists this VIN; manufacturer certification not yet independently confirmed."
+      },
+      "id": "KM8KRDAF1PU208590"
+    },
+    {
+      "vin": "KM8KRDAF2PU202846",
+      "name": "2023 Hyundai IONIQ 5 Limited AWD · All Star Hyundai, Pittsburg",
+      "dealer": "All Star Hyundai, Pittsburg",
+      "price": 33793,
+      "miles": 10085,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.allstarhyundai.net/viewdetails/cpo/km8krdaf2pu202846/2023-hyundai-ioniq-5-sport-utility?type=finance",
+      "note": "UH44190; current branch-labelled inventory confirms exact VIN, price and mileage and separate CPO grid. Listed $1,495 dealer accessories, $85 doc, $37 electronic and $20 emissions charge; confirm actual EV charges and final out-the-door price. Earlier same-day exact detail was reviewed; current direct detail access was unavailable. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.allstarhyundai.net/inventory/cpo"
+      },
+      "vehiclePrice": 32156,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Earlier same-day exact VIN detail advertised heated/ventilated front seats."
+      },
+      "certification": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Current separate seller CPO inventory lists this VIN; manufacturer certification not yet independently confirmed."
+      },
+      "id": "KM8KRDAF2PU202846"
+    },
+    {
+      "vin": "3GNKDGRJ3SS227753",
+      "name": "2025 Chevrolet Blazer EV LT AWD · All Star Hyundai, Pittsburg",
+      "dealer": "All Star Hyundai, Pittsburg",
+      "price": 34607,
+      "miles": 130,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2025,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.allstarhyundai.net/viewdetails/used/3gnkdgrj3ss227753/2025-chevrolet-blazer-ev-sport-utility?type=finance",
+      "note": "UH44174; current branch-labelled inventory confirms exact VIN, price and mileage. Listed $1,495 dealer accessories, $85 doc, $37 electronic and $20 emissions charge; confirm actual EV charges and final out-the-door price. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.allstarhyundai.net/inventory/used"
+      },
+      "vehiclePrice": 32970,
+      "id": "3GNKDGRJ3SS227753"
+    },
+    {
+      "vin": "JN1DF0BBXRM742591",
+      "name": "2024 Nissan Ariya ENGAGE+ e-4ORCE AWD · Downey Nissan",
+      "dealer": "Downey Nissan",
+      "price": 23550,
+      "miles": 35180,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.downeynissan.com/inventory/used-2024-nissan-ariya-engage-e-4orce-awd-4d-sport-utility-near-los-angeles-ca-jn1df0bbxrm742591/",
+      "note": "PD09938; current branch inventory advertises $23,550 and 35,180 mi; $23,428 earlier vehicle price plus $122. Direct detail was reviewed earlier today and unavailable on recheck. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.downeynissan.com/llm/inventory/?type=used"
+      },
+      "vehiclePrice": 23428,
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Earlier same-day exact VIN detail advertised heated front and rear seats."
+      },
+      "id": "JN1DF0BBXRM742591"
+    },
+    {
+      "vin": "JM3KKBHA9R1121653",
+      "name": "2024 Mazda CX-90 PHEV Preferred AWD · Downey Nissan",
+      "dealer": "Downey Nissan",
+      "price": 27005,
+      "miles": 20262,
+      "drive": "AWD",
+      "kind": "PHEV",
+      "powertrain": "PHEV",
+      "modelYear": 2024,
+      "route": "direct",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.downeynissan.com/inventory/used-2024-mazda-cx-90-phev-preferred-awd-4d-sport-utility-near-los-angeles-ca-jm3kkbha9r1121653/",
+      "note": "PD09806; current exact VIN inventory total is $27,005, higher than earlier $26,005 snapshot; use current higher advertised amount with fee split unverified. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Roster branch name/city match; confirm active program participation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.downeynissan.com/llm/inventory/?type=used"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Earlier exact VIN detail advertised heated front seats."
+      },
+      "id": "JM3KKBHA9R1121653"
+    },
+    {
+      "vin": "1C4RJXN61RW351018",
+      "name": "2024 Jeep Wrangler Willys 4xe 4WD · AutoDeals, Hayward",
+      "dealer": "AutoDeals, Hayward",
+      "price": 32127.25,
+      "miles": 4274,
+      "drive": "AWD",
+      "kind": "PHEV",
+      "powertrain": "PHEV",
+      "modelYear": 2024,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.heyautodeals.com/Inventory/Details/0443d103-db86-4675-a5af-86150ed01d13",
+      "note": "10656; exact seller detail $32,127.25 and 4,274 mi; fee split not verified. Current address 25375 Mission Blvd and 510-999-4333 differ from old roster contact; legal-name relationship is provisional. Advertised only; physical stock, title, final price and VIN-specific recall unverified. Unlisted or branch identity uncertain; broker route requires independent confirmation.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Exact VIN advertised in public seller evidence; stock, title and recall not yet verified.",
+        "source": "https://www.heyautodeals.com/Inventory/Details/0443d103-db86-4675-a5af-86150ed01d13"
+      },
+      "vehiclePrice": 32127.25,
+      "id": "1C4RJXN61RW351018"
     }
   ],
   "audit": [
