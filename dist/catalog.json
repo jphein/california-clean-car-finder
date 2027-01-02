@@ -19991,6 +19991,187 @@
       },
       "vehiclePrice": 32127.25,
       "id": "1C4RJXN61RW351018"
+    },
+    {
+      "vin": "5YJ3E1EC8PF619495",
+      "name": "2023 Tesla Model 3 Performance AWD · Trusted Auto Group, Roseville",
+      "dealer": "Trusted Auto Group Inc, Roseville",
+      "price": 29990,
+      "vehiclePrice": 29990,
+      "miles": 58505,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2023,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.trustedauto.org/inventory/tesla/model-3/s619495/",
+      "note": "Indexed public seller listing and inventory match exact VIN and mileage; Roseville branch matches prior roster phone, but relocated from West Sacramento; active branch participation not verified. Physical stock, title, recalls and final fees unverified; broker approval separately required.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Seller-domain indexed exact VIN listing and 34-match inventory snapshot; live page inaccessible, inconsistent third-party inventory counts. Not confirmed active stock.",
+        "source": "https://www.trustedauto.org/inventory/tesla/model-3/s619495/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Indexed exact VIN seller equipment list advertises heated seats."
+      },
+      "id": "5YJ3E1EC8PF619495"
+    },
+    {
+      "vin": "5YJ3E1EAXSF131835",
+      "name": "2025 Tesla Model 3 Standard RWD · Trusted Auto Group, Roseville",
+      "dealer": "Trusted Auto Group Inc, Roseville",
+      "price": 34990,
+      "vehiclePrice": 34990,
+      "miles": 7932,
+      "drive": "RWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2025,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.trustedauto.org/inventory/tesla/model-3/s131835/",
+      "note": "Indexed public seller listing and inventory match exact VIN and mileage; Roseville branch matches prior roster phone, but relocated from West Sacramento; active branch participation not verified. Physical stock, title, recalls and final fees unverified; broker approval separately required.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Seller-domain indexed exact VIN listing and 34-match inventory snapshot; live page inaccessible, inconsistent third-party inventory counts. Not confirmed active stock.",
+        "source": "https://www.trustedauto.org/inventory/tesla/model-3/s131835/"
+      },
+      "id": "5YJ3E1EAXSF131835"
+    },
+    {
+      "vin": "5YJXCBE2XMF319327",
+      "name": "2021 Tesla Model X Long Range Plus AWD · Trusted Auto Group, Roseville",
+      "dealer": "Trusted Auto Group Inc, Roseville",
+      "price": 32990,
+      "vehiclePrice": 32990,
+      "miles": 96297,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2021,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.trustedauto.org/inventory/tesla/model-x/s319327/",
+      "note": "Indexed public seller listing and inventory match exact VIN and mileage; Over 75,000 miles; not DCAP mileage eligible. Roseville branch matches prior roster phone, but relocated from West Sacramento; active branch participation not verified. Physical stock, title, recalls and final fees unverified; broker approval separately required.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Seller-domain indexed exact VIN listing and 34-match inventory snapshot; live page inaccessible, inconsistent third-party inventory counts. Not confirmed active stock.",
+        "source": "https://www.trustedauto.org/inventory/tesla/model-x/s319327/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Indexed exact VIN seller equipment list advertises heated seats."
+      },
+      "id": "5YJXCBE2XMF319327"
+    },
+    {
+      "vin": "7SAYGDEF2NF454619",
+      "name": "2022 Tesla Model Y Performance AWD · Trusted Auto Group, Roseville",
+      "dealer": "Trusted Auto Group Inc, Roseville",
+      "price": 27990,
+      "vehiclePrice": 27990,
+      "miles": 83855,
+      "drive": "AWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2022,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.trustedauto.org/inventory/tesla/model-y/i454619/",
+      "note": "Indexed public seller listing and inventory match exact VIN and mileage; Over 75,000 miles; not DCAP mileage eligible. Roseville branch matches prior roster phone, but relocated from West Sacramento; active branch participation not verified. Physical stock, title, recalls and final fees unverified; broker approval separately required.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Seller-domain indexed exact VIN listing and 34-match inventory snapshot; live page inaccessible, inconsistent third-party inventory counts. Not confirmed active stock.",
+        "source": "https://www.trustedauto.org/inventory/tesla/model-y/i454619/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Indexed exact VIN seller equipment list advertises heated seats."
+      },
+      "id": "7SAYGDEF2NF454619"
+    },
+    {
+      "vin": "1G1FZ6S0XN4103127",
+      "name": "2022 Chevrolet Bolt EUV Premier FWD · Trusted Auto Group, Roseville",
+      "dealer": "Trusted Auto Group Inc, Roseville",
+      "price": 15990,
+      "vehiclePrice": 15990,
+      "miles": 82967,
+      "drive": "FWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2022,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.trustedauto.org/inventory/chevrolet/bolt-euv/s103127/",
+      "note": "Indexed public seller listing and inventory match exact VIN and mileage; Over 75,000 miles; not DCAP mileage eligible. Roseville branch matches prior roster phone, but relocated from West Sacramento; active branch participation not verified. Physical stock, title, recalls and final fees unverified; broker approval separately required.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Seller-domain indexed exact VIN listing and 34-match inventory snapshot; live page inaccessible, inconsistent third-party inventory counts. Not confirmed active stock.",
+        "source": "https://www.trustedauto.org/inventory/chevrolet/bolt-euv/s103127/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Indexed exact VIN seller equipment list advertises heated seats."
+      },
+      "id": "1G1FZ6S0XN4103127"
+    },
+    {
+      "vin": "1N4CZ1CV3RC553534",
+      "name": "2024 Nissan LEAF SV Plus FWD · Trusted Auto Group, Roseville",
+      "dealer": "Trusted Auto Group Inc, Roseville",
+      "price": 18990,
+      "vehiclePrice": 18990,
+      "miles": 14858,
+      "drive": "FWD",
+      "kind": "EV",
+      "powertrain": "EV",
+      "modelYear": 2024,
+      "route": "broker",
+      "recall": "unverified",
+      "stage": "watch",
+      "availability": "advertised",
+      "checkedAt": "2027-01-01",
+      "href": "https://www.trustedauto.org/inventory/nissan/leaf/i553534/",
+      "note": "Indexed public seller listing and inventory match exact VIN and mileage; also shows $17,460 sale price; retained higher $18,990 pending seller confirmation. Roseville branch matches prior roster phone, but relocated from West Sacramento; active branch participation not verified. Physical stock, title, recalls and final fees unverified; broker approval separately required.",
+      "availabilityAudit": {
+        "state": "indexed",
+        "checked": "2027-01-01",
+        "evidence": "Seller-domain indexed exact VIN listing and 34-match inventory snapshot; live page inaccessible, inconsistent third-party inventory counts. Not confirmed active stock.",
+        "source": "https://www.trustedauto.org/inventory/nissan/leaf/i553534/"
+      },
+      "heatedSeats": {
+        "state": "advertised",
+        "checked": "2027-01-01",
+        "evidence": "Indexed exact VIN seller equipment list advertises heated seats."
+      },
+      "id": "1N4CZ1CV3RC553534"
     }
   ],
   "audit": [
@@ -20605,7 +20786,10 @@
     {
       "name": "Trusted Auto Inc, West Sacramento",
       "href": "https://www.trustedauto.org/contact-us/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2027-01-01",
+      "count": 34,
+      "evidence": "Official roster ID 561 phone 279-247-7777 matches seller and BBB at 429 Riverside Ave Roseville, indicating a relocation. https://www.trustedauto.org/inventory/ indexed 3 days earlier shows 34 exact stock/VIN records; marketplace now shows 30, and live inventory inaccessible. Partial only; DCAP branch participation and physical stock unconfirmed."
     },
     {
       "name": "Hoblit Chevrolet GMC, Colusa",
@@ -22331,7 +22515,10 @@
     {
       "name": "Hayward Auto Connection DBA Auto Deals",
       "href": "https://www.autodealshayward.com/",
-      "status": "Unresolved"
+      "status": "Partial review",
+      "checkedAt": "2027-01-01",
+      "count": 1,
+      "evidence": "Roster ID 202; BBB lists legal alternate Hayward Auto Connection Inc and current 25375 Mission Blvd Hayward, matching https://www.heyautodeals.com/ and exact seller VIN 1C4RJXN61RW351018. Current phone differs from roster and seller advertises three locations; whole branch inventory/participation unverified. Partial only."
     },
     {
       "name": "Fremont and Purdon Auto Sales LA",
@@ -22493,9 +22680,9 @@
     "total": 570,
     "logged": 570,
     "full": 162,
-    "partial": 355,
+    "partial": 357,
     "service": 2,
-    "unresolved": 46,
+    "unresolved": 44,
     "duplicates": 5,
     "date": "2027-01-01"
   },
